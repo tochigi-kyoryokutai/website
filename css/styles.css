@@ -805,6 +805,18 @@ summary:focus-visible { outline: 3px solid var(--color-primary); outline-offset:
   line-height: 1.6;
 }
 
+/* 記事の題名・見出しは、意味のまとまりを <span> で包む。改行はまとまりの間でだけ起き、
+   1行に収まらないまとまりだけを中の <wbr> の位置で折り返す（まとまりの中は均等割りにしない） */
+.article-title span,
+.article-card-title span,
+.article-body h2 span,
+.article-body h3 span {
+  display: inline-block;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+  text-wrap: wrap;
+}
+
 .article-header > .article-meta {
   margin-top: var(--space-3);
 }
