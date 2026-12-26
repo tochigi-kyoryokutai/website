@@ -14,9 +14,10 @@
   <meta property="og:url" content="https://tochigi-kyoryokutai.or.jp/articles">
   <link rel="canonical" href="https://tochigi-kyoryokutai.or.jp/articles">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261226-release">
+  <link rel="stylesheet" href="css/styles.css?v=20261226-filters">
 
   <script defer src="js/top.js?v=20261226-release"></script>
+  <script defer src="js/article-filters.js?v=20261226-filters"></script>
   <noscript><style>#browse { display: none; }</style></noscript>
 </head>
 <body>
@@ -46,8 +47,27 @@
       <h1 id="page-heading">記事・お知らせ</h1>
       <p class="page-intro flow-text">研修や交流会のレポート、<wbr><bdi class="nw" dir="ltr">ネットワーク</bdi>からのお知らせを<wbr>お届けします。</p>
 
+      <div class="finder" hidden>
+        <nav class="kinds" aria-label="記事の種類">
+          <a href="articles.html">すべて</a>
+          <a href="articles.html?category=reports">活動レポート</a>
+          <a href="articles.html?category=features">記事</a>
+          <a href="articles.html?category=news">お知らせ</a>
+          <a href="articles.html?category=open">募集</a>
+        </nav>
+        <nav class="availability" aria-label="募集の受付状況" hidden>
+          <a href="articles.html?category=open">募集中</a>
+          <a href="articles.html?category=closed">募集終了</a>
+        </nav>
+        <p class="matches" role="status" aria-live="polite" aria-atomic="true"></p>
+      </div>
+      <div class="empty-copy" hidden>
+        <p class="flow-text">現在、このサイトに掲載中の<wbr>募集はありません。</p>
+        <p><a href="https://www.tochigi-iju.jp/recruit/" rel="external">栃木県内の募集一覧を見る</a></p>
+      </div>
+
       <ul class="article-list">
-        <li class="article-list-item">
+        <li class="article-list-item" data-kind="reports">
           <a class="article-card" href="report-2026-12-skillup.html">
             <img src="images/report-2026-12-05.jpg" width="1500" height="1125" alt="ワークシートに記入した内容をもとに意見交換をする協力隊員" fetchpriority="high">
             <div class="article-card-body">
@@ -59,7 +79,7 @@
             </div>
           </a>
         </li>
-        <li class="article-list-item">
+        <li class="article-list-item" data-kind="reports">
           <a class="article-card" href="report-2026-11-municipal-exchange.html">
             <img src="images/report-2026-11-03.jpg" width="1500" height="975" alt="経費のケースについて、テーブルで話し合う参加者" loading="lazy">
             <div class="article-card-body">
@@ -71,7 +91,7 @@
             </div>
           </a>
         </li>
-        <li class="article-list-item">
+        <li class="article-list-item" data-kind="reports">
           <a class="article-card" href="report-2026-07-exit-strategy.html">
             <img src="images/report-2026-07-03.jpg" width="1600" height="1066" alt="農園のハウスを見学する研修参加者" loading="lazy">
             <div class="article-card-body">
@@ -83,7 +103,7 @@
             </div>
           </a>
         </li>
-        <li class="article-list-item">
+        <li class="article-list-item" data-kind="reports">
           <a class="article-card" href="report-2026-05-new-members.html">
             <img src="images/report-2026-05-01.jpg" width="1500" height="1125" alt="机を囲み、付箋や資料を使いながら話す初任者研修の参加者" loading="lazy">
             <div class="article-card-body">
@@ -95,7 +115,7 @@
             </div>
           </a>
         </li>
-        <li class="article-list-item">
+        <li class="article-list-item" data-kind="reports">
           <a class="article-card" href="report-2026-05-municipal-staff.html">
             <img src="images/report-2026-05-02.jpg" width="1500" height="1125" alt="スクリーンに示されたケースを前に、付箋に意見を書く市町職員" loading="lazy">
             <div class="article-card-body">
