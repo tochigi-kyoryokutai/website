@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
+  <script defer src="js/analytics.js"></script>
+  <link rel="preload" href="fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>担当職員の自分なら、どう動くか。市町職員研修・交流会で4つのケースを話し合いました | 一般社団法人とちぎ地域おこし協力隊ネットワーク</title>
   <meta name="description" content="協力隊を担当する市町職員の研修・交流会を紹介。募集・採用、庁内調整、地域との関係づくり、経費の4つのテーマで、協力隊経験者の話とケースをもとにした話し合いを伝えます。">
@@ -12,58 +14,32 @@
   <meta property="og:url" content="https://tochigi-kyoryokutai.or.jp/report-2026-11-municipal-exchange">
   <link rel="canonical" href="https://tochigi-kyoryokutai.or.jp/report-2026-11-municipal-exchange">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261218-headings">
-  <script defer src="js/analytics.js"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261226-release">
+
   <meta property="og:image" content="https://tochigi-kyoryokutai.or.jp/images/report-2026-11-03.jpg">
   <meta property="og:image:alt" content="経費のケースについて、テーブルで話し合う参加者">
+  <script defer src="js/reading.js?v=20261226-release"></script>
+  <script defer src="js/top.js?v=20261226-release"></script>
+  <noscript><style>#browse { display: none; }</style></noscript>
 </head>
 <body>
 <!-- ▼共通ヘッダー -->
 <a class="skip-link" href="#main">本文へ移動</a>
-<header class="site-header">
-  <div class="wide masthead">
-    <p class="site-brand">
-      <a href="index.html">
-        <span class="site-brand-org">一般社団法人</span>
-        <span class="site-brand-name"><span>とちぎ地域おこし協力隊</span><span>ネットワーク</span></span>
-      </a>
-    </p>
-    <nav class="site-nav" aria-label="サイト内">
-      <ul>
-        <li><a href="business.html">ネットワークの活動</a></li>
-        <li><a href="works.html">活動実績</a></li>
-        <li><a href="articles.html" aria-current="true">記事・お知らせ</a></li>
-        <li><a href="about.html">団体概要</a></li>
-      </ul>
-      <ul>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
-        <li><a href="applicants.html">応募を考える方へ</a></li>
-        <li><a href="members.html">現役隊員の方へ</a></li>
-        <li><a href="municipalities.html">市町職員の方へ</a></li>
-        <li><a href="training.html">研修・交流会</a></li>
-        <li><a href="contact.html">相談窓口</a></li>
-      </ul>
-    </nav>
-    <details class="small-nav">
-      <summary>メニュー</summary>
-      <nav aria-label="サイト内">
-        <ul>
-          <li><a href="index.html">ホーム</a></li>
-          <li><a href="kyoryokutai.html">協力隊とは</a></li>
-          <li><a href="applicants.html">応募を考える方へ</a></li>
-          <li><a href="careers.html">先輩隊員の仕事</a></li>
-          <li><a href="members.html">現役隊員の方へ</a></li>
-          <li><a href="municipalities.html">市町職員の方へ</a></li>
-          <li><a href="training.html">研修・交流会</a></li>
-          <li><a href="contact.html">相談窓口</a></li>
-          <li><a href="business.html">ネットワークの活動</a></li>
-          <li><a href="works.html">活動実績</a></li>
-          <li><a href="articles.html" aria-current="true">記事・お知らせ</a></li>
-          <li><a href="about.html">団体概要</a></li>
-        </ul>
-      </nav>
-    </details>
+<header class="town">
+  <div class="frame mast">
+    <a class="network-name" href="index.html"><small>一般社団法人</small><span class="org-core">とちぎ地域おこし協力隊</span><span class="org-suffix"><bdi class="nw" dir="ltr">ネットワーク</bdi></span></a>
+    <nav class="fast" aria-label="主なページ"><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="articles.html" aria-current="true">記事・お知らせ</a><a href="works.html">活動実績</a><a href="about.html">団体概要</a></nav>
+    <div class="quick-actions"><a class="ask-us" href="contact.html"><svg width="23" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-8l-5.8 3.5.7-3.5H5a3 3 0 0 1-3-3V6.5a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M7 9h10m-10 4h6" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>相談窓口</a>
+    <button type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="directory" id="browse"><svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true"><path d="M1 3H23M1 9H23M1 15H23" stroke="currentColor" stroke-width="1.5"/></svg>メニュー</button><noscript><a class="ask-us" href="#site-map">メニュー</a></noscript></div>
   </div>
+  <dialog id="directory" aria-label="サイト内メニュー">
+    <div class="menu-top"><span>メニュー</span><button type="button" id="hide"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M3 3l14 14M3 17 17 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>閉じる</button></div>
+    <nav aria-label="全ページ">
+      <div><p>協力隊を知る</p><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="applicants.html">応募を考える方へ</a><a href="careers.html">先輩隊員の仕事</a></div>
+      <div><p>活動中の方・受け入れる方</p><a href="contact.html">相談窓口</a><a href="members.html">現役隊員の方へ</a><a href="municipalities.html">市町職員の方へ</a><a href="training.html">研修・交流会</a></div>
+      <div><p><bdi class="nw" dir="ltr">ネットワーク</bdi>について</p><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a><a href="works.html">活動実績</a><a href="articles.html" aria-current="true">記事・お知らせ</a><a href="about.html">団体概要</a></div>
+    </nav>
+  </dialog>
 </header>
 <!-- ▲共通ヘッダー -->
 
@@ -72,41 +48,57 @@
     <nav class="breadcrumbs" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li><a href="articles.html">記事・お知らせ</a></li><li aria-current="page">活動レポート</li></ol></nav>
     <article>
       <header class="article-header">
+        <div class="report-heading">
         <p class="article-category">活動レポート</p>
-        <h1 class="article-title"><span>担当職員の自分なら、</span><span>どう動くか。</span><span>市町職員研修・<wbr>交流会で</span><span>4つのケースを<wbr>話し合いました</span></h1>
+        <h1 class="article-title"><span>担当職員の自分なら、</span><span>どう動くか。</span><span class="report-subtitle"><span>市町職員研修・交流会で</span><span>4つのケースを話し合いました</span></span></h1>
         <p class="article-meta"><time datetime="2026-11-19">2026年11月19日</time>公開</p>
         <p class="article-event-date">開催日：2026年11月17日（火）<br>開催地：栃木県庁北別館</p>
+        </div>
+        <figure><img src="images/report-2026-11-01.jpg" width="1500" height="770" alt="庁内調整をテーマに話す手塚（左）と、聞き手の吉冨さん（右）" fetchpriority="high" decoding="async"></figure>
       </header>
+      <div class="reading-grid">
+        <nav class="toc-area" aria-label="記事の目次">
+          <details class="reading-toc">
+            <summary>記事の目次</summary>
+            <ol>
+              <li><a href="#section-1">募集・採用</a></li>
+              <li><a href="#section-2">庁内調整</a></li>
+              <li><a href="#section-3">地域との関係づくり</a></li>
+              <li><a href="#section-4">経費</a></li>
+              <li><a href="#section-5">講評</a></li>
+            </ol>
+          </details>
+        </nav>
       <div class="article-body">
-      <p>2026年11月17日（火）、栃木県庁北別館で県主催の「地域おこし協力隊担当市町職員研修・交流会」が開かれ、私たちネットワークのメンバーが進行とトークセッションを担当しました。県内の市町で、協力隊の募集や受け入れ、活動の支援に関わる職員が集まりました。</p>
-      <p>研修を通した問いは、「そのとき、担当職員の自分はどう動くか」です。募集・採用、庁内調整、地域との関係づくり、経費の4つのテーマごとに、協力隊を経験したネットワークのメンバー3人と県の担当者が、栃木県人口未来アドバイザーの吉冨諒さんと対話しました。続いて参加者が架空のケースを読み、自分ならどう対応するかをグループで話し合いました。</p>
-      <h2><span>募集・採用｜</span><span>「〇〇活動全般」の<wbr>募集が生むずれ</span></h2>
-      <p>自身も協力隊を経験した吉冨さんは、地域の課題とやってほしいことを具体的に示す募集が増えてきた一方で、やってほしいことを詰め込むうちに言葉が抽象的になり、「〇〇活動全般」のような書き方になっている募集も、今なお見かけるといいます。</p>
-      <p>益子町の協力隊経験者で、募集の支援にも関わる六本木も、ミスマッチの原因として最も多く見るのはこの点だと話しました。住まいを移して協力隊に挑戦する人は、それぞれに強い思いを持っています。広い言葉には自分のやりたいことを重ねて読みがちで、着任後に具体的な仕事を示されたときに、思っていたことと違うと感じてしまいます。</p>
-      <p>そのずれを確かめる方法として、六本木が紹介したのは、面接の前に事前面談の時間をとることです。募集記事に書ききれない仕事の進め方や雰囲気を、一緒に活動する人の言葉で伝え、応募を考えている人には、ミッションに何を期待しているのか、移住した先でどんな暮らしを望んでいるのかを聞きます。叶えられそうなことと難しいことは率直に伝え、面接ではミッションを本人の言葉で説明してもらう。伝えたつもりのことが、どう受け取られているかまで確かめるためです。</p>
-      <p>吉冨さんは、隊員を受け入れる現場と制度を運用する課が分かれている場合には、二人三脚で募集をつくり、現場の期待を募集に乗せてほしいと話しました。応募が1人だと採用したくなるものですが、そういうときこそ、期待のずれを面接できちんと確かめておくよう勧めています。</p>
-      <p>ケースでは、課長、係長、観光協会がそれぞれ隊員に違う役割を期待している、観光分野の募集を取り上げました。グループからは、課内から観光協会まで目的をそろえることや、土日の勤務、隊員の席をどこに置くかまで決めておくことが挙がりました。</p>
-      <h2><span>庁内調整｜</span><span>隊員の企画を、</span><span>説明できる形に</span></h2>
-      <p>矢板市の協力隊経験者の手塚は、在任中、多いときで月に10本ほどの企画を担当職員に持ちかけていたそうです。通るものもあれば、通らないものもありました。分かれ目は、担当課が市長や課内に説明できる形、いわゆる「立て付け」をつくれるかどうか。市の方針や計画の後押しになりそうな企画には、担当職員が力を入れてくれました。市の計画を示しながら、どの文脈に乗せれば進められるかを一緒に考え、企画の見せ方を整えてくれたこともあったといいます。</p>
-      <figure><img src="images/report-2026-11-01.jpg" width="1500" height="770" alt="庁内調整をテーマに話す手塚（左）と、聞き手の吉冨さん（右）" loading="lazy" decoding="async"></figure>
-      <p>吉冨さんは、上位の計画から施策、事業へと段階を踏んで物事が動く行政の仕組みを、着任したばかりの隊員はほとんど知らないと指摘しました。職員には言うまでもないことでも、言葉にして伝え、説明できる形を一緒に考える。提案がうやむやなまま止まると、隊員は意欲を失ってしまうからです。</p>
-      <p>ケースは、担当職員も評価していた企画が、理由を十分に説明されないまま課長決裁で差し戻された場面です。グループからは、課長に理由を確かめて隊員に伝え、修正案を一緒に考える、企画を切り分けて小さく始める、といった意見が出ました。手塚は、担当職員の発案から生まれた企画も多かったことに触れ、職員の皆さんにも、自分も一緒に楽しめるかという目線で隊員の企画に関わってほしいと呼びかけました。</p>
-      <h2><span>地域との関係づくり｜</span><span>着任した隊員を、</span><span>地域にどう紹介するか</span></h2>
-      <p>那須町の協力隊経験者の木下は、町で最初の隊員として、活動内容をあらかじめ定めない形で着任しました。土地勘もないなか、最初の数か月はとにかく人に会い、活動の種を探して歩いたといいます。</p>
+      <p class="flow-text">2026年11月17日（火）、<wbr>栃木県庁北別館で<wbr>県主催の<wbr>「地域おこし協力隊<wbr><span class="flow-unit">担当市町職員研修・交流会」が</span><wbr>開かれ、<wbr>私たち<wbr><bdi class="nw" dir="ltr">ネットワーク</bdi>の<wbr>メンバーが<wbr>進行と<wbr>トークセッションを<wbr>担当しました。<wbr>県内の市町で、<wbr>協力隊の募集や<wbr>受け入れ、<wbr>活動の支援に<wbr>関わる職員が<wbr>集まりました。</p>
+      <p class="flow-text">研修を通した問いは、<wbr>「そのとき、<wbr>担当職員の自分は<wbr><span class="flow-unit">どう動くか」です。</span><wbr><span class="flow-unit">募集・採用、</span><wbr>庁内調整、<wbr>地域との関係づくり、<wbr>経費の4つの<wbr>テーマごとに、<wbr>協力隊を経験した<wbr><bdi class="nw" dir="ltr">ネットワーク</bdi>の<wbr>メンバー3人と<wbr>県の担当者が、<wbr>栃木県<wbr>人口未来アドバイザーの<wbr>吉冨諒さんと<wbr>対話しました。<wbr>続いて<wbr>参加者が<wbr>架空のケースを読み、<wbr>自分なら<wbr>どう対応するかを<wbr>グループで<wbr>話し合いました。</p>
+      <h2 id="section-1" tabindex="-1"><span class="chapter-label">募集・採用<span class="divider">｜</span></span><span>「〇〇活動全般」の<wbr>募集が生むずれ</span></h2>
+      <p>自身も協力隊を経験した吉冨さんは、地域の課題とやってほしいことを具体的に示す募集が増えてきた一方で、やってほしいことを詰め込むうちに言葉が抽象的になり、「〇〇活動全般」のような書き方になっている募集も、今なお見かける<span class="end-group">といいます。</span></p>
+      <p>益子町の協力隊経験者で、募集の支援にも関わる六本木も、ミスマッチの原因として最も多く見るのはこの点だと話しました。住まいを移して協力隊に挑戦する人は、それぞれに強い思いを持っています。広い言葉には自分のやりたいことを重ねて読みがちで、着任後に具体的な仕事を示されたときに、思っていたことと違うと感じて<span class="end-group">しまいます。</span></p>
+      <p>そのずれを確かめる方法として、六本木が紹介したのは、面接の前に事前面談の時間をとることです。募集記事に書ききれない仕事の進め方や雰囲気を、一緒に活動する人の言葉で伝え、応募を考えている人には、ミッションに何を期待しているのか、移住した先でどんな暮らしを望んでいるのかを聞きます。叶えられそうなことと難しいことは率直に伝え、面接ではミッションを本人の言葉で説明してもらう。伝えたつもりのことが、どう受け取られているかまで<span class="end-group">確かめるためです。</span></p>
+      <p>吉冨さんは、隊員を受け入れる現場と制度を運用する課が分かれている場合には、二人三脚で募集をつくり、現場の期待を募集に乗せてほしいと話しました。応募が1人だと採用したくなるものですが、そういうときこそ、期待のずれを面接できちんと確かめておくよう<span class="end-group">勧めています。</span></p>
+      <p>ケースでは、課長、係長、観光協会がそれぞれ隊員に違う役割を期待している、観光分野の募集を取り上げました。グループからは、課内から観光協会まで目的をそろえることや、土日の勤務、隊員の席をどこに置くかまで決めておくことが<span class="end-group">挙がりました。</span></p>
+      <h2 id="section-2" tabindex="-1"><span class="chapter-label">庁内調整<span class="divider">｜</span></span><span>隊員の企画を、</span><span>説明できる形に</span></h2>
+      <p>矢板市の協力隊経験者の手塚は、在任中、多いときで月に10本ほどの企画を担当職員に持ちかけていたそうです。通るものもあれば、通らないものもありました。分かれ目は、担当課が市長や課内に説明できる形、いわゆる<span class="flow-unit">「立て付け」を</span>つくれるかどうか。市の方針や計画の後押しになりそうな企画には、担当職員が力を入れてくれました。市の計画を示しながら、どの文脈に乗せれば進められるかを一緒に考え、企画の見せ方を整えてくれたこともあった<span class="end-group">といいます。</span></p>
+      <p>吉冨さんは、上位の計画から施策、事業へと段階を踏んで物事が動く行政の仕組みを、着任したばかりの隊員はほとんど知らないと指摘しました。職員には言うまでもないことでも、言葉にして伝え、説明できる形を一緒に考える。提案がうやむやなまま止まると、隊員は意欲を失って<span class="end-group">しまうからです。</span></p>
+      <p>ケースは、担当職員も評価していた企画が、理由を十分に説明されないまま課長決裁で差し戻された場面です。グループからは、課長に理由を確かめて隊員に伝え、修正案を一緒に考える、企画を切り分けて小さく始める、といった意見が出ました。手塚は、担当職員の発案から生まれた企画も多かったことに触れ、職員の皆さんにも、自分も一緒に楽しめるかという目線で隊員の企画に関わってほしいと<span class="end-group">呼びかけました。</span></p>
+      <h2 id="section-3" tabindex="-1"><span class="chapter-label">地域との関係づくり<span class="divider">｜</span></span><span>着任した隊員を、</span><span>地域にどう紹介するか</span></h2>
+      <p>那須町の協力隊経験者の木下は、町で最初の隊員として、活動内容をあらかじめ定めない形で着任しました。土地勘もないなか、最初の数か月はとにかく人に会い、活動の種を探して歩いた<span class="end-group">といいます。</span></p>
       <figure><img src="images/report-2026-11-02.jpg" width="1500" height="739" alt="地域との関係づくりをテーマに話す木下（左）と吉冨さん（右）" loading="lazy" decoding="async"></figure>
-      <p>困ったのは、着任を地域に知らせてもらったときの紹介のされ方でした。地域を活性化してくれる人として伝わったため、行く先々でさまざまな頼みごとが寄せられたのです。吉冨さんは、どんな役割で来た人なのかを役場が地域に説明しておくだけでも、状況は変わると話しました。木下も、地域のこれまでの経緯を教えてもらい、最初に地域を案内してもらえる体制が少しでもあれば、隊員は安心して地域に入っていけると続けました。</p>
-      <p>地域には、明文化されていない決まりごとがあります。吉冨さんによれば、それは中で暮らす人には当たり前すぎて気づきにくく、外から来た人のほうが違いに気づきやすいものです。そして職員の多くは、役場の受け入れ担当であると同時に、その地域の生活者でもあります。両方の立場を知る職員が隊員と地域の間に入ってくれると、活動のしやすさが大きく変わる。それが木下の実感です。</p>
-      <p>ケースは、隊員が企画した夏祭りの前夜祭で、音響機材を無償で借りるという口約束をめぐり、後から地域の人に費用を求められた場面です。グループからは、やり取りが文面で残っているか、なぜ依頼していない人が来たのかを確かめる、といった意見が出ました。木下は、口頭での合意を役場が事前にどこまで確認できるかを考えておくことと、地域に頼れる人をつくっておくことを挙げています。</p>
-      <h2><span>経費｜</span><span>活動費の相談を、</span><span>何に照らして判断するか</span></h2>
-      <p>県の担当者のもとには、資格取得や研修の受講料、パソコンや車両などの物品、任期後の起業準備、着任前の準備など、経費に関する問い合わせが市町から多く寄せられます。最終的に判断するのは市町です。そのうえで県の担当者は、地域おこし協力隊推進要綱に基づく特別交付税措置の対象となり得る経費であることを前提に、活動との関連、定住へのつながり、公費で負担する妥当性、任期後の取扱いの4つを判断のポイントとして示し、住民や議会に説明できるかを軸に考えることを勧めました。</p>
-      <p>吉冨さんは、よく使われる「ミッション」という言葉は要綱には定めがなく、要綱が定めているのは地域協力活動だと説明しました。経費を考えるときも、その活動が地域協力活動として自治体にどう位置づけられているかに立ち返ることになります。</p>
-      <p>ケースは、SNSでの観光情報の発信を担う着任2年目の隊員が、任期後のカフェ開業に向けた商品の試作やテスト販売の経費を、活動費から出したいと相談してくる場面です。グループの発表を聞いた県の担当者は、市町によって扱いが異なるところもあったと振り返りました。選択肢がいくつもあるからこそ、市町どうしで情報を交換し、県内に事例をためていってほしい。吉冨さんはそう話しました。</p>
+      <p>困ったのは、着任を地域に知らせてもらったときの紹介のされ方でした。地域を活性化してくれる人として伝わったため、行く先々でさまざまな頼みごとが寄せられたのです。吉冨さんは、どんな役割で来た人なのかを役場が地域に説明しておくだけでも、状況は変わると話しました。木下も、地域のこれまでの経緯を教えてもらい、最初に地域を案内してもらえる体制が少しでもあれば、隊員は安心して地域に入っていけると<span class="end-group">続けました。</span></p>
+      <p>地域には、明文化されていない決まりごとがあります。吉冨さんによれば、それは中で暮らす人には当たり前すぎて気づきにくく、外から来た人のほうが違いに気づきやすいものです。そして職員の多くは、役場の受け入れ担当であると同時に、その地域の生活者でもあります。両方の立場を知る職員が隊員と地域の間に入ってくれると、活動のしやすさが大きく変わる。それが<span class="end-group">木下の実感です。</span></p>
+      <p>ケースは、隊員が企画した夏祭りの前夜祭で、音響機材を無償で借りるという口約束をめぐり、後から地域の人に費用を求められた場面です。グループからは、やり取りが文面で残っているか、なぜ依頼していない人が来たのかを確かめる、といった意見が出ました。木下は、口頭での合意を役場が事前にどこまで確認できるかを考えておくことと、地域に頼れる人をつくっておくことを<span class="end-group">挙げています。</span></p>
+      <h2 id="section-4" tabindex="-1"><span class="chapter-label">経費<span class="divider">｜</span></span><span>活動費の相談を、</span><span>何に照らして判断するか</span></h2>
+      <p>県の担当者のもとには、資格取得や研修の受講料、パソコンや車両などの物品、任期後の起業準備、着任前の準備など、経費に関する問い合わせが市町から多く寄せられます。最終的に判断するのは市町です。そのうえで県の担当者は、<span class="flow-unit">地域おこし協力隊</span>推進要綱に基づく特別交付税措置の対象となり得る経費であることを前提に、活動との関連、定住へのつながり、公費で負担する妥当性、任期後の取扱いの4つを判断のポイントとして示し、住民や議会に説明できるかを軸に考えることを<span class="end-group">勧めました。</span></p>
+      <p>吉冨さんは、よく使われる「ミッション」という言葉は要綱には定めがなく、要綱が定めているのは地域協力活動だと説明しました。経費を考えるときも、その活動が地域協力活動として自治体にどう位置づけられているかに立ち返ることに<span class="end-group">なります。</span></p>
+      <p>ケースは、SNSでの観光情報の発信を担う着任2年目の隊員が、任期後のカフェ開業に向けた商品の試作やテスト販売の経費を、活動費から出したいと相談してくる場面です。グループの発表を聞いた県の担当者は、市町によって扱いが異なるところもあったと振り返りました。選択肢がいくつもあるからこそ、市町どうしで情報を交換し、県内に事例をためていってほしい。吉冨さんはそう<span class="end-group">話しました。</span></p>
       <figure><img src="images/report-2026-11-03.jpg" width="1500" height="975" alt="経費のケースについて、テーブルで話し合う参加者" loading="lazy" decoding="async"></figure>
-      <h2><span>講評｜</span><span>要綱を、</span><span>実現の道筋を考える<wbr>手がかりに</span></h2>
-      <p>講評で吉冨さんは、市町の枠を越えて自分の市町のやり方を出し合う担当者の様子に、今の栃木県の協力隊を取り巻く状況が表れていると話し、こうした場が次につながっていくことに期待を寄せました。そのうえで、要綱は協力隊の原点として読み込んでおく必要があり、書かれていないことを機械的に断る根拠にするより、どう位置づければ実現できるかを考えるために使ってほしいと呼びかけました。</p>
+      <h2 id="section-5" tabindex="-1"><span class="chapter-label">講評<span class="divider">｜</span></span><span>要綱を、実現の道筋を</span><span>考える手がかりに</span></h2>
+      <p>講評で吉冨さんは、市町の枠を越えて自分の市町のやり方を出し合う担当者の様子に、今の栃木県の協力隊を取り巻く状況が表れていると話し、こうした場が次につながっていくことに期待を寄せました。そのうえで、要綱は協力隊の原点として読み込んでおく必要があり、書かれていないことを機械的に断る根拠にするより、どう位置づければ実現できるかを考えるために使ってほしいと<span class="end-group">呼びかけました。</span></p>
       <figure><img src="images/report-2026-11-04.jpg" width="1500" height="1126" alt="講評で話す吉冨さん" loading="lazy" decoding="async"></figure>
-      <p>ネットワークのメンバーは、いずれも県内で協力隊を経験しています。隊員の立場で見てきた受け入れの工夫やすれ違いを、今回のような研修や日々の相談を通じて、市町の担当職員の皆さんと共有していきたいと考えています。</p>
-      <p>その取り組みの一つとして、研修の最後に、担当職員の皆さんに向けたメールマガジンを始めることをお知らせしました。協力隊の担当は、ほかの業務と兼ねながら受け持つことが多く、ほかの市町の担当者と話せる機会も限られています。一方で、隊員と役場、地域のあいだでは、毎年のように似たつまずきが起きます。メールマガジンでは、そうしたつまずきの事例と、動き方の工夫を毎月お届けします。つまずきが起きる前の備えとして、また迷ったときの判断の手がかりとして、役立てていただければと考えています。</p>
+      <p><bdi class="nw" dir="ltr">ネットワーク</bdi>のメンバーは、いずれも県内で協力隊を経験しています。隊員の立場で見てきた受け入れの工夫やすれ違いを、今回のような研修や日々の相談を通じて、市町の担当職員の皆さんと共有していきたいと<span class="end-group">考えています。</span></p>
+      <p>その取り組みの一つとして、研修の最後に、担当職員の皆さんに向けたメールマガジンを始めることをお知らせしました。協力隊の担当は、ほかの業務と兼ねながら受け持つことが多く、ほかの市町の担当者と話せる機会も限られています。一方で、隊員と役場、地域のあいだでは、毎年のように似たつまずきが起きます。メールマガジンでは、そうしたつまずきの事例と、動き方の工夫を毎月お届けします。つまずきが起きる前の備えとして、また迷ったときの判断の手がかりとして、役立てていただければと<span class="end-group">考えています。</span></p>
+      </div>
       </div>
     </article>
     <p class="article-back"><a href="articles.html">← 記事・お知らせ一覧へ</a></p>
@@ -116,25 +108,25 @@
 <!-- ▼共通フッター -->
 <footer class="site-footer">
   <div class="wide">
-    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span>とちぎ地域おこし協力隊<wbr>ネットワーク</a></p>
-    <nav class="footer-nav" aria-label="フッター">
+    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></a></p>
+    <nav class="footer-nav" id="site-map" aria-label="フッター">
       <ul>
         <li><a href="index.html">ホーム</a></li>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
+        <li><a href="kyoryokutai.html">地域おこし協力隊とは</a></li>
         <li><a href="applicants.html">応募を考える方へ</a></li>
         <li><a href="careers.html">先輩隊員の仕事</a></li>
         <li><a href="members.html">現役隊員の方へ</a></li>
         <li><a href="municipalities.html">市町職員の方へ</a></li>
         <li><a href="training.html">研修・交流会</a></li>
         <li><a href="contact.html">相談窓口</a></li>
-        <li><a href="business.html">ネットワークの活動</a></li>
+        <li><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a></li>
         <li><a href="works.html">活動実績</a></li>
         <li><a href="articles.html">記事・お知らせ</a></li>
         <li><a href="about.html">団体概要</a></li>
       </ul>
     </nav>
     <p class="footer-copy"><a href="contact.html#privacy">個人情報の取り扱い・アクセス解析</a></p>
-    <p class="footer-copy">© 2026 一般社団法人<wbr>とちぎ地域おこし協力隊<wbr>ネットワーク</p>
+    <p class="footer-copy">© 2026 一般社団法人<wbr><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></p>
   </div>
 </footer>
 <!-- ▲共通フッター -->

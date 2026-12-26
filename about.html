@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <script defer src="js/analytics.js"></script>
+  <link rel="preload" href="fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>団体概要 | 一般社団法人とちぎ地域おこし協力隊ネットワーク</title>
   <meta name="description" content="一般社団法人とちぎ地域おこし協力隊ネットワークの団体概要。法人の目的及び事業、代表理事をご紹介します。">
@@ -13,7 +15,7 @@
   <meta property="og:url" content="https://tochigi-kyoryokutai.or.jp/about">
   <link rel="canonical" href="https://tochigi-kyoryokutai.or.jp/about">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261218-headings">
+  <link rel="stylesheet" href="css/styles.css?v=20261226-release">
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -22,107 +24,86 @@
     "url": "https://tochigi-kyoryokutai.or.jp/"
   }
   </script>
+  <script defer src="js/top.js?v=20261226-release"></script>
+  <noscript><style>#browse { display: none; }</style></noscript>
 </head>
 <body>
 <!-- ▼共通ヘッダー -->
 <a class="skip-link" href="#main">本文へ移動</a>
-<header class="site-header">
-  <div class="wide masthead">
-    <p class="site-brand">
-      <a href="index.html">
-        <span class="site-brand-org">一般社団法人</span>
-        <span class="site-brand-name"><span>とちぎ地域おこし協力隊</span><span>ネットワーク</span></span>
-      </a>
-    </p>
-    <nav class="site-nav" aria-label="サイト内">
-      <ul>
-        <li><a href="business.html">ネットワークの活動</a></li>
-        <li><a href="works.html">活動実績</a></li>
-        <li><a href="articles.html">記事・お知らせ</a></li>
-        <li><a href="about.html" aria-current="page">団体概要</a></li>
-      </ul>
-      <ul>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
-        <li><a href="applicants.html">応募を考える方へ</a></li>
-        <li><a href="members.html">現役隊員の方へ</a></li>
-        <li><a href="municipalities.html">市町職員の方へ</a></li>
-        <li><a href="training.html">研修・交流会</a></li>
-        <li><a href="contact.html">相談窓口</a></li>
-      </ul>
-    </nav>
-    <details class="small-nav">
-      <summary>メニュー</summary>
-      <nav aria-label="サイト内">
-        <ul>
-          <li><a href="index.html">ホーム</a></li>
-          <li><a href="kyoryokutai.html">協力隊とは</a></li>
-          <li><a href="applicants.html">応募を考える方へ</a></li>
-          <li><a href="careers.html">先輩隊員の仕事</a></li>
-          <li><a href="members.html">現役隊員の方へ</a></li>
-          <li><a href="municipalities.html">市町職員の方へ</a></li>
-          <li><a href="training.html">研修・交流会</a></li>
-          <li><a href="contact.html">相談窓口</a></li>
-          <li><a href="business.html">ネットワークの活動</a></li>
-          <li><a href="works.html">活動実績</a></li>
-          <li><a href="articles.html">記事・お知らせ</a></li>
-          <li><a href="about.html" aria-current="page">団体概要</a></li>
-        </ul>
-      </nav>
-    </details>
+<header class="town">
+  <div class="frame mast">
+    <a class="network-name" href="index.html"><small>一般社団法人</small><span class="org-core">とちぎ地域おこし協力隊</span><span class="org-suffix"><bdi class="nw" dir="ltr">ネットワーク</bdi></span></a>
+    <nav class="fast" aria-label="主なページ"><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="articles.html">記事・お知らせ</a><a href="works.html">活動実績</a><a href="about.html" aria-current="page">団体概要</a></nav>
+    <div class="quick-actions"><a class="ask-us" href="contact.html"><svg width="23" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-8l-5.8 3.5.7-3.5H5a3 3 0 0 1-3-3V6.5a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M7 9h10m-10 4h6" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>相談窓口</a>
+    <button type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="directory" id="browse"><svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true"><path d="M1 3H23M1 9H23M1 15H23" stroke="currentColor" stroke-width="1.5"/></svg>メニュー</button><noscript><a class="ask-us" href="#site-map">メニュー</a></noscript></div>
   </div>
+  <dialog id="directory" aria-label="サイト内メニュー">
+    <div class="menu-top"><span>メニュー</span><button type="button" id="hide"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M3 3l14 14M3 17 17 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>閉じる</button></div>
+    <nav aria-label="全ページ">
+      <div><p>協力隊を知る</p><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="applicants.html">応募を考える方へ</a><a href="careers.html">先輩隊員の仕事</a></div>
+      <div><p>活動中の方・受け入れる方</p><a href="contact.html">相談窓口</a><a href="members.html">現役隊員の方へ</a><a href="municipalities.html">市町職員の方へ</a><a href="training.html">研修・交流会</a></div>
+      <div><p><bdi class="nw" dir="ltr">ネットワーク</bdi>について</p><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a><a href="works.html">活動実績</a><a href="articles.html">記事・お知らせ</a><a href="about.html" aria-current="page">団体概要</a></div>
+    </nav>
+  </dialog>
 </header>
 <!-- ▲共通ヘッダー -->
 
-<main id="main">
+<main id="main" class="information">
 
-  <section class="band" aria-labelledby="page-heading">
+  <section class="band info-head" aria-labelledby="page-heading">
     <div class="container">
       <h1 id="page-heading">団体概要</h1>
-      <p>2025年3月31日に、協力隊経験者を中心に「とちぎ地域おこし協力隊ネットワーク」が発足しました。2026年4月1日の法人設立後も、栃木県内の隊員と市町職員からの相談を受け、県の研修や交流会の運営に携わっています。</p>
-      <p><a href="works.html">発足からの活動実績を見る</a></p>
+      <div class="info-copy">
+        <p class="founding"><span class="flow-line">2025年3月31日に、<wbr>協力隊経験者を<wbr>中心に<wbr>「とちぎ地域おこし協力隊<wbr><bdi class="nw" dir="ltr">ネットワーク</bdi>」が発足しました。</span><span class="flow-line">2026年4月1日の<wbr>法人設立後も、<wbr>栃木県内の<wbr>隊員と市町職員からの<wbr>相談を受け、<wbr>県の研修や<wbr>交流会の運営に<wbr>携わっています。</span></p>
+        <p><a href="works.html">発足からの活動実績を見る</a></p>
+      </div>
     </div>
   </section>
 
-  <section class="band band--surface" aria-labelledby="org-heading">
+  <section class="band info-body" aria-labelledby="org-heading">
     <div class="container">
       <h2 id="org-heading">法人概要</h2>
-      <dl class="org-table">
-        <dt>名称</dt>
-        <dd class="keep-all">一般社団法人<wbr>とちぎ地域おこし協力隊<wbr>ネットワーク</dd>
-        <dt>法人番号</dt>
-        <dd>5060005010430</dd>
-        <dt>設立</dt>
-        <dd><time datetime="2026-04-01">令和8(2026)年4月1日</time></dd>
-        <dt>代表理事</dt>
-        <dd>
-          手塚 将之(矢板市地域おこし協力隊OB)<br>
-          木下 愛貴(那須町地域おこし協力隊OB)<br>
-          六本木 信幸(益子町地域おこし協力隊OB)
-        </dd>
-      </dl>
+      <div class="info-copy">
+        <dl class="org-table">
+          <dt>名称</dt>
+          <dd class="keep-all">一般社団法人<wbr><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></dd>
+          <dt>法人番号</dt>
+          <dd>5060005010430</dd>
+          <dt>設立</dt>
+          <dd><time datetime="2026-04-01">令和8(2026)年4月1日</time></dd>
+          <dt>代表理事</dt>
+          <dd class="directors">
+            <span>手塚 将之</span><wbr><span>(矢板市地域おこし協力隊OB)</span><br>
+            <span>木下 愛貴</span><wbr><span>(那須町地域おこし協力隊OB)</span><br>
+            <span>六本木 信幸</span><wbr><span>(益子町地域おこし協力隊OB)</span>
+          </dd>
+        </dl>
+      </div>
     </div>
   </section>
 
-  <section class="band" aria-labelledby="purpose-heading">
+  <section class="band info-body" aria-labelledby="purpose-heading">
     <div class="container">
       <h2 id="purpose-heading">目的及び事業</h2>
-      <h3>目的(定款第3条)</h3>
-      <p>当法人は、栃木県内における地域おこし協力隊及び地域活性化に取り組む人材の活動支援、育成を行うとともに、行政や地域事業者との連携を促進し、持続可能な地域社会の形成に寄与することを目的とする。</p>
+      <div class="info-copy">
+        <h3>目的(定款第3条)</h3>
+        <p class="flow-text">当法人は、<wbr>栃木県内における<wbr>地域おこし協力隊及び<wbr>地域活性化に取り組む<wbr>人材の活動支援、<wbr>育成を行うとともに、<wbr>行政や地域事業者との<wbr>連携を促進し、<wbr>持続可能な地域社会の<wbr>形成に寄与することを<wbr>目的とする。</p>
 
-      <h3>事業(定款第4条)</h3>
-      <p>当法人が定款に定める事業は、次のとおりです。現在実施している事業は<a href="business.html">「ネットワークの活動」</a>をご覧ください。</p>
-      <ol>
-        <li>地域おこし協力隊員に対する研修、相談、活動支援及びキャリア形成支援事業</li>
-        <li>自治体及び地域団体に対する地域おこし協力隊制度の導入・運用支援及びコンサルティング事業</li>
-        <li>日常生活支援総合事業等の行政事務・地域課題解決業務の受託及び代行事業</li>
-        <li>地域活性化を担う人材の育成、発掘及び紹介事業</li>
-        <li>地域おこし協力隊OBOG及び地域事業者間のネットワーク構築・連携促進事業</li>
-        <li>地域の特産品等の企画、開発、製造及び販売事業</li>
-        <li>講演会、セミナー、イベント等の企画、運営及び受託事業</li>
-        <li>前各号に掲げる事業に附帯又は関連する一切の事業</li>
-      </ol>
-      <div class="page-cta">
-        <a class="button" href="business.html">支援内容を見る</a>
+        <h3>事業(定款第4条)</h3>
+        <p class="statutes"><span class="flow-line">当法人が定款に定める事業は、<wbr>次のとおりです。</span><span class="flow-line">現在実施している事業は<wbr><a href="business.html"><span class="nw-link">「<bdi class="nw" dir="ltr">ネットワーク</bdi>の活動」</span></a>をご覧ください。</span></p>
+        <ol>
+          <li class="flow-text">地域おこし協力隊員に対する<wbr>研修、相談、<wbr>活動支援及び<wbr>キャリア形成支援事業</li>
+          <li class="flow-text">自治体及び地域団体に対する<wbr>地域おこし協力隊制度の<wbr><span class="flow-unit">導入・運用支援及び</span><wbr>コンサルティング事業</li>
+          <li class="flow-text">日常生活支援総合事業等の<wbr>行政事務・<wbr>地域課題解決業務の<wbr>受託及び代行事業</li>
+          <li class="flow-text">地域活性化を担う<wbr>人材の育成、<wbr>発掘及び紹介事業</li>
+          <li class="flow-text">地域おこし協力隊OBOG及び<wbr>地域事業者間の<wbr><bdi class="nw" dir="ltr">ネットワーク</bdi>構築・<wbr>連携促進事業</li>
+          <li class="flow-text">地域の特産品等の<wbr>企画、開発、<wbr>製造及び販売事業</li>
+          <li class="flow-text">講演会、セミナー、<wbr>イベント等の企画、<wbr>運営及び受託事業</li>
+          <li class="flow-text">前各号に掲げる事業に<wbr>附帯又は関連する<wbr>一切の事業</li>
+        </ol>
+        <div class="page-cta">
+          <a class="button" href="business.html">支援内容を見る</a>
+        </div>
       </div>
     </div>
   </section>
@@ -132,25 +113,25 @@
 <!-- ▼共通フッター -->
 <footer class="site-footer">
   <div class="wide">
-    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span>とちぎ地域おこし協力隊<wbr>ネットワーク</a></p>
-    <nav class="footer-nav" aria-label="フッター">
+    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></a></p>
+    <nav class="footer-nav" id="site-map" aria-label="フッター">
       <ul>
         <li><a href="index.html">ホーム</a></li>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
+        <li><a href="kyoryokutai.html">地域おこし協力隊とは</a></li>
         <li><a href="applicants.html">応募を考える方へ</a></li>
         <li><a href="careers.html">先輩隊員の仕事</a></li>
         <li><a href="members.html">現役隊員の方へ</a></li>
         <li><a href="municipalities.html">市町職員の方へ</a></li>
         <li><a href="training.html">研修・交流会</a></li>
         <li><a href="contact.html">相談窓口</a></li>
-        <li><a href="business.html">ネットワークの活動</a></li>
+        <li><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a></li>
         <li><a href="works.html">活動実績</a></li>
         <li><a href="articles.html">記事・お知らせ</a></li>
         <li><a href="about.html">団体概要</a></li>
       </ul>
     </nav>
     <p class="footer-copy"><a href="contact.html#privacy">個人情報の取り扱い・アクセス解析</a></p>
-    <p class="footer-copy">© 2026 一般社団法人<wbr>とちぎ地域おこし協力隊<wbr>ネットワーク</p>
+    <p class="footer-copy">© 2026 一般社団法人<wbr><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></p>
   </div>
 </footer>
 <!-- ▲共通フッター -->

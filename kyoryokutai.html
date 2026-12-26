@@ -3,6 +3,8 @@
 <head>
   <meta charset="utf-8">
   <script defer src="js/analytics.js"></script>
+  <link rel="preload" href="fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin>
+
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>地域おこし協力隊とは | 一般社団法人とちぎ地域おこし協力隊ネットワーク</title>
   <meta name="description" content="栃木県の地域おこし協力隊について、制度の目的、活動期間と働き方、応募から任期終了までの流れを紹介します。">
@@ -13,55 +15,28 @@
   <meta property="og:url" content="https://tochigi-kyoryokutai.or.jp/kyoryokutai">
   <link rel="canonical" href="https://tochigi-kyoryokutai.or.jp/kyoryokutai">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261218-headings">
+  <link rel="stylesheet" href="css/styles.css?v=20261226-release">
+  <script defer src="js/top.js?v=20261226-release"></script>
+  <noscript><style>#browse { display: none; }</style></noscript>
 </head>
 <body>
 <!-- ▼共通ヘッダー -->
 <a class="skip-link" href="#main">本文へ移動</a>
-<header class="site-header">
-  <div class="wide masthead">
-    <p class="site-brand">
-      <a href="index.html">
-        <span class="site-brand-org">一般社団法人</span>
-        <span class="site-brand-name"><span>とちぎ地域おこし協力隊</span><span>ネットワーク</span></span>
-      </a>
-    </p>
-    <nav class="site-nav" aria-label="サイト内">
-      <ul>
-        <li><a href="business.html">ネットワークの活動</a></li>
-        <li><a href="works.html">活動実績</a></li>
-        <li><a href="articles.html">記事・お知らせ</a></li>
-        <li><a href="about.html">団体概要</a></li>
-      </ul>
-      <ul>
-        <li><a href="kyoryokutai.html" aria-current="page">協力隊とは</a></li>
-        <li><a href="applicants.html">応募を考える方へ</a></li>
-        <li><a href="members.html">現役隊員の方へ</a></li>
-        <li><a href="municipalities.html">市町職員の方へ</a></li>
-        <li><a href="training.html">研修・交流会</a></li>
-        <li><a href="contact.html">相談窓口</a></li>
-      </ul>
-    </nav>
-    <details class="small-nav">
-      <summary>メニュー</summary>
-      <nav aria-label="サイト内">
-        <ul>
-          <li><a href="index.html">ホーム</a></li>
-          <li><a href="kyoryokutai.html" aria-current="page">協力隊とは</a></li>
-          <li><a href="applicants.html">応募を考える方へ</a></li>
-          <li><a href="careers.html">先輩隊員の仕事</a></li>
-          <li><a href="members.html">現役隊員の方へ</a></li>
-          <li><a href="municipalities.html">市町職員の方へ</a></li>
-          <li><a href="training.html">研修・交流会</a></li>
-          <li><a href="contact.html">相談窓口</a></li>
-          <li><a href="business.html">ネットワークの活動</a></li>
-          <li><a href="works.html">活動実績</a></li>
-          <li><a href="articles.html">記事・お知らせ</a></li>
-          <li><a href="about.html">団体概要</a></li>
-        </ul>
-      </nav>
-    </details>
+<header class="town">
+  <div class="frame mast">
+    <a class="network-name" href="index.html"><small>一般社団法人</small><span class="org-core">とちぎ地域おこし協力隊</span><span class="org-suffix"><bdi class="nw" dir="ltr">ネットワーク</bdi></span></a>
+    <nav class="fast" aria-label="主なページ"><a href="kyoryokutai.html" aria-current="page">地域おこし協力隊とは</a><a href="articles.html">記事・お知らせ</a><a href="works.html">活動実績</a><a href="about.html">団体概要</a></nav>
+    <div class="quick-actions"><a class="ask-us" href="contact.html"><svg width="23" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-8l-5.8 3.5.7-3.5H5a3 3 0 0 1-3-3V6.5a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M7 9h10m-10 4h6" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>相談窓口</a>
+    <button type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="directory" id="browse"><svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true"><path d="M1 3H23M1 9H23M1 15H23" stroke="currentColor" stroke-width="1.5"/></svg>メニュー</button><noscript><a class="ask-us" href="#site-map">メニュー</a></noscript></div>
   </div>
+  <dialog id="directory" aria-label="サイト内メニュー">
+    <div class="menu-top"><span>メニュー</span><button type="button" id="hide"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M3 3l14 14M3 17 17 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>閉じる</button></div>
+    <nav aria-label="全ページ">
+      <div><p>協力隊を知る</p><a href="kyoryokutai.html" aria-current="page">地域おこし協力隊とは</a><a href="applicants.html">応募を考える方へ</a><a href="careers.html">先輩隊員の仕事</a></div>
+      <div><p>活動中の方・受け入れる方</p><a href="contact.html">相談窓口</a><a href="members.html">現役隊員の方へ</a><a href="municipalities.html">市町職員の方へ</a><a href="training.html">研修・交流会</a></div>
+      <div><p><bdi class="nw" dir="ltr">ネットワーク</bdi>について</p><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a><a href="works.html">活動実績</a><a href="articles.html">記事・お知らせ</a><a href="about.html">団体概要</a></div>
+    </nav>
+  </dialog>
 </header>
 <!-- ▲共通ヘッダー -->
 
@@ -69,8 +44,8 @@
   <div class="guide-start">
     <div class="wide guide-heading">
       <nav aria-label="現在位置" class="breadcrumbs"><ol><li><a href="index.html">ホーム</a></li><li>地域おこし協力隊とは</li></ol></nav>
-      <h1><span>地域おこし協力隊とは</span></h1>
-      <p class="introduction">地域おこし協力隊は、都市部などから移り住んだ人が、自治体から委嘱を受けて地域の人と一緒に活動する国の制度です。農林業の振興や住民の暮らしを支える活動を通じて、任期を終えた後もその地域に住み続けることを目指します。</p>
+      <h1 class="long-title"><span>地域おこし<wbr>協力隊とは</span></h1>
+      <p class="introduction phrases"><span class="flow-line">地域おこし協力隊は、<wbr>都市部などから<wbr>移り住んだ人が、<wbr>自治体から委嘱を受けて<wbr>地域の人と一緒に<wbr>活動する国の制度です。</span><span class="flow-line">農林業の振興や<wbr>住民の暮らしを<wbr>支える活動を通じて、<wbr>任期を終えた後も<wbr>その地域に<wbr>住み続けることを目指します。</span></p>
 
     </div>
   </div>
@@ -86,14 +61,14 @@
     <div class="chapters">
       <section id="work" aria-labelledby="work-heading">
         <h2 id="work-heading"><span>栃木での活動</span></h2>
-        <p>2026年10月1日時点で、栃木県内の<a href="https://www.pref.tochigi.lg.jp/a03/kyoryokutai.html" rel="external">19市町で101人</a>の隊員が活動しています。活動内容は地域によって異なります。</p>
+        <p class="flow-text">2026年10月1日時点で、<wbr>栃木県内の<wbr><a href="https://www.pref.tochigi.lg.jp/a03/kyoryokutai.html" rel="external">19市町で101人</a>の隊員が<wbr>活動しています。<wbr>活動内容は<wbr>地域によって異なります。</p>
       </section>
       <section id="period" aria-labelledby="period-heading">
         <h2 id="period-heading"><span>期間と働き方</span></h2>
-        <p>活動期間はおおむね1年から3年です。最初の任期や更新の条件は、募集する市町によって異なります。</p>
+        <p class="flow-text">活動期間は<wbr>おおむね1年から3年です。<wbr>最初の任期や<wbr>更新の条件は、<wbr>募集する市町によって<wbr>異なります。</p>
         <dl class="topics">
-          <div><dt>活動内容</dt><dd>地域の特産品の開発、農林業、住民の生活支援などがあります。担当する仕事がどこまで決まっているかは、募集ごとに異なります。</dd></div>
-          <div><dt>契約と報酬</dt><dd>契約の相手や働き方は募集によって変わります。雇用の有無、報酬、活動日数、保険、兼業の扱いを募集要項で見比べてください。</dd></div>
+          <div><dt>活動内容</dt><dd class="flow-text">地域の特産品の開発、<wbr>農林業、<wbr>住民の生活支援などが<wbr>あります。<wbr>担当する仕事が<wbr>どこまで決まっているかは、<wbr>募集ごとに異なります。</dd></div>
+          <div><dt>契約と報酬</dt><dd class="flow-text">契約の相手や働き方は<wbr>募集によって変わります。<wbr>雇用の有無、報酬、<wbr>活動日数、保険、<wbr>兼業の扱いを<wbr>募集要項で<wbr>見比べてください。</dd></div>
         </dl>
       </section>
       <section id="move" aria-labelledby="move-heading">
@@ -101,23 +76,23 @@
         <ol class="steps">
           <li>
             <h3>募集を探して応募する</h3>
-            <p>市町の募集要項で活動内容や応募条件を確かめます。今の住所と転居先の組み合わせなどで応募できるかどうかが変わります。これを「地域要件」といいます。転居の前に、募集する市町に確認してください。</p>
+            <p class="flow-text">市町の募集要項で<wbr>活動内容や<wbr>応募条件を確かめます。<wbr>今の住所と転居先の<wbr>組み合わせなどで<wbr>応募できるかどうかが<wbr>変わります。<wbr>これを<wbr><span class="flow-unit">「地域要件」といいます。</span><wbr>転居の前に、<wbr>募集する市町に<wbr>確認してください。</p>
           </li>
           <li>
             <h3>選考を経て着任する</h3>
-            <p>書類選考や面接などを経て採用が決まったら、市町と引っ越しや住民票を移す時期を相談します。自治体から隊員として委嘱を受け、活動を始めます。</p>
+            <p class="flow-text">書類選考や<wbr>面接などを経て<wbr>採用が決まったら、<wbr>市町と引っ越しや<wbr>住民票を移す時期を<wbr>相談します。<wbr>自治体から隊員として<wbr>委嘱を受け、<wbr>活動を始めます。</p>
           </li>
           <li>
             <h3>地域で活動する</h3>
-            <p>市町の担当者や受け入れ先と役割を確かめ、地域の人と仕事を進めます。任期後も続けたい仕事があれば、活動中に準備を始めることもできます。</p>
+            <p class="flow-text">市町の担当者や<wbr>受け入れ先と<wbr>役割を確かめ、<wbr>地域の人と<wbr>仕事を進めます。<wbr>任期後も続けたい<wbr>仕事があれば、<wbr>活動中に準備を<wbr>始めることもできます。</p>
           </li>
           <li>
             <h3>任期を終えたら</h3>
-            <p>地域の会社に就職する人も、活動中の経験を生かして自分で事業を始める人もいます。</p>
+            <p class="flow-text">地域の会社に<wbr>就職する人も、<wbr>活動中の経験を<wbr>生かして自分で<wbr>事業を始める人もいます。</p>
           </li>
         </ol>
         <ul class="paths">
-          <li><a href="https://www.iju-join.jp/section/qa/" rel="external">地域おこし協力隊のよくある質問（JOIN）</a></li>
+          <li><a href="https://www.iju-join.jp/section/qa/" rel="external"><span class="phrases">地域おこし協力隊の<wbr>よくある質問（JOIN）</span></a></li>
         </ul>
         <p class="action"><a class="button" href="applicants.html">応募を考えている方へ</a></p>
       </section>
@@ -128,25 +103,25 @@
 <!-- ▼共通フッター -->
 <footer class="site-footer">
   <div class="wide">
-    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span>とちぎ地域おこし協力隊<wbr>ネットワーク</a></p>
-    <nav class="footer-nav" aria-label="フッター">
+    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></a></p>
+    <nav class="footer-nav" id="site-map" aria-label="フッター">
       <ul>
         <li><a href="index.html">ホーム</a></li>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
+        <li><a href="kyoryokutai.html">地域おこし協力隊とは</a></li>
         <li><a href="applicants.html">応募を考える方へ</a></li>
         <li><a href="careers.html">先輩隊員の仕事</a></li>
         <li><a href="members.html">現役隊員の方へ</a></li>
         <li><a href="municipalities.html">市町職員の方へ</a></li>
         <li><a href="training.html">研修・交流会</a></li>
         <li><a href="contact.html">相談窓口</a></li>
-        <li><a href="business.html">ネットワークの活動</a></li>
+        <li><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a></li>
         <li><a href="works.html">活動実績</a></li>
         <li><a href="articles.html">記事・お知らせ</a></li>
         <li><a href="about.html">団体概要</a></li>
       </ul>
     </nav>
     <p class="footer-copy"><a href="contact.html#privacy">個人情報の取り扱い・アクセス解析</a></p>
-    <p class="footer-copy">© 2026 一般社団法人<wbr>とちぎ地域おこし協力隊<wbr>ネットワーク</p>
+    <p class="footer-copy">© 2026 一般社団法人<wbr><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></p>
   </div>
 </footer>
 <!-- ▲共通フッター -->

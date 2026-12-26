@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 530" preserveAspectRatio="none" fill="none">
+  <defs>
+    <clipPath id="land"><path d="M0 0H477C602 89 671 187 670 298C669 384 638 453 562 530H0Z"/></clipPath>
+    <path id="row" d="M-16 413Q49 404 134 433T335 468Q515 463 694 365"/>
+  </defs>
+  <g clip-path="url(#land)">
+    <path d="M0 0H720V530H0Z" fill="#103f34"/>
+    <g stroke="#9ac8a6" stroke-width="1.15" opacity=".28">
+      <path d="M-16 413Q49 404 134 433T335 468Q515 463 694 365"/>
+      <use href="#row" y="10"/><use href="#row" y="20"/><use href="#row" y="30"/>
+      <use href="#row" y="40"/><use href="#row" y="50"/><use href="#row" y="60"/>
+      <use href="#row" y="70"/><use href="#row" y="80"/><use href="#row" y="90"/>
+      <use href="#row" y="100"/><use href="#row" y="110"/><use href="#row" y="120"/>
+      <use href="#row" y="130"/><use href="#row" y="140"/><use href="#row" y="150"/>
+    </g>
+    <path d="M-5 447C149 494 249 378 376 410S565 464 735 402V535H-5Z" fill="#18513f"/>
+    <g stroke="#9ac8a6" stroke-width="1.15" opacity=".34">
+      <path d="M-5 447C149 494 249 378 376 410S565 464 735 402"/>
+      <path d="M-5 462C149 509 249 387 376 418S565 478 735 413"/>
+      <path d="M-5 477C149 524 249 396 376 426S565 492 735 424"/>
+      <path d="M-5 492C149 539 249 405 376 434S565 506 735 435"/>
+      <path d="M-5 507C149 554 249 414 376 442S565 520 735 446"/>
+      <path d="M-5 522C149 569 249 423 376 450S565 534 735 457"/>
+      <path d="M-5 537C149 584 249 432 376 458S565 548 735 468"/>
+      <path d="M-5 552C149 599 249 441 376 466S565 562 735 479"/>
+      <path d="M-5 567C149 614 249 450 376 474S565 576 735 490"/>
+      <path d="M-5 582C149 629 249 459 376 482S565 590 735 501"/>
+      <path d="M-5 597C149 644 249 468 376 490S565 604 735 512"/>
+      <path d="M-5 612C149 659 249 477 376 498S565 618 735 523"/>
+      <path d="M-5 627C149 674 249 486 376 506S565 632 735 534"/>
+      <path d="M-5 642C149 689 249 495 376 514S565 646 735 545"/>
+    </g>
+    <path d="M-5 498C125 457 237 482 344 514S553 514 709 444V550H-5Z" fill="#0b332b"/>
+    <path d="M-5 498C125 457 237 482 344 514S553 514 709 444" stroke="#95b77f" stroke-width="1.25" opacity=".7"/>
+  </g>
+</svg>

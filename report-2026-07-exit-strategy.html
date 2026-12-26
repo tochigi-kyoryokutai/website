@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
+  <script defer src="js/analytics.js"></script>
+  <link rel="preload" href="fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>協力隊の経験を、地域で続ける仕事へ。塩谷町・矢板市で先輩隊員を訪ねました | 一般社団法人とちぎ地域おこし協力隊ネットワーク</title>
   <meta name="description" content="塩谷町・矢板市で、飲食、農業、ものづくり、DX支援に取り組む協力隊経験者を訪問。現役時代の活動と現在の仕事を紹介します。">
@@ -12,58 +14,32 @@
   <meta property="og:url" content="https://tochigi-kyoryokutai.or.jp/report-2026-07-exit-strategy">
   <link rel="canonical" href="https://tochigi-kyoryokutai.or.jp/report-2026-07-exit-strategy">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261218-headings">
-  <script defer src="js/analytics.js"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261226-release">
+
   <meta property="og:image" content="https://tochigi-kyoryokutai.or.jp/images/report-2026-07-03.jpg">
   <meta property="og:image:alt" content="農園のハウスを見学する研修参加者">
+  <script defer src="js/reading.js?v=20261226-release"></script>
+  <script defer src="js/top.js?v=20261226-release"></script>
+  <noscript><style>#browse { display: none; }</style></noscript>
 </head>
 <body>
 <!-- ▼共通ヘッダー -->
 <a class="skip-link" href="#main">本文へ移動</a>
-<header class="site-header">
-  <div class="wide masthead">
-    <p class="site-brand">
-      <a href="index.html">
-        <span class="site-brand-org">一般社団法人</span>
-        <span class="site-brand-name"><span>とちぎ地域おこし協力隊</span><span>ネットワーク</span></span>
-      </a>
-    </p>
-    <nav class="site-nav" aria-label="サイト内">
-      <ul>
-        <li><a href="business.html">ネットワークの活動</a></li>
-        <li><a href="works.html">活動実績</a></li>
-        <li><a href="articles.html" aria-current="true">記事・お知らせ</a></li>
-        <li><a href="about.html">団体概要</a></li>
-      </ul>
-      <ul>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
-        <li><a href="applicants.html">応募を考える方へ</a></li>
-        <li><a href="members.html">現役隊員の方へ</a></li>
-        <li><a href="municipalities.html">市町職員の方へ</a></li>
-        <li><a href="training.html">研修・交流会</a></li>
-        <li><a href="contact.html">相談窓口</a></li>
-      </ul>
-    </nav>
-    <details class="small-nav">
-      <summary>メニュー</summary>
-      <nav aria-label="サイト内">
-        <ul>
-          <li><a href="index.html">ホーム</a></li>
-          <li><a href="kyoryokutai.html">協力隊とは</a></li>
-          <li><a href="applicants.html">応募を考える方へ</a></li>
-          <li><a href="careers.html">先輩隊員の仕事</a></li>
-          <li><a href="members.html">現役隊員の方へ</a></li>
-          <li><a href="municipalities.html">市町職員の方へ</a></li>
-          <li><a href="training.html">研修・交流会</a></li>
-          <li><a href="contact.html">相談窓口</a></li>
-          <li><a href="business.html">ネットワークの活動</a></li>
-          <li><a href="works.html">活動実績</a></li>
-          <li><a href="articles.html" aria-current="true">記事・お知らせ</a></li>
-          <li><a href="about.html">団体概要</a></li>
-        </ul>
-      </nav>
-    </details>
+<header class="town">
+  <div class="frame mast">
+    <a class="network-name" href="index.html"><small>一般社団法人</small><span class="org-core">とちぎ地域おこし協力隊</span><span class="org-suffix"><bdi class="nw" dir="ltr">ネットワーク</bdi></span></a>
+    <nav class="fast" aria-label="主なページ"><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="articles.html" aria-current="true">記事・お知らせ</a><a href="works.html">活動実績</a><a href="about.html">団体概要</a></nav>
+    <div class="quick-actions"><a class="ask-us" href="contact.html"><svg width="23" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-8l-5.8 3.5.7-3.5H5a3 3 0 0 1-3-3V6.5a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M7 9h10m-10 4h6" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>相談窓口</a>
+    <button type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="directory" id="browse"><svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true"><path d="M1 3H23M1 9H23M1 15H23" stroke="currentColor" stroke-width="1.5"/></svg>メニュー</button><noscript><a class="ask-us" href="#site-map">メニュー</a></noscript></div>
   </div>
+  <dialog id="directory" aria-label="サイト内メニュー">
+    <div class="menu-top"><span>メニュー</span><button type="button" id="hide"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M3 3l14 14M3 17 17 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>閉じる</button></div>
+    <nav aria-label="全ページ">
+      <div><p>協力隊を知る</p><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="applicants.html">応募を考える方へ</a><a href="careers.html">先輩隊員の仕事</a></div>
+      <div><p>活動中の方・受け入れる方</p><a href="contact.html">相談窓口</a><a href="members.html">現役隊員の方へ</a><a href="municipalities.html">市町職員の方へ</a><a href="training.html">研修・交流会</a></div>
+      <div><p><bdi class="nw" dir="ltr">ネットワーク</bdi>について</p><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a><a href="works.html">活動実績</a><a href="articles.html" aria-current="true">記事・お知らせ</a><a href="about.html">団体概要</a></div>
+    </nav>
+  </dialog>
 </header>
 <!-- ▲共通ヘッダー -->
 
@@ -72,43 +48,57 @@
     <nav class="breadcrumbs" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li><a href="articles.html">記事・お知らせ</a></li><li aria-current="page">活動レポート</li></ol></nav>
     <article>
       <header class="article-header">
+        <div class="report-heading">
         <p class="article-category">活動レポート</p>
-        <h1 class="article-title"><span>協力隊の経験を、</span><span>地域で続ける仕事へ。</span><span>塩谷町・矢板市で</span><span>先輩隊員を訪ねました</span></h1>
+        <h1 class="article-title"><span>協力隊の経験を、</span><span>地域で続ける仕事へ。</span><span class="report-subtitle"><span>塩谷町・矢板市で</span><span>先輩隊員を訪ねました</span></span></h1>
         <p class="article-meta"><time datetime="2026-10-30">2026年10月30日</time>公開</p>
-        <p class="article-event-date">開催日：2026年7月13日（月）・14日（火）<br>開催地：塩谷町・矢板市</p>
+        <p class="article-event-date">開催日：<span>2026年7月13日（月）・14日（火）</span><br>開催地：塩谷町・矢板市</p>
+        </div>
+        <figure><img src="images/report-2026-07-01.jpg" width="1600" height="1066" alt="資料を囲んで話を聞く研修参加者" fetchpriority="high" decoding="async"></figure>
       </header>
+      <div class="reading-grid">
+        <nav class="toc-area" aria-label="記事の目次">
+          <details class="reading-toc">
+            <summary>記事の目次</summary>
+            <ol>
+              <li><a href="#section-1">1日目　飲食・農業</a></li>
+              <li><a href="#section-2">2日目　ものづくりと専門性</a></li>
+              <li><a href="#section-3">任期後につなぐために</a></li>
+            </ol>
+          </details>
+        </nav>
       <div class="article-body">
-      <p>2026年7月13日（月）・14日（火）の2日間、塩谷町と矢板市で「地域おこし協力隊分野別出口戦略研修」を実施しました。地域おこし協力隊員と市町職員を対象に、任期を終えた先輩隊員の仕事や活動の現場を訪ね、自分自身の任期後を考える研修です。</p>
-      <p>訪問先は、飲食店を営む髙村亮さん、新規就農した鈴木雄太さん、木製品づくりに取り組む室井拓也さん、DXコンサルティング等を行う四十万直人さん。2日間の行程に沿って、それぞれの活動を紹介します。</p>
-      <h2><span>1日目｜7月13日（月）</span> <span>塩谷町の活動と、</span><span>飲食・農業の仕事を<wbr>訪ねる</span></h2>
-      <h3><span>塩谷町<wbr>まちづくりセンター｜</span><span>隊員を支える地域の取組</span></h3>
-      <p>最初に訪ねたのは、塩谷町まちづくりセンターです。塩谷町の協力隊担当職員と、中間支援組織の一般社団法人ローカルキャンバス・高塚桂太さんから、町の地域おこし協力隊の活動について紹介を受け、意見交換を行いました。</p>
-      <p>経験者の仕事を訪ねる前に、隊員が活動する地域と、行政・中間支援組織の関わりを知る時間を設けました。</p>
-      <figure><img src="images/report-2026-07-01.jpg" width="1600" height="1066" alt="資料を囲んで話を聞く研修参加者" loading="lazy" decoding="async"></figure>
-      <h3><span>Pizzeria Gufo｜</span><span>髙村亮さんの、</span><span>地域の食材を<wbr>生かした飲食店</span></h3>
-      <p>昼食を兼ねて訪ねたのは、塩谷町の協力隊経験者・髙村亮さんが開業した「Pizzeria Gufo（ピッツェリアグーフォ）」です。食事を囲みながら、髙村さんの活動紹介を聞きました。</p>
-      <p>髙村さんは現役時代、料理人としての経験を生かし、町の農産物を使ったピザづくり体験やイベントでの料理提供に取り組んでいました。食べる楽しさを通して、塩谷町の有機農業や地元の食材を知ってもらう活動です。<a href="https://www.pref.tochigi.lg.jp/c05/pref/kouhou/kouhoushi/411-2.html" rel="external">協力隊時代の活動</a></p>
-      <p>現在は古民家を改装した店で、薪窯で焼くナポリピッツァなどを提供しています。ピッツァの小麦粉も栃木県産。地域の食材を味わえるお店を営んでいます。<a href="https://pizzeria-gufo.owst.jp/" rel="external">Pizzeria Gufo</a></p>
+      <p class="flow-text"><span class="flow-unit">2026年7月13日（月）・</span><wbr><span class="flow-unit">14日（火）の2日間、</span><wbr>塩谷町と矢板市で<wbr>「地域おこし協力隊<wbr><span class="flow-unit">分野別出口戦略研修」を</span><wbr>実施しました。<wbr>地域おこし協力隊員と<wbr>市町職員を対象に、<wbr>任期を終えた<wbr>先輩隊員の<wbr>仕事や活動の<wbr>現場を訪ね、<wbr>自分自身の<wbr>任期後を考える研修です。</p>
+      <p class="flow-text">訪問先は、<wbr>飲食店を営む<wbr>髙村亮さん、<wbr>新規就農した<wbr>鈴木雄太さん、<wbr>木製品づくりに<wbr>取り組む室井拓也さん、<wbr>DXコンサルティング等を<wbr>行う四十万直人さん。<wbr>2日間の行程に沿って、<wbr>それぞれの活動を<wbr>紹介します。</p>
+      <h2 id="section-1" tabindex="-1"><span class="chapter-label">1日目｜7月13日（月）</span> <span>塩谷町の活動と、</span><span>飲食・農業の<wbr>仕事を訪ねる</span></h2>
+      <h3><span class="place-label">塩谷町<wbr>まちづくりセンター<span class="divider">｜</span></span><span>隊員を支える地域の取組</span></h3>
+      <p class="flow-text">最初に訪ねたのは、<wbr>塩谷町まちづくりセンターです。<wbr>塩谷町の<wbr>協力隊担当職員と、<wbr>中間支援組織の<wbr>一般社団法人<wbr>ローカルキャンバス・<wbr>高塚桂太さんから、<wbr>町の<wbr>地域おこし協力隊の<wbr>活動について<wbr>紹介を受け、<wbr>意見交換を行いました。</p>
+      <p>経験者の仕事を訪ねる前に、隊員が活動する地域と、<span class="flow-unit">行政・中間支援組織</span>の関わりを知る時間を<span class="end-group">設けました。</span></p>
+      <h3><span class="place-label">Pizzeria Gufo<span class="divider">｜</span></span><span>髙村亮さんの、</span><span>地域の食材を<wbr>生かした飲食店</span></h3>
+      <p>昼食を兼ねて訪ねたのは、塩谷町の<span class="flow-unit">協力隊経験者・髙村亮さん</span>が開業した<span class="flow-unit">「Pizzeria Gufo</span><span class="flow-unit">（ピッツェリアグーフォ）」です。</span>食事を囲みながら、髙村さんの活動紹介を<span class="end-group">聞きました。</span></p>
+      <p>髙村さんは現役時代、料理人としての経験を生かし、町の農産物を使ったピザづくり体験やイベントでの料理提供に取り組んでいました。食べる楽しさを通して、塩谷町の有機農業や地元の食材を知ってもらう活動です。<span class="report-references"><a href="https://www.pref.tochigi.lg.jp/c05/pref/kouhou/kouhoushi/411-2.html" rel="external">協力隊時代の活動</a></span></p>
+      <p>現在は古民家を改装した店で、薪窯で焼くナポリピッツァなどを提供しています。ピッツァの小麦粉も栃木県産。地域の食材を味わえるお店を営んでいます。<span class="report-references"><a href="https://pizzeria-gufo.owst.jp/" rel="external">Pizzeria Gufo</a></span></p>
       <figure><img src="images/report-2026-07-02.jpg" width="1600" height="1066" alt="飲食店で食事を囲みながら話を聞く研修参加者" loading="lazy" decoding="async"></figure>
-      <h3><span>ベジタブルストーリー｜</span><span>鈴木雄太さんの、</span><span>野菜づくりを<wbr>仕事にする歩み</span></h3>
-      <p>午後は、塩谷町の協力隊経験者・鈴木雄太さんの「ベジタブルストーリー」の活動を紹介していただき、農業の現場を見学しました。</p>
-      <p>鈴木さんは現役時代、有機農業の情報発信を担当し、町の畑を使ったイベントなどに取り組んでいました。任期中の2024年4月には就農し、農園「ベジタブルストーリー」を立ち上げています。<a href="https://www.tochigi-iju.jp/people/team/nasu-area/shioya-town/p21221/" rel="external">協力隊時代の活動</a></p>
-      <p>現在も農薬・化学肥料を使わずに野菜を育て、種まきから収穫までの過程も伝えています。農業体験では、野菜を植えたり収穫したりする機会もつくっています。農作物を届けることと、農業に触れる場をつくることの両方に取り組んでいます。<a href="https://note.com/suisutyado" rel="external">ベジタブルストーリー</a>・<a href="https://note.com/suisutyado/n/n9d0fb9e3ce28" rel="external">農業体験の様子</a></p>
+      <h3><span class="place-label">ベジタブルストーリー<span class="divider">｜</span></span><span>鈴木雄太さんの、</span><span>野菜づくりを<wbr>仕事にする歩み</span></h3>
+      <p>午後は、塩谷町の<span class="flow-unit">協力隊経験者・鈴木雄太さん</span>の「ベジタブルストーリー」の活動を紹介していただき、農業の現場を<span class="end-group">見学しました。</span></p>
+      <p>鈴木さんは現役時代、有機農業の情報発信を担当し、町の畑を使ったイベントなどに取り組んでいました。任期中の2024年4月には就農し、農園<span class="flow-unit">「ベジタブルストーリー」を</span>立ち上げています。<span class="report-references"><a href="https://www.tochigi-iju.jp/people/team/nasu-area/shioya-town/p21221/" rel="external">協力隊時代の活動</a></span></p>
+      <p>現在も<span class="flow-unit">農薬・化学肥料</span>を使わずに野菜を育て、種まきから収穫までの過程も伝えています。農業体験では、野菜を植えたり収穫したりする機会もつくっています。農作物を届けることと、農業に触れる場をつくることの両方に<span class="flow-unit">取り組んでいます。</span><span class="report-references"><a href="https://note.com/suisutyado" rel="external">ベジタブルストーリー</a>・<a href="https://note.com/suisutyado/n/n9d0fb9e3ce28" rel="external">農業体験の様子</a></span></p>
       <figure><img src="images/report-2026-07-03.jpg" width="1600" height="1066" alt="栽培施設の中で説明を聞く研修参加者" loading="lazy" decoding="async"></figure>
-      <h2><span>2日目｜7月14日（火）</span> <span>ものづくりと、</span><span>専門性を生かす<wbr>仕事を知る</span></h2>
-      <h3><span>果樹ウッドクラフト｜</span><span>室井拓也さんの、</span><span>捨てられる木を<wbr>製品に変える仕事</span></h3>
-      <p>2日目は、矢板市の協力隊経験者・室井拓也さんの「果樹ウッドクラフト」を訪ね、木製品づくりの活動を紹介していただきました。</p>
-      <p>室井さんは現役時代、市内の森林の整備・保全をテーマに活動し、捨てられていた木材を使う木工にも取り組んできました。</p>
-      <p>現在の工房では、伐採された果樹や建材の端材などを材料に、小さな木工品を一つずつ手作業で製作しています。形が不ぞろいだったり、割れがあったりする木も、その特徴に合った使い道を考え、製品に仕立てています。<a href="https://kajuwoodcrafts.com/aboutus/" rel="external">果樹ウッドクラフト</a></p>
+      <h2 id="section-2" tabindex="-1"><span class="chapter-label">2日目｜7月14日（火）</span> <span>ものづくりと、</span><span>専門性を生かす<wbr>仕事を知る</span></h2>
+      <h3><span class="place-label">果樹ウッドクラフト<span class="divider">｜</span></span><span>室井拓也さんの、</span><span>捨てられる木を<wbr>製品に変える仕事</span></h3>
+      <p>2日目は、矢板市の<span class="flow-unit">協力隊経験者・室井拓也さん</span>の<span class="flow-unit">「果樹ウッドクラフト」を</span>訪ね、木製品づくりの活動を<span class="end-group">紹介していただきました。</span></p>
+      <p>室井さんは現役時代、市内の森林の<span class="flow-unit">整備・保全を</span>テーマに活動し、捨てられていた木材を使う木工にも<span class="end-group">取り組んできました。</span></p>
+      <p>現在の工房では、伐採された果樹や建材の端材などを材料に、小さな木工品を一つずつ手作業で製作しています。形が不ぞろいだったり、割れがあったりする木も、その特徴に合った使い道を考え、製品に仕立てています。<span class="report-references"><a href="https://kajuwoodcrafts.com/aboutus/" rel="external">果樹ウッドクラフト</a></span></p>
       <figure><img src="images/report-2026-07-04.jpg" width="1600" height="1066" alt="手に取って紹介された木製のうちわや小物" loading="lazy" decoding="async"></figure>
-      <h3><span>四十万直人さん｜</span><span>ITの専門性と、</span><span>地域でのつながりを<wbr>生かす</span></h3>
-      <p>続いて、矢板市の協力隊経験者・四十万直人さんから、DXコンサルティング等の活動を紹介していただきました。</p>
-      <p>四十万さんは現役時代、ふるさと納税の活性化や地域の交流拠点の運営に携わり、行政と事業者、地域の人たちの間をつなぐ役割を担っていました。</p>
-      <p>現在は合同会社四拾萬堂の代表として、地域の事業者のデジタル化支援や、地域に関わる事業の企画・運営に取り組んでいます。矢板市の企業を支援する「YAITA DXクルーズ」もその一つです。ITの知識と、地域の人や仕事への理解を生かした支援を行っています。<a href="https://prtimes.jp/main/html/rd/p/000000005.000134050.html" rel="external">四十万さんの経歴・事業内容</a></p>
-      <h2><span>任期後につなぐために、</span><span>隊員と支える側が<wbr>考えたいこと</span></h2>
-      <p>任期後の仕事には、飲食、農業、ものづくり、専門性を生かした支援など、さまざまな形があります。先輩隊員の活動を知るときには、現在の仕事に加えて、任期中にどんな経験や地域との関係を積み重ねてきたのかにも目を向けることが大切だと、私たちは考えています。</p>
-      <p>隊員にとっては、自分が取り組みたいことと、地域で必要とされていることを重ねながら、任期中に試してみたいことを具体的にする手がかりになります。</p>
-      <p>市町職員など支える側も、隊員が任期中に挑戦できる場や、相談できる人とのつながりを一緒につくっていくことが大切です。「退任後はどうするのか」という相談を、任期中の小さな実践につなげていく。そのための対話の材料として、経験者の活動を知る機会を生かしていきたいと考えています。</p>
+      <h3><span class="place-label">四十万直人さん<span class="divider">｜</span></span><span>ITの専門性と、</span><span>地域での<wbr>つながりを生かす</span></h3>
+      <p>続いて、矢板市の<span class="flow-unit">協力隊経験者・四十万直人さん</span>から、DXコンサルティング等の活動を<span class="end-group">紹介していただきました。</span></p>
+      <p>四十万さんは現役時代、ふるさと納税の活性化や地域の交流拠点の運営に携わり、行政と事業者、地域の人たちの間をつなぐ役割を<span class="end-group">担っていました。</span></p>
+      <p>現在は<span class="flow-unit">合同会社四拾萬堂の</span><span class="flow-unit">代表として、</span>地域の事業者のデジタル化支援や、地域に関わる事業の<span class="flow-unit">企画・運営</span>に<span class="flow-unit">取り組んでいます。</span>矢板市の企業を支援する<span class="flow-unit">「YAITA DXクルーズ」</span>もその一つです。ITの知識と、地域の人や仕事への理解を生かした支援を行っています。<span class="report-references"><a href="https://prtimes.jp/main/html/rd/p/000000005.000134050.html" rel="external">四十万さんの経歴・事業内容</a></span></p>
+      <h2 id="section-3" tabindex="-1"><span>任期後につなぐために、</span><span class="report-phrase">隊員と支える側が<wbr>考えたいこと</span></h2>
+      <p>任期後の仕事には、飲食、農業、ものづくり、専門性を生かした支援など、さまざまな形があります。先輩隊員の活動を知るときには、現在の仕事に加えて、任期中にどんな経験や地域との関係を積み重ねてきたのかにも目を向けることが大切だと、私たちは<span class="end-group">考えています。</span></p>
+      <p>隊員にとっては、自分が取り組みたいことと、地域で必要とされていることを重ねながら、任期中に試してみたいことを具体的にする手がかりに<span class="end-group">なります。</span></p>
+      <p>市町職員など支える側も、隊員が任期中に挑戦できる場や、相談できる人とのつながりを一緒につくっていくことが大切です。「退任後はどうするのか」という相談を、任期中の小さな実践につなげていく。そのための対話の材料として、経験者の活動を知る機会を生かしていきたいと<span class="end-group">考えています。</span></p>
+      </div>
       </div>
     </article>
     <p class="article-back"><a href="articles.html">← 記事・お知らせ一覧へ</a></p>
@@ -118,25 +108,25 @@
 <!-- ▼共通フッター -->
 <footer class="site-footer">
   <div class="wide">
-    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span>とちぎ地域おこし協力隊<wbr>ネットワーク</a></p>
-    <nav class="footer-nav" aria-label="フッター">
+    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></a></p>
+    <nav class="footer-nav" id="site-map" aria-label="フッター">
       <ul>
         <li><a href="index.html">ホーム</a></li>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
+        <li><a href="kyoryokutai.html">地域おこし協力隊とは</a></li>
         <li><a href="applicants.html">応募を考える方へ</a></li>
         <li><a href="careers.html">先輩隊員の仕事</a></li>
         <li><a href="members.html">現役隊員の方へ</a></li>
         <li><a href="municipalities.html">市町職員の方へ</a></li>
         <li><a href="training.html">研修・交流会</a></li>
         <li><a href="contact.html">相談窓口</a></li>
-        <li><a href="business.html">ネットワークの活動</a></li>
+        <li><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a></li>
         <li><a href="works.html">活動実績</a></li>
         <li><a href="articles.html">記事・お知らせ</a></li>
         <li><a href="about.html">団体概要</a></li>
       </ul>
     </nav>
     <p class="footer-copy"><a href="contact.html#privacy">個人情報の取り扱い・アクセス解析</a></p>
-    <p class="footer-copy">© 2026 一般社団法人<wbr>とちぎ地域おこし協力隊<wbr>ネットワーク</p>
+    <p class="footer-copy">© 2026 一般社団法人<wbr><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></p>
   </div>
 </footer>
 <!-- ▲共通フッター -->

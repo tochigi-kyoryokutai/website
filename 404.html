@@ -12,47 +12,48 @@
     Cloudflare Pages の仮URL・独自ドメインともルート配信なので、ドメイン接続時の書き換えは不要。
   -->
   <style>
+    @font-face{font-family:TochigiZen;src:url("/fonts/ZenKakuGothicNew-Regular.woff2") format("woff2");font-weight:400;font-display:swap}
+    @font-face{font-family:TochigiZen;src:url("/fonts/ZenKakuGothicNew-Medium.woff2") format("woff2");font-weight:500;font-display:swap}
     * { box-sizing: border-box; }
     body {
       margin: 0;
-      font-family: "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic",
+      font-family: TochigiZen, "Hiragino Kaku Gothic ProN", "Hiragino Sans", "BIZ UDPGothic",
                    "Yu Gothic Medium", "Noto Sans JP", system-ui, sans-serif;
       line-height: 1.9;
-      color: #333333;
-      background: #faf8f2;
+      color: #1e302b;
+      background: #fcfcf8;
     }
     main {
-      max-width: 42rem;
+      max-width: 50rem;
       margin-inline: auto;
-      padding: 4rem 1.5rem;
+      padding: clamp(3rem,10vw,8rem) 5%;
     }
     h1 {
-      font-family: "BIZ UDMincho", "Hiragino Mincho ProN", "Yu Mincho", serif;
-      font-weight: 600;
+      font-family: inherit;
+      font-weight: 400;
       font-size: clamp(1.25rem, 6vw, 1.75rem);
       letter-spacing: 0.04em;
-      color: #2d5a3d;
-      border-left: 0.25rem solid #2d5a3d;
-      padding-left: 0.6em;
+      color: #103f34;
       line-height: 1.5;
     }
-    a { color: #2d5a3d; text-underline-offset: 0.2em; }
+    a { color: #103f34; text-underline-offset: 0.2em; }
     .button {
       display: inline-block;
       margin-top: 1.5rem;
-      background: #2d5a3d;
+      background: #103f34;
       color: #ffffff;
       padding: 0.75em 1.75em;
-      border-radius: 4px;
+      border-radius: 2px;
       text-decoration: none;
-      font-weight: 600;
+      font-weight: 500;
     }
+  .flow-line { display: block; word-break: keep-all; overflow-wrap: anywhere; text-wrap: balance; }
   </style>
 </head>
 <body>
 <main>
   <h1>ページが見つかりません</h1>
-  <p>お探しのページは、移動または削除された可能性があります。URLをご確認いただくか、トップページからご覧ください。</p>
+  <p><span class="flow-line">お探しのページは、<wbr>移動または削除された<wbr>可能性があります。</span><span class="flow-line">URLをご確認いただくか、<wbr>トップページから<wbr>ご覧ください。</span></p>
   <p><a class="button" href="/">トップページへ戻る</a></p>
   <p><a href="/contact.html">相談窓口へ</a></p>
 </main>

@@ -2,6 +2,8 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
+  <script defer src="js/analytics.js"></script>
+  <link rel="preload" href="fonts/ZenKakuGothicNew-Regular.woff2" as="font" type="font/woff2" crossorigin>
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>まず、地域の人の話を聴くことから。協力隊初任者研修で講義と対談を担当しました | 一般社団法人とちぎ地域おこし協力隊ネットワーク</title>
   <meta name="description" content="協力隊初任者研修で、ネットワークメンバーが講義と対談を担当。自分の立場の確かめ方、地域との関係づくり、グループでの意見交換の様子を紹介します。">
@@ -12,58 +14,32 @@
   <meta property="og:url" content="https://tochigi-kyoryokutai.or.jp/report-2026-05-new-members">
   <link rel="canonical" href="https://tochigi-kyoryokutai.or.jp/report-2026-05-new-members">
   <link rel="icon" href="favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="css/styles.css?v=20261218-headings">
-  <script defer src="js/analytics.js"></script>
+  <link rel="stylesheet" href="css/styles.css?v=20261226-release">
+
   <meta property="og:image" content="https://tochigi-kyoryokutai.or.jp/images/report-2026-05-01.jpg">
   <meta property="og:image:alt" content="机を囲み、付箋や資料を使いながら話す初任者研修の参加者">
+  <script defer src="js/reading.js?v=20261226-release"></script>
+  <script defer src="js/top.js?v=20261226-release"></script>
+  <noscript><style>#browse { display: none; }</style></noscript>
 </head>
 <body>
 <!-- ▼共通ヘッダー -->
 <a class="skip-link" href="#main">本文へ移動</a>
-<header class="site-header">
-  <div class="wide masthead">
-    <p class="site-brand">
-      <a href="index.html">
-        <span class="site-brand-org">一般社団法人</span>
-        <span class="site-brand-name"><span>とちぎ地域おこし協力隊</span><span>ネットワーク</span></span>
-      </a>
-    </p>
-    <nav class="site-nav" aria-label="サイト内">
-      <ul>
-        <li><a href="business.html">ネットワークの活動</a></li>
-        <li><a href="works.html">活動実績</a></li>
-        <li><a href="articles.html" aria-current="true">記事・お知らせ</a></li>
-        <li><a href="about.html">団体概要</a></li>
-      </ul>
-      <ul>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
-        <li><a href="applicants.html">応募を考える方へ</a></li>
-        <li><a href="members.html">現役隊員の方へ</a></li>
-        <li><a href="municipalities.html">市町職員の方へ</a></li>
-        <li><a href="training.html">研修・交流会</a></li>
-        <li><a href="contact.html">相談窓口</a></li>
-      </ul>
-    </nav>
-    <details class="small-nav">
-      <summary>メニュー</summary>
-      <nav aria-label="サイト内">
-        <ul>
-          <li><a href="index.html">ホーム</a></li>
-          <li><a href="kyoryokutai.html">協力隊とは</a></li>
-          <li><a href="applicants.html">応募を考える方へ</a></li>
-          <li><a href="careers.html">先輩隊員の仕事</a></li>
-          <li><a href="members.html">現役隊員の方へ</a></li>
-          <li><a href="municipalities.html">市町職員の方へ</a></li>
-          <li><a href="training.html">研修・交流会</a></li>
-          <li><a href="contact.html">相談窓口</a></li>
-          <li><a href="business.html">ネットワークの活動</a></li>
-          <li><a href="works.html">活動実績</a></li>
-          <li><a href="articles.html" aria-current="true">記事・お知らせ</a></li>
-          <li><a href="about.html">団体概要</a></li>
-        </ul>
-      </nav>
-    </details>
+<header class="town">
+  <div class="frame mast">
+    <a class="network-name" href="index.html"><small>一般社団法人</small><span class="org-core">とちぎ地域おこし協力隊</span><span class="org-suffix"><bdi class="nw" dir="ltr">ネットワーク</bdi></span></a>
+    <nav class="fast" aria-label="主なページ"><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="articles.html" aria-current="true">記事・お知らせ</a><a href="works.html">活動実績</a><a href="about.html">団体概要</a></nav>
+    <div class="quick-actions"><a class="ask-us" href="contact.html"><svg width="23" height="22" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3.5h14a3 3 0 0 1 3 3V15a3 3 0 0 1-3 3h-8l-5.8 3.5.7-3.5H5a3 3 0 0 1-3-3V6.5a3 3 0 0 1 3-3Z" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="1.5"/><path d="M7 9h10m-10 4h6" stroke="currentColor" stroke-width="1.45" stroke-linecap="round"/></svg>相談窓口</a>
+    <button type="button" aria-expanded="false" aria-haspopup="dialog" aria-controls="directory" id="browse"><svg width="24" height="18" viewBox="0 0 24 18" aria-hidden="true"><path d="M1 3H23M1 9H23M1 15H23" stroke="currentColor" stroke-width="1.5"/></svg>メニュー</button><noscript><a class="ask-us" href="#site-map">メニュー</a></noscript></div>
   </div>
+  <dialog id="directory" aria-label="サイト内メニュー">
+    <div class="menu-top"><span>メニュー</span><button type="button" id="hide"><svg aria-hidden="true" viewBox="0 0 20 20" width="18" height="18"><path d="M3 3l14 14M3 17 17 3" fill="none" stroke="currentColor" stroke-width="1.6"/></svg>閉じる</button></div>
+    <nav aria-label="全ページ">
+      <div><p>協力隊を知る</p><a href="kyoryokutai.html">地域おこし協力隊とは</a><a href="applicants.html">応募を考える方へ</a><a href="careers.html">先輩隊員の仕事</a></div>
+      <div><p>活動中の方・受け入れる方</p><a href="contact.html">相談窓口</a><a href="members.html">現役隊員の方へ</a><a href="municipalities.html">市町職員の方へ</a><a href="training.html">研修・交流会</a></div>
+      <div><p><bdi class="nw" dir="ltr">ネットワーク</bdi>について</p><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a><a href="works.html">活動実績</a><a href="articles.html" aria-current="true">記事・お知らせ</a><a href="about.html">団体概要</a></div>
+    </nav>
+  </dialog>
 </header>
 <!-- ▲共通ヘッダー -->
 
@@ -72,39 +48,56 @@
     <nav class="breadcrumbs" aria-label="パンくずリスト"><ol><li><a href="index.html">ホーム</a></li><li><a href="articles.html">記事・お知らせ</a></li><li aria-current="page">活動レポート</li></ol></nav>
     <article>
       <header class="article-header">
+        <div class="report-heading">
         <p class="article-category">活動レポート</p>
-        <h1 class="article-title"><span>まず、</span><span>地域の人の話を<wbr>聴くことから。</span><span>協力隊初任者研修で</span><span>講義と対談を<wbr>担当しました</span></h1>
+        <h1 class="article-title"><span>まず、地域の人の</span><span>話を聴くことから。</span><span class="report-subtitle"><span>協力隊初任者研修で</span><span>講義と対談を担当しました</span></span></h1>
         <p class="article-meta"><time datetime="2026-10-31">2026年10月31日</time>公開</p>
         <p class="article-event-date">開催日：2026年5月21日（木）<br>開催地：栃木県庁本館</p>
+        </div>
+        <figure><img src="images/report-2026-05-01.jpg" width="1500" height="1125" alt="机を囲み、付箋や資料を使いながら話す初任者研修の参加者" fetchpriority="high" decoding="async"></figure>
       </header>
+      <div class="reading-grid">
+        <nav class="toc-area" aria-label="記事の目次">
+          <details class="reading-toc">
+            <summary>記事の目次</summary>
+            <ol>
+              <li><a href="#section-1">自分の立場とミッション</a></li>
+              <li><a href="#section-2">最初の挨拶</a></li>
+              <li><a href="#section-3">会社員時代との違い</a></li>
+              <li><a href="#section-4">メンバーによる対談</a></li>
+              <li><a href="#section-5">グループでの意見交換</a></li>
+              <li><a href="#section-6"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>からの案内</span></a></li>
+            </ol>
+          </details>
+        </nav>
       <div class="article-body">
-      <p>2026年5月21日（木）の午後、栃木県庁本館8階会議室4で、県主催の地域おこし協力隊初任者研修が開かれました。2・3年目の隊員や市町職員も参加できる研修ですが、主な対象は着任1年目の隊員です。当日は、この春に着任したばかりの人から前年の夏に着任した人までが集まりました。私たちネットワークのメンバーが講義と対談を担当し、最後はグループに分かれて話し合いました。</p>
-      <h2><span>まず、</span><span>自分の立場と<wbr>ミッションを<wbr>確かめる</span></h2>
-      <p>講義を担当したのは、矢板市の協力隊経験者で、ネットワークメンバーの手塚です。現役時代は、地域課題を解決するための企画や関係者の調整、交流拠点の立ち上げなどに取り組みました。</p>
-      <p>最初に確かめたのは、自分がどんな立場で働いているのかです。協力隊の身分には主に会計年度任用職員と業務委託の2種類があり、どちらかによって働き方も、税金や年金の扱いも変わります。手塚は会場に尋ねながら、自分の契約を確認しておくよう伝えました。</p>
-      <p>次に話したのがミッションです。着任してから、募集の内容と実際の活動が違うと感じるのはよくあるトラブルだといいます。だからこそ、期待されている役割と自分のやりたいことを言葉にして、いつ何をするのかを担当者と話し合っておく。手塚が特に大事だと話した点の一つです。</p>
-      <p>任期には終わりがあり、多くの隊員は3年で卒隊します。雑誌やニュースで目立つのは起業ですが、実際には地域で就職する人のほうが多く、進路は起業だけではありません。</p>
-      <h2><span>最初の挨拶は、</span><span>新卒のつもりで</span></h2>
-      <p>手塚の着任は2020年でした。コロナ禍で外出もままならず、地域での活動がほとんどできないところからの3年間です。その経験も踏まえて、協力隊の活動は地域との信頼関係がすべてだと話しました。イベントひとつとっても、一人でできることはほとんどありません。</p>
-      <p>関係づくりは、自分から動かないと始まらないと手塚は言います。協力隊だからといって特別扱いされることはなく、そもそも協力隊が何かを知らない人もいます。そこで、新卒のつもりで自分から挨拶し、日を置かずにもう一度会いに行く。前に聞いた話をメモしておいて、次に会ったときの話題にする。共通の趣味も手がかりになります。手塚も、麻雀やゴルフは活動を始めてから覚えました。</p>
-      <p>もう一つ時間をかけて話したのが、聴くことです。着任したばかりの頃は自分の話をしたくなりがちですが、まずは、その人がどんな暮らしをしていて、何を楽しみ、何に困っているのかを最後まで聴く。考えが違っても言い返さず、迷うことは持ち帰って役場に相談すればいい、という話でした。</p>
-      <p>祭りなどの手伝いを頼まれたときも、その場では引き受けず、勤務として動いてよいかを担当職員に確認します。勤務にできないと言われたら、個人として手伝うか、見送るかは本人の判断です。ちなみに手塚は、町のイベントにすべて参加していたそうです。</p>
-      <p>地域にはたいてい、話を通すと物事が早く進むキーパーソンがいます。手塚にとっては、なじみの店のマスターがその一人で、地域のことを多く教わりました。役場から紹介がなければ、地域の集まりで様子を見たり、住民の評判を聞いたりして探すことになります。</p>
-      <h2><span>会社員の頃とは、</span><span>動き方が変わる</span></h2>
-      <p>社会人経験のある隊員が多いため、手塚の話はこれまでの職場との違いにも及びました。協力隊には会社のような明確な指示系統がないことが多く、指示を待っているだけでは活動は進みにくい。自分で企画を考えて提案し、決まれば実行していくよう呼びかけました。</p>
-      <p>行政の動き方についても具体的な話がありました。担当職員は数年で異動するため、募集要項を書いた人と着任後の担当者が違うことは珍しくなく、何をする予定だったのかを着任後に聞かれることもあります。翌年度に予算をつけて取り組みたいことがあれば、6月、7月ごろには話を始めていないと間に合わないとも伝えました。</p>
-      <p>暮らしの話では、車移動が欠かせなくなることや、世代を超えた付き合いが増えることに触れました。余裕があれば、ほかの地域の隊員と県内を見て回るのもよいと勧めました。</p>
-      <h2><span>ネットワーク<wbr>メンバーによる<wbr>対談</span></h2>
-      <p>講義に続いて、ネットワークメンバーの手塚・木下・六本木の協力隊経験者3名による対談を行いました。</p>
-      <p>テーマは、最初の1年の過ごし方と地域への溶け込み方、燃え尽きないペース配分、任期後から逆算した活動の組み立て方、行政との関わり方、ミッションと自分のやりたいことのすり合わせなどです。3人がそれぞれの協力隊経験をもとに話しました。</p>
-      <h2><span>グループでの</span><span>意見交換</span></h2>
-      <p>最後はグループに分かれ、着任して感じていることや悩みを話し合いました。発表では、やりたかった分野の仕事ができて楽しい、地域の人が助けてくれる、協力隊という肩書きのおかげで地域に関わりやすい、といった声が聞かれました。</p>
-      <figure><img src="images/report-2026-05-01.jpg" width="1500" height="1125" alt="机を囲み、付箋や資料を使いながら話す初任者研修の参加者" loading="lazy" decoding="async"></figure>
-      <p>悩みとして挙がったのは、ミッションの進め方や役場とのやり取りです。自由に任されたものの何から始めればよいか迷うという声や、先輩隊員と話す機会が少ないという声もありました。あるグループは、隊員が定期的に集まる場をつくり、活動報告だけで終わらせず、3年後にどうしていきたいかまで話せるようにしてはどうかと提案しました。</p>
-      <p>発表を受けて、経験者からは、指示を待つより自分のやりたいことを企画にして動いたほうが3年間は楽しくなるという話がありました。同じように任された状況を乗り切ってきた経験者は多く、その事例を紹介したり、人をつないだりできることも伝えました。</p>
-      <h2><span>ネットワークからの<wbr>案内</span></h2>
-      <p>研修の最後に、私たちへの相談窓口を案内しました。行政とも隊員とも中立の立場で、経験者として話を聞くことも、あわせて伝えています。翌週には、同じようなテーマの隊員同士でグループをつくる県内の集まりも控えていました。</p>
-      <p>隊員が一人で抱え込まずに活動を続けられるよう、私たちはこれからも相談を受け、隊員同士をつないでいきます。</p>
+      <p class="flow-text">2026年5月21日（木）の午後、<wbr>栃木県庁本館<wbr>8階会議室4で、<wbr>県主催の<wbr>地域おこし協力隊<wbr>初任者研修が<wbr>開かれました。<wbr><span class="flow-unit">2・3年目の隊員や</span><wbr>市町職員も<wbr>参加できる<wbr>研修ですが、<wbr>主な対象は<wbr>着任1年目の<wbr>隊員です。<wbr>当日は、<wbr>この春に<wbr>着任したばかりの<wbr>人から<wbr>前年の夏に<wbr>着任した人までが<wbr>集まりました。<wbr>私たち<wbr><bdi class="nw" dir="ltr">ネットワーク</bdi>の<wbr>メンバーが<wbr>講義と対談を<wbr>担当し、<wbr>最後は<wbr>グループに分かれて<wbr>話し合いました。</p>
+      <h2 id="section-1" tabindex="-1"><span>まず、自分の立場と</span><span>ミッションを確かめる</span></h2>
+      <p>講義を担当したのは、矢板市の協力隊経験者で、<bdi class="nw" dir="ltr">ネットワーク</bdi>メンバーの手塚です。現役時代は、地域課題を解決するための企画や関係者の調整、交流拠点の立ち上げなどに<span class="end-group">取り組みました。</span></p>
+      <p>最初に確かめたのは、自分がどんな立場で働いているのかです。協力隊の身分には主に会計年度任用職員と業務委託の2種類があり、どちらかによって働き方も、税金や年金の扱いも変わります。手塚は会場に尋ねながら、自分の契約を確認しておくよう<span class="end-group">伝えました。</span></p>
+      <p>次に話したのがミッションです。着任してから、募集の内容と実際の活動が違うと感じるのはよくあるトラブルだといいます。だからこそ、期待されている役割と自分のやりたいことを言葉にして、いつ何をするのかを担当者と話し合っておく。手塚が特に大事だと話した<span class="end-group">点の一つです。</span></p>
+      <p>任期には終わりがあり、多くの隊員は3年で卒隊します。雑誌やニュースで目立つのは起業ですが、実際には地域で就職する人のほうが多く、進路は起業だけでは<span class="end-group">ありません。</span></p>
+      <h2 id="section-2" tabindex="-1"><span>最初の挨拶は、</span><span>新卒のつもりで</span></h2>
+      <p>手塚の着任は2020年でした。コロナ禍で外出もままならず、地域での活動がほとんどできないところからの3年間です。その経験も踏まえて、協力隊の活動は地域との信頼関係がすべてだと話しました。イベントひとつとっても、一人でできることはほとんど<span class="end-group">ありません。</span></p>
+      <p>関係づくりは、自分から動かないと始まらないと手塚は言います。協力隊だからといって特別扱いされることはなく、そもそも協力隊が何かを知らない人もいます。そこで、新卒のつもりで自分から挨拶し、日を置かずにもう一度会いに行く。前に聞いた話をメモしておいて、次に会ったときの<span class="flow-unit">話題にする。</span>共通の趣味も手がかりになります。手塚も、麻雀やゴルフは活動を始めてから<span class="end-group">覚えました。</span></p>
+      <p>もう一つ時間をかけて話したのが、聴くことです。着任したばかりの頃は自分の話をしたくなりがちですが、まずは、その人がどんな暮らしをしていて、何を楽しみ、何に困っているのかを最後まで聴く。考えが違っても言い返さず、迷うことは持ち帰って役場に相談すればいい、という<span class="end-group">話でした。</span></p>
+      <p>祭りなどの手伝いを頼まれたときも、その場では引き受けず、勤務として動いてよいかを担当職員に確認します。勤務にできないと言われたら、個人として手伝うか、見送るかは本人の判断です。ちなみに手塚は、町のイベントにすべて参加していた<span class="end-group">そうです。</span></p>
+      <p>地域にはたいてい、話を通すと物事が早く進むキーパーソンがいます。手塚にとっては、なじみの店のマスターがその一人で、地域のことを多く教わりました。役場から紹介がなければ、地域の集まりで様子を見たり、住民の評判を聞いたりして探すことに<span class="end-group">なります。</span></p>
+      <h2 id="section-3" tabindex="-1"><span>会社員の頃とは、</span><span>動き方が変わる</span></h2>
+      <p>社会人経験のある隊員が多いため、手塚の話はこれまでの職場との違いにも及びました。協力隊には会社のような明確な指示系統がないことが多く、指示を待っているだけでは活動は進みにくい。自分で企画を考えて提案し、決まれば実行していくよう<span class="end-group">呼びかけました。</span></p>
+      <p>行政の動き方についても具体的な話がありました。担当職員は数年で異動するため、募集要項を書いた人と着任後の担当者が違うことは珍しくなく、何をする予定だったのかを着任後に聞かれることもあります。翌年度に予算をつけて取り組みたいことがあれば、6月、7月ごろには話を始めていないと間に合わないとも<span class="end-group">伝えました。</span></p>
+      <p>暮らしの話では、車移動が欠かせなくなることや、世代を超えた付き合いが増えることに触れました。余裕があれば、ほかの地域の隊員と県内を見て回るのもよいと<span class="end-group">勧めました。</span></p>
+      <h2 id="section-4" tabindex="-1"><span><bdi class="nw" dir="ltr">ネットワーク</bdi><wbr>メンバーによる対談</span></h2>
+      <p>講義に続いて、<bdi class="nw" dir="ltr">ネットワーク</bdi>メンバーの<span class="flow-unit">手塚・木下・六本木</span>の協力隊経験者3名による対談を<span class="end-group">行いました。</span></p>
+      <p>テーマは、最初の1年の過ごし方と地域への溶け込み方、燃え尽きないペース配分、任期後から逆算した活動の組み立て方、行政との関わり方、ミッションと自分のやりたいことのすり合わせなどです。3人がそれぞれの協力隊経験をもとに<span class="end-group">話しました。</span></p>
+      <h2 id="section-5" tabindex="-1"><span>グループでの</span><span>意見交換</span></h2>
+      <p>最後はグループに分かれ、着任して感じていることや悩みを話し合いました。発表では、やりたかった分野の仕事ができて楽しい、地域の人が助けてくれる、協力隊という肩書きのおかげで地域に関わりやすい、といった声が<span class="end-group">聞かれました。</span></p>
+      <p>悩みとして挙がったのは、ミッションの進め方や役場とのやり取りです。自由に任されたものの何から始めればよいか迷うという声や、先輩隊員と話す機会が少ないという声もありました。あるグループは、隊員が定期的に集まる場をつくり、活動報告だけで終わらせず、3年後にどうしていきたいかまで話せるようにしてはどうかと<span class="end-group">提案しました。</span></p>
+      <p>発表を受けて、経験者からは、指示を待つより自分のやりたいことを企画にして動いたほうが3年間は楽しくなるという話がありました。同じように任された状況を乗り切ってきた経験者は多く、その事例を紹介したり、人をつないだりできることも<span class="end-group">伝えました。</span></p>
+      <h2 id="section-6" tabindex="-1"><span><bdi class="nw" dir="ltr">ネットワーク</bdi>からの<wbr>案内</span></h2>
+      <p>研修の最後に、私たちへの相談窓口を案内しました。行政とも隊員とも中立の立場で、経験者として話を聞くことも、あわせて伝えています。翌週には、同じようなテーマの隊員同士でグループをつくる県内の集まりも<span class="end-group">控えていました。</span></p>
+      <p>隊員が一人で抱え込まずに活動を続けられるよう、私たちはこれからも相談を受け、隊員同士を<span class="end-group">つないでいきます。</span></p>
+      </div>
       </div>
     </article>
     <p class="article-back"><a href="articles.html">← 記事・お知らせ一覧へ</a></p>
@@ -114,25 +107,25 @@
 <!-- ▼共通フッター -->
 <footer class="site-footer">
   <div class="wide">
-    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span>とちぎ地域おこし協力隊<wbr>ネットワーク</a></p>
-    <nav class="footer-nav" aria-label="フッター">
+    <p class="footer-name"><a href="index.html"><span class="footer-name-org">一般社団法人</span><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></a></p>
+    <nav class="footer-nav" id="site-map" aria-label="フッター">
       <ul>
         <li><a href="index.html">ホーム</a></li>
-        <li><a href="kyoryokutai.html">協力隊とは</a></li>
+        <li><a href="kyoryokutai.html">地域おこし協力隊とは</a></li>
         <li><a href="applicants.html">応募を考える方へ</a></li>
         <li><a href="careers.html">先輩隊員の仕事</a></li>
         <li><a href="members.html">現役隊員の方へ</a></li>
         <li><a href="municipalities.html">市町職員の方へ</a></li>
         <li><a href="training.html">研修・交流会</a></li>
         <li><a href="contact.html">相談窓口</a></li>
-        <li><a href="business.html">ネットワークの活動</a></li>
+        <li><a href="business.html"><span class="nw-link"><bdi class="nw" dir="ltr">ネットワーク</bdi>の活動</span></a></li>
         <li><a href="works.html">活動実績</a></li>
         <li><a href="articles.html">記事・お知らせ</a></li>
         <li><a href="about.html">団体概要</a></li>
       </ul>
     </nav>
     <p class="footer-copy"><a href="contact.html#privacy">個人情報の取り扱い・アクセス解析</a></p>
-    <p class="footer-copy">© 2026 一般社団法人<wbr>とちぎ地域おこし協力隊<wbr>ネットワーク</p>
+    <p class="footer-copy">© 2026 一般社団法人<wbr><span class="org-core">とちぎ地域おこし協力隊</span><wbr><bdi class="nw" dir="ltr">ネットワーク</bdi></p>
   </div>
 </footer>
 <!-- ▲共通フッター -->
