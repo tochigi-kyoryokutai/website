@@ -49,7 +49,7 @@ test("RSS更新で仮記事を除外し、正式記事とJST日付を残す", ()
 });
 
 test("仮記事のみ・記事なしのRSSは空配列、不正な応答では前回データを保持", () => {
-  for (const xml of [`<rss><channel>${itemXml(blocked)}</channel></rss>`, "<rss><channel></channel></rss>"]) {
+  for (const xml of [`<rss><channel>${itemXml(blocked)}</channel></rss>`, "<rss><channel></channel></rss>", "<rss><channel/></rss>"]) {
     const result = generate(xml);
     assert.equal(result.status, 0);
     assert.deepEqual(JSON.parse(result.output), { items: [] });
@@ -57,6 +57,29 @@ test("仮記事のみ・記事なしのRSSは空配列、不正な応答では�
   const result = generate("<html>error</html>");
   assert.equal(result.status, 1);
   assert.equal(result.output, result.previous);
+});
+
+test("RSSの途中切れやitemの閉じ忘れは、先頭に正常な記事があっても前回データを保持", () => {
+  const prefix = `<rss><channel>${itemXml(published)}`;
+  for (const xml of [
+    "<rss><channel><item><title>未完",
+    prefix + "</channel>",
+    `<rss><channel>${itemXml(published).repeat(10)}<item></channel></rss>`,
+    prefix + "<item><title>未完</title></channel></rss>",
+    prefix + "<item><title>未完</item></channel></rss>",
+    prefix + "<item><title><![CDATA[</title></item></channel></rss>",
+  ]) {
+    const result = generate(xml);
+    assert.equal(result.status, 1);
+    assert.equal(result.output, result.previous);
+  }
+});
+
+test("コメントやCDATA内のタグはRSSの構造に含めない", () => {
+  const article = { ...published, title: "例 </item> と <item>" };
+  const result = generate(`<?xml version="1.0"?><!DOCTYPE rss><rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><atom:link rel="self" href="https://example.invalid/rss"/><image alt="A > B"/><!-- <item> -->${itemXml(article)}</channel></rss>`);
+  assert.equal(result.status, 0);
+  assert.deepEqual(JSON.parse(result.output).items.map(item => item.title), [article.title]);
 });
 
 async function render(data, fail = false, limit = 3) {

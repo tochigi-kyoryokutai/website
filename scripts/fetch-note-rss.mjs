@@ -78,12 +78,35 @@ async function fetchRss(url) {
   }
 }
 
-function parseItems(xml) {
-  if (!/<rss[\s>]/i.test(xml)) {
-    throw new Error("応答が RSS(XML)ではありません");
+// 途中で切れた応答を「記事なし」として保存しない。件数上限の先まで先に確かめる。
+function itemBlocks(xml) {
+  const stack = [], blocks = [];
+  let start, seenChannel = false;
+  // CDATA・コメント・処理命令は、内部のタグに触れず読み飛ばす。
+  const tags = /<!\[CDATA\[[\s\S]*?\]\]>|<!--[\s\S]*?-->|<\?[\s\S]*?\?>|<!DOCTYPE\s[^<>]*>|<(\/?)([\w:.-]+)(?:\s(?:[^<>"']|"[^"]*"|'[^']*')*)?\/?>|</g;
+  for (const match of xml.matchAll(tags)) {
+    const [tag, closing, name] = match;
+    if (tag === "<") throw new Error("RSSのタグが不完全です");
+    if (!name) continue;
+    if (closing) {
+      if (stack.pop() !== name) throw new Error("RSSの開始タグと終了タグが一致しません");
+      if (name === "item") blocks.push(xml.slice(start, match.index + tag.length));
+      continue;
+    }
+    const parent = stack.at(-1);
+    if ((!parent && (name !== "rss" || seenChannel)) ||
+        (name === "channel" && (parent !== "rss" || seenChannel)) ||
+        (name === "item" && parent !== "channel")) throw new Error("RSSの構造が不正です");
+    if (name === "channel") seenChannel = true;
+    if (name === "item") start = match.index;
+    if (!tag.endsWith("/>")) stack.push(name);
   }
-  // channel 直下の <title>/<link> を拾わないよう、まず <item> ブロックに分割する
-  const blocks = xml.match(/<item[\s>][\s\S]*?<\/item>/g) || [];
+  if (!seenChannel || stack.length) throw new Error("RSSが最後まで取得できませんでした");
+  return blocks;
+}
+
+function parseItems(xml) {
+  const blocks = itemBlocks(xml);
   const items = [];
   for (const block of blocks) {
     const title = extractTag(block, "title");
