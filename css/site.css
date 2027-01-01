@@ -198,7 +198,7 @@ html[lang="ja"] .advice h2 {font-size:clamp(1.4rem,2.25vw,1.9rem); color:var(--d
 .advice .questions summary {color:var(--deep); cursor:pointer; line-height:1.7; list-style:none}
 .advice .questions summary::-webkit-details-marker {display:none}
 .advice .questions summary:hover {text-decoration:underline; text-underline-offset:.26em}
-.advice .questions p {line-height:1.88;max-width:43ic; text-wrap:pretty}
+.advice .questions p {line-height:1.88;max-width:46ic}
 @media (max-width:55em) {
   .advice {max-width:41rem}
 }
