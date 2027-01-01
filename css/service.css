@@ -207,8 +207,10 @@
 .story .service-stages h3 span{letter-spacing:.005em}
 .story .service-stages li:nth-child(3) h3 span:first-child{display:block}
 .story .features h3{text-wrap:wrap}
-.story .features #visit h3 span:first-child{display:block}
 .story .features #visit h3 span{letter-spacing:.015em}
+@media(min-width:821px){
+  .story .features #visit h3 > span{display:block}
+}
 @media(min-width:1121px){
   .story .features{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:0}
   .story .features article{display:grid;align-content:start;grid-template-rows:subgrid;grid-row:span 5;align-items:start}
@@ -231,7 +233,7 @@
   .story .service-stages .number{margin:0 0 .3rem;grid-area:1/2;font-size:.78rem;color:var(--color-accent-text)}
   .story .service-stages h3{grid-area:2/2;font-size:1.32rem;text-wrap:wrap}
   .story .service-stages h3+p{grid-area:3/2;margin-top:.52rem;max-width:38ic}
-  .story .service-stages li:nth-child(3) h3 span:first-child,.story .features #visit h3 span:first-child{display:inline-block}
+  .story .service-stages li:nth-child(3) h3 span:first-child{display:inline-block}
 }
 @media(max-width:540px){
   .story .service-stages{--rail:2.65rem;--sp:.95rem}
@@ -266,7 +268,6 @@
   .story .features article p:nth-child(3){grid-area:1/2/3/3}
   .story .features article p:nth-child(4){grid-area:3/2/4/3}
   .story .features article .includes{grid-column:2}
-  .story .features #visit h3 span:first-child{display:block}
 }
 .story .term{white-space:nowrap}
 .story .service-stages h3+p{text-wrap:pretty;letter-spacing:0}

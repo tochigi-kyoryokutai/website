@@ -179,14 +179,11 @@ html[lang="ja"] .advice h2 {font-size:clamp(1.4rem,2.25vw,1.9rem); color:var(--d
 }
 .advice .examples strong {display:flex; align-items:baseline; gap:.75em; font-size:1.04em; font-weight:400; color:var(--deep); line-height:1.65}
 .advice .examples strong::before {content:""; width:.63em; height:.63em; border-radius:50%; background:#ebaf50; flex:none; transform:translateY(-.08em)}
-.advice .examples:has(.recruit-questions) > li {grid-template-columns:minmax(16.6em,32%) minmax(0,1fr)}
-.advice .examples :is(strong span, .example-body p, .recruit-questions li, .service-link span) {
+.advice .examples:has(.service-link) > li {grid-template-columns:minmax(16.6em,32%) minmax(0,1fr)}
+.advice .examples :is(strong span, .example-body p, .service-link span) {
   line-break:strict; word-break:keep-all; text-wrap:balance; overflow-wrap:anywhere;
 }
 .advice .example-body {min-width:0}
-.advice .recruit-questions {padding-left:1.2em; list-style:disc; margin:0}
-.advice .recruit-questions li::marker {color:#408263; font-size:.8em}
-.advice .recruit-questions li + li {margin-top:.45em}
 .advice .service-link {
   display:inline-flex; align-items:center; justify-content:space-between; gap:1.35em;
   max-width:100%; min-height:48px; margin-top:1em; padding:.63em 1.1em;
@@ -206,7 +203,7 @@ html[lang="ja"] .advice h2 {font-size:clamp(1.4rem,2.25vw,1.9rem); color:var(--d
   .advice {max-width:41rem}
 }
 @container (width < 55rem) {
-  .advice .examples > li, .advice .examples:has(.recruit-questions) > li {grid-template-columns:minmax(0,1fr);padding:.98em 0;gap:.35em}
+  .advice .examples > li, .advice .examples:has(.service-link) > li {grid-template-columns:minmax(0,1fr);padding:.98em 0;gap:.35em}
   .advice .examples strong {font-size:1.09em}
   .advice .example-body {margin-left:1.5em}
   .advice .questions {margin-top:1.9rem}
@@ -228,9 +225,22 @@ html[lang="ja"] .advice h2 {font-size:clamp(1.4rem,2.25vw,1.9rem); color:var(--d
 
 @container (width < 19rem) {
   .advice .questions summary span {word-break:normal;overflow-wrap:anywhere}
-  .advice .examples :is(strong span, .example-body p, .recruit-questions li, .service-link span),
+  .advice .examples :is(strong span, .example-body p, .service-link span),
   .guide:has(.advice,.guide-shelf) .guide-heading .introduction .flow-line {word-break:normal; overflow-wrap:anywhere; text-wrap:balance}
   .advice .prefecture a {display:inline;overflow-wrap:anywhere}
+}
+
+/* 相談窓口の案内と手順の本文を揃え、番号だけを左に出す。 */
+@media (width > 55em) {
+  .consultation :is(.info-head, .info-body) .container {
+    grid-template-columns:minmax(10.5rem,1fr) minmax(0,45ic);
+    column-gap:2.5em; font-size:clamp(1rem,1.4vw,1.0625rem);
+  }
+  .consultation .info-copy ol {padding-inline-start:0; margin-inline-start:-.5em}
+}
+@media (55em < width < 64em) {
+  .consultation :is(.info-head, .info-body) .container {display:block; max-width:45rem}
+  .consultation .info-copy {margin-top:1.2rem}
 }
 
 /* 記事一覧からガイドを開いたときの戻り先 */
