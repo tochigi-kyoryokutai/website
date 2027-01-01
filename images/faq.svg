@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 364" fill="none" stroke="#205443" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round">
+<title>里山の柵の上で向かい合う二羽のすずめ</title>
+<defs>
+ <clipPath id="land"><path d="M21 237Q46 63 254 69T599 211Q625 313 464 320L166 319Q5 317 21 237Z"/></clipPath>
+ <g id="tree"><path d="M0-4C-39-5-4-91 0-91S37-3 0-4Z" fill="#98c6a5"/><path d="M0 5v-59m0 24-10-10M0-19l7-7"/></g>
+ <g id="bird">
+  <path d="M-15-28l-3 22-12 6h18m29-28 1 22L9 0h20"/>
+  <path d="M-32-54-101-44l9 9-9 7 66-5" fill="#9dbfad"/>
+  <path d="M-59-46Q-36-55-28-86C-19-127 31-133 47-96 55-76 48-67 49-52 58-11-11-1-39-33Z" fill="#fff9e8"/>
+  <path d="M-59-46Q-36-55-28-86C-19-127 31-133 47-96 16-108-4-94-9-77-15-58-19-32-39-33Z" fill="currentColor"/>
+  <path d="M-49-47q3-23 30-27t16 18q-8 16-46 9Z" fill="currentColor"/>
+  <path d="M-31-53q10 1 17-7m-20-2q5 0 10-3" stroke-width="2.2"/>
+  <path d="m48-89 17 6-16 6Z" fill="#edb656"/>
+  <circle cx="29" cy="-88" r="4.5" fill="#205443" stroke="none"/><circle cx="14" cy="-77" r="7.5" fill="#efb792" stroke="none"/>
+ </g>
+</defs>
+<circle cx="115" cy="128" r="66" fill="#fbecc6" stroke="none"/><circle cx="115" cy="128" r="49" fill="#f5bf60" stroke="none"/>
+<g stroke-width="2.1" stroke="#5e8a72">
+ <path d="M28 119h99m-91 0q6-16 20-13 14-28 41 0 15-1 19 13M468 86h100m-89 0q2-14 16-11 20-33 45 0 14-2 17 11" fill="#fcfcf8"/>
+ <g clip-path="url(#land)">
+  <path d="m-5 214 81-51 20 3 60-46 30 23 25-10 74 53 129 5 57-42 17 2 29-26 97 65v132H-5Z" fill="#dbeada"/>
+  <path d="m105 170 51-50-10 24 7-2 9 9 11 18m300 6 44-50-14 28 13-9 18 24"/>
+  <path d="M-3 210Q51 173 191 210T452 201Q544 155 634 208V324H-3Z" fill="#acd3b6"/>
+  <path d="M-5 243Q104 206 295 251T640 216V340H-4Z" fill="#edf1d3"/>
+  <path d="M16 270q137-48 315-6m-313 29q100-41 238-29m121 30 225-42m-136 45 116-26" stroke="#a2bf90"/>
+  <use href="#tree" transform="translate(57 239) scale(.76)"/><use href="#tree" transform="translate(82 242) scale(.44)"/>
+  <use href="#tree" transform="translate(531 243) scale(.74)"/><use href="#tree" transform="translate(563 244) scale(1.09)"/>
+  <path d="M106 234v-26l20-17 19 17v26Z" fill="#fffdf5"/><rect x="145" y="208" width="33" height="26" fill="#fff8e6"/>
+  <path d="M101 208l24-21h34l24 21h-38l-19-17-19 17Z" fill="#ebae82"/><path d="M120 234v-16h11v16m22-19h16v10h-16Z" fill="#b9dbc7"/>
+ </g>
+</g>
+<path d="M155 311v-47h37v51M417 324v-59h37v56" fill="#edd5ae"/>
+<path d="M96 246q184-8 422 3v25q-239-9-422-3Z" fill="#f6e5bd"/>
+<path d="m108 257 38-1m17 6 54-1m-41 23v18m257-11v20m-32-48 41 1m29-7 35 1" stroke="#b6926b" stroke-width="2"/>
+<g fill="#205443" stroke="none"><circle cx="172" cy="258" r="3.4"/><circle cx="436" cy="260" r="3.4"/></g>
+<use href="#bird" transform="translate(229 243) rotate(-4)" color="#f1b276"/>
+<use href="#bird" transform="translate(389 244) scale(-.88 .88) rotate(4)" color="#94c0ac"/>
+<path d="M240 109C154 101 194 14 261 20S339 101 270 108l-7 17Z" fill="#fff4d5"/>
+<path d="M239 58q3-21 24-14c13 6 10 18 0 23q-10 4-10 11" stroke-width="5.5"/><circle cx="253" cy="90" r="3.8" fill="#205443" stroke="none"/>
+<path d="M377 129c68 14 96-55 26-65-63-10-83 34-44 58l-1 18Z" fill="#e3f2e6"/>
+<g stroke="none" fill="#205443"><circle cx="372" cy="96" r="4"/><circle cx="390" cy="96" r="4"/><circle cx="408" cy="96" r="4"/></g>
+<path d="M69 316h156m178 8h87m-208-9h25m-102 1q-3-16-14-23m14 23q1-19 14-27m252 35q-2-12-10-17m11 17q2-16 14-22" stroke-width="2.4"/>
+</svg>

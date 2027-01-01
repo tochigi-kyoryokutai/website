@@ -1,0 +1,52 @@
+/* ②・③と同じ案内の枠。市町の活動と質問例を同じ順番で比べる。 */
+.choice{--measure:55rem;--chapter:clamp(3.15rem,6.5vw,5.6rem)}
+.choice .trail,.choice .p-lead,.choice .p-wrap{width:min(100%,var(--measure));margin-inline:auto}
+.choice .trail{margin-top:clamp(2.4rem,4vw,3.5rem)}
+.choice .p-lead{grid-template-columns:46% 50%;margin-block:clamp(2.4rem,5vw,4rem) var(--chapter)}
+.choice .p-lead h1{font-size:clamp(1.68rem,10cqi,2.55rem);line-height:1.41;margin:.3em 0 .62em}
+.choice .p-lead h1 span{display:block}
+.choice .p-lead img{display:block}
+.choice .p-lead div>p:not(.cue),.choice .p-wrap :is(p:not(.cue),dd){line-height:1.87;line-break:strict;word-break:auto-phrase;overflow-wrap:anywhere;text-wrap:pretty}
+.choice .p-lead div>p+p{margin-top:.92em}
+.choice .p-lead div>p:last-child{max-width:none}
+.choice .cue{margin-bottom:.98rem}
+.choice .p-chapter{margin-bottom:var(--chapter)}
+.choice .p-chapter h2{margin-bottom:.65em;font-size:clamp(1.44rem,2.65vw,2.04rem);line-height:1.5}
+.choice .p-chapter>p:not(.cue){max-width:41ic}
+.choice .compare .cue::before{background:#85b59d}
+.choice #consider .cue::before{background:#e1a080}
+.choice .cases{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:clamp(1.1rem,2.2vw,1.75rem);margin-block:clamp(1.42rem,3vw,2rem)}
+.choice .cases article{display:grid;grid-template-rows:subgrid;grid-row:span 5;align-items:start;padding:clamp(1.35rem,3vw,2rem) clamp(1.3rem,2.8vw,2rem) 1.16rem;background:var(--pale);border-radius:var(--radius);--mark:#88b89e;--rule:#b8d1c3}
+.choice .cases article:nth-child(2){background:#fff4dc;--mark:#f1bc61;--rule:#ddcdaa}
+.choice .cases .town-name{display:flex;align-items:center;gap:.6em;font-size:.94rem;font-weight:500;color:var(--deep)}
+.choice .cases .town-name::before{content:"";width:.78rem;height:.78rem;background:var(--mark);border-radius:50%}
+.choice .cases h3{font-size:clamp(1.3rem,2.28vw,1.58rem);line-height:1.48;margin:.52em 0 .7em}
+.choice .cases h3 span{display:block}
+.choice .ask{border-top:1px dashed var(--rule);padding-top:1.14rem;margin-top:1.35rem;width:100%}
+.choice .ask h4{font-size:1rem;margin:0 0 .42em}
+.choice .cases a,.choice .choice-next a:not(.p-go){display:inline-flex;align-items:center;justify-self:start;gap:.7em;min-height:44px;line-height:1.65;font-weight:500;max-width:100%}
+.choice .cases a{margin-top:1.05rem}
+.choice .p-wrap a span[aria-hidden]{flex:none}
+.choice .p-wrap a:not(.p-go){text-decoration:none}
+.choice .p-wrap a:not(.p-go) span:first-child{text-decoration:underline;text-decoration-color:#8aa68f;text-underline-offset:.3em}
+.choice .p-wrap a:not(.p-go):hover span:first-child{text-decoration-color:var(--deep);text-decoration-thickness:2px}
+.choice #consider dl{margin:1.6rem 0;border-block:var(--stroke)}
+.choice #consider dl>div{display:grid;grid-template-columns:9.5em 1fr;gap:1.5rem;padding:1.4rem 0}
+.choice #consider dl>div+div{border-top:var(--stroke)}
+.choice #consider dt{color:var(--deep);font-weight:500}
+.choice .choice-next{display:flex;align-items:center;justify-content:space-between;gap:1.3rem 2rem;flex-wrap:wrap;border-top:var(--stroke);padding-top:2rem;margin-bottom:var(--chapter)}
+.choice .choice-next a.p-go{margin:0}
+@container(width < 43rem){
+ .choice .p-lead{display:flex;flex-direction:column;align-items:stretch;margin-block:2.3rem 2.9rem}
+ .choice .p-lead img{width:min(93%,22rem);margin:1.15rem auto 0}
+ .choice .p-lead h1{font-size:clamp(1.51rem,9.2cqi,2.32rem)}
+ .choice .p-lead h1 span{display:inline-block}
+ .choice .p-chapter h2{font-size:clamp(1.34rem,6.3vw,1.8rem)}
+ .choice .cases{grid-template-columns:minmax(0,1fr);row-gap:1.2rem}
+ .choice .cases article{display:block}
+ .choice .cases h3 span{display:inline-block}
+ .choice #consider dl>div{display:block;padding:1.22rem 0}
+ .choice #consider dt{margin-bottom:.36em}
+ .choice .choice-next{flex-direction:column;gap:.75rem}
+}
+@media print{.choice article,.choice dl>div{break-inside:avoid}.choice .choice-next{display:none}}

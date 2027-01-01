@@ -9,6 +9,7 @@
     if (!link || !document.referrer) return;
     const from = new URL(document.referrer);
     if (from.origin !== location.origin || !/^\/articles(?:\.html)?$/.test(from.pathname)) return;
+    link.closest('.article-back').hidden = false;
     const key = categoryOf(from);
     if (['reports', 'features', 'news', 'open', 'closed'].includes(key)) {
       link.href = 'articles.html?category=' + key;

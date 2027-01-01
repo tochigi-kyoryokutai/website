@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 414" fill="none" stroke="#205443" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+ <title>里山を望む窓辺に、開いたノートと鉛筆、お茶の入ったカップ</title>
+ <defs>
+  <clipPath id="pane"><rect x="70" y="43" width="480" height="224" rx="38"/></clipPath>
+  <g id="fir"><path d="M0-74C-7-73-45-4 0-5 42-6 8-74 0-74Z" fill="#99c6a4"/><path d="M0 0v-48m0 30-9-8m9-6 7-6"/></g>
+  <g id="home"><path d="M0 0v-29l16-17 16 17h37V0Z" fill="#fffdf6"/><path d="m-4-28 20-19h40l17 19H32L16-47m16 19V0" fill="#efb17e"/><path d="M10 0v-15h10V0m21-17h7v9h-7zm13 0h7v9h-7Z" fill="#c5e1ce"/></g>
+ </defs>
+ <rect x="58" y="31" width="504" height="252" rx="49" fill="#dfeee1"/>
+ <g clip-path="url(#pane)" stroke="#577f69" stroke-width="2.2">
+  <path d="M60 40h500v230H60Z" fill="#f8fbf4"/>
+  <circle cx="403" cy="126" r="65" fill="#fcf0ce" stroke="none"/><circle cx="403" cy="126" r="51" fill="#f7c361" stroke="none"/>
+  <path d="M91 110h141m-104 0q4-17 19-14 16-35 44-1 16-2 22 15M435 91h102m-87 0q6-14 18-11 19-28 37 1 11 0 15 10" fill="white"/>
+  <path d="M264 85q11-4 17 6 3-13 17-12m5 20q8-3 12 5 3-9 12-8"/>
+  <path d="M40 171l50-25 25 1 55-27 30 14 51-38 16 11 14-3 39 29 14-4 64 43 48-22 24 4 63-35 55 37v130H40Z" fill="#d4e6da"/>
+  <path d="m221 119 13-3 17-20-4 24 12-3 10 10 12-23 12 23 21 2m184 13 35-23-12 21"/>
+  <path d="M47 169q74-28 183 13t197 1q94-38 161-17v111H47Z" fill="#aed5b7"/>
+  <path d="M40 192q140 34 283-2t270 13v79H40Z" fill="#eef1d5"/>
+  <path d="M81 231q120-24 201-28m-68 58 86-51m42-1 102 50m-39-53 175 34M92 252l141-37" stroke="#98b38b"/>
+  <use href="#fir" transform="translate(133 211) scale(.67)"/><use href="#fir" transform="translate(161 209) scale(.92)"/>
+  <use href="#home" transform="translate(183 207) scale(.86)"/><use href="#home" transform="translate(249 201) scale(.63)"/>
+  <use href="#fir" transform="translate(480 196) scale(.52)"/><use href="#fir" transform="translate(501 201) scale(.87)"/>
+  <path d="M326 198q-37 20 7 33t15 45h-35q38-18 4-33t9-45" fill="#fffdf6"/>
+ </g>
+ <rect x="70" y="43" width="480" height="224" rx="38"/>
+ <path d="M25 284h568m-536 53h505M79 356h42m335 0h62" stroke="#89a88d" stroke-width="2.1"/>
+ <path d="M50 266h521q7 0 7 7v11H43v-11q0-7 7-7Z" fill="#f8e7c6"/>
+ <g>
+  <path d="M498 249q41-9 37 19-2 24-42 23" stroke-width="14"/><path d="M498 249q41-9 37 19-2 24-42 23" stroke="#fff8ec" stroke-width="8"/>
+  <path d="M410 238h95l-4 51q-2 31-43 31t-44-31Z" fill="#9ccab2"/>
+  <path d="M414 275q50 17 87 0m-85 11q44 16 83 0" stroke="#fff9e4" stroke-width="5.5"/>
+  <ellipse cx="457.5" cy="238" rx="47.5" ry="14" fill="#fff8ec"/><path d="M417 244q36-18 81 0-37 16-81 0" fill="#dda36f" stroke-width="1.9"/>
+  <path d="M448 209c-21-22 18-28 0-52m22 49c-12-14 14-22 7-36"/>
+ </g>
+ <path d="M178 263q66-8 114 9 76-18 115-7l39 101q-83-4-148 14-96-20-166-15Z" fill="#97c9ae"/>
+ <path d="m141 349 37-96q57-10 114 10 51-20 111-10l38 97 1 9q-82-7-144 16-65-22-159-16Z" fill="#f9e6c5"/>
+ <path d="m141 349 37-96q57-10 114 10 51-20 111-10l38 97q-68-5-143 17-67-20-157-18Z" fill="#fffdf5"/>
+ <path d="m292 263 6 104M182 272q54-5 90 8m-94 10q46-6 84 5m-90 12q39-6 92 6m-98 11q47-5 82 4M317 282q36-12 66-10m-64 29q35-10 55-9" stroke-width="2.4" stroke="#74a58d"/>
+ <path d="m223 354-3 32 10-7 8 10 3-33Z" fill="#ecad7a"/>
+ <g transform="translate(451 270) rotate(62)">
+  <rect x="0" y="0" width="15" height="130" rx="3" fill="#f6c166"/>
+  <path d="M0 130l7.5 19 7.5-19Z" fill="#f4dfbc"/><path d="m5 143 2.5 6 2.5-6Z" fill="#205443"/><path d="M0 12h15M0 19h15M7.5 19v110" stroke-width="2"/>
+ </g>
+ <path d="M100 265q3-49-35-94m36 83q13-47 35-60m-36 69q-14-34-45-39"/>
+ <path d="M82 197q-40 5-40-42 38 1 40 42ZM112 221q-6-41 37-44 3 35-37 44ZM73 232q-34 19-46-22 36-12 46 22Z" fill="#96c39a"/>
+ <path d="M73 251h51l-3 16q21 24 5 51H70q-14-24 6-51Z" fill="#f5bf69"/><path d="M76 267h45M67 299h62M68 307h59"/>
+</svg>

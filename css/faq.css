@@ -1,0 +1,105 @@
+/* ②・③の読み幅と配色。目次の色を各分類の先頭で繰り返す。 */
+.faq{--read:55rem;--space:clamp(2.8rem,5.7vw,4.5rem);--q-gap:clamp(.55rem,1.6vw,1.12rem);--dot:#f1bd64}
+.faq :is(.trail,.p-lead,.p-wrap){width:min(100%,var(--read));margin-inline:auto}
+.faq .trail{margin-top:clamp(2.3rem,4vw,3.5rem)}
+.faq .p-lead{grid-template-columns:46% 50%;margin-block:clamp(1.45rem,3.3vw,3rem) clamp(1.5rem,3.4vw,3rem)}
+.faq .p-lead>div{container-type:normal}
+.faq .p-lead h1{font-size:clamp(1.78rem,4.65cqi,2.55rem);line-height:1.4;margin:.3em 0 .55em}
+.faq .cue{margin-bottom:.9rem}
+.faq .p-lead img{display:block}
+.faq .p-wrap :is(.f-answer,.f-next) p,.faq .p-wrap dd{font-size:inherit;line-height:1.88;text-align:justify;text-wrap:pretty;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+.faq .p-lead div>p:last-child{font-size:inherit;line-height:1.88;text-align:start;text-wrap:balance;overflow-wrap:anywhere}
+.faq .p-wrap :is(p,dd){max-width:40ic}
+.faq .f-index{scroll-margin-top:1.25rem}
+.faq :is(#apply,.f-index li:nth-child(2)){--dot:#86b89b}
+.faq :is(#work,.f-index li:nth-child(3)){--dot:#e5a17b}
+.faq :is(#words,.f-index li:nth-child(4)){--dot:#97bcca}
+.f-index ul{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));border-block:var(--stroke);padding-block:.38rem}
+.f-index a,.faq section h2{display:flex;align-items:center;gap:.64em}
+.f-index a{font-size:1rem;justify-content:center;text-decoration:none;line-height:1.55;min-height:3.8rem;font-weight:500;word-break:keep-all;overflow-wrap:anywhere}
+.f-index a::after{content:"↓";font-size:1.1em}
+.f-index a::before,.faq section h2::before{content:"";width:.82rem;height:.82rem;border-radius:50%;background-color:var(--dot);flex:none}
+.f-index a:is(:hover,:focus-visible){text-decoration:underline}
+.faq .p-wrap section,.faq .f-next{margin:var(--space) 0 0;scroll-margin-top:1.75rem}
+.faq .p-wrap h2{font-size:clamp(1.34rem,2.6vw,1.94rem);line-height:1.47;letter-spacing:.02em;margin:0 0 .8em}
+.faq .p-wrap section h2{gap:0;flex-wrap:wrap}
+.faq .p-wrap section h2::before{margin-right:.65em;width:.63em;height:.63em}
+.faq details{border-block-end:var(--stroke);scroll-margin-top:1.4rem}
+.faq details:first-of-type{border-block-start:var(--stroke)}
+.faq summary{display:grid;grid-template-columns:1.65rem minmax(0,1fr) 1.65rem;gap:var(--q-gap);align-items:center;min-height:3.8rem;padding-block:1.14rem;list-style:none;font:500 1.04em/1.62 var(--type-head);color:var(--deep);letter-spacing:.02em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::before{content:"Q";content:"Q" / "";text-align:center;font:500 1.15em/1.42 var(--type-head);color:var(--jade);align-self:start}
+.faq summary::after{content:"";display:block;justify-self:center;width:1.05rem;height:1.05rem;background:linear-gradient(currentColor 0 0) center/100% 2px no-repeat,linear-gradient(currentColor 0 0) center/2px 100% no-repeat}
+.faq [open] summary::after{background-size:100% 2px,0 0}
+.faq summary>span>span{display:inline-block;max-width:100%;word-break:keep-all;overflow-wrap:anywhere}
+.faq summary:is(:hover,:focus-visible)>span>span{text-decoration:underline;text-underline-offset:.26em;text-decoration-color:#7ca895}
+.faq .f-answer{padding:0 calc(1.65rem + var(--q-gap)) 1.25rem}
+.faq .p-wrap :is(.f-answer,.f-next,.f-sources) a:not(.p-go),.faq a.f-top{display:inline-flex;align-items:center;gap:.65em;max-width:100%;font-weight:500;min-height:44px;text-decoration:none;line-height:1.7}
+.faq .f-answer a{margin-top:.5rem}
+.faq .p-wrap a:not(.p-go) span:first-child{word-break:keep-all;overflow-wrap:anywhere;text-decoration:underline;text-underline-offset:.31em;text-decoration-color:#82a990}
+.faq .p-wrap a:is(:hover,:focus-visible) span:first-child{text-decoration-color:currentColor;text-decoration-thickness:2px}
+.faq .p-wrap a span[aria-hidden]{flex:none}
+.faq dl{border-block:var(--stroke)}
+.faq dl>div{display:grid;grid-template-columns:20% minmax(0,1fr);gap:1.3em;padding-block:1.05em}
+.faq dl>div+div{border-block-start:var(--stroke)}
+.faq dt{font-weight:500;color:var(--deep)}
+.faq :is(.f-next>div,.f-more){display:flex;align-items:center;gap:.3rem 1.75rem;flex-wrap:wrap}
+.faq .f-next{background:var(--pale);padding:clamp(1.35rem,4vw,3.2rem);border-radius:var(--radius)}
+.faq .f-next h2{margin-bottom:.48em}
+.faq .f-next>div{margin-top:1.3em;gap:.9rem 1.8rem}
+.faq .f-next a.p-go{margin:0;max-width:100%}
+.faq .f-sources{margin-top:calc(var(--space) * .72)}
+.faq .f-sources h2{font-size:1.18em;margin:0 0 .66em;word-break:keep-all;overflow-wrap:anywhere}
+.faq .f-sources a{font-size:1rem}
+.faq a.f-top{margin-block:1.8rem var(--space)}
+@container (width < 55rem){
+ .f-index ul{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:1.4rem}
+ .f-index a{justify-content:flex-start;min-height:3.3rem}
+ .f-index a::after{margin-left:auto}
+ .f-index li:nth-child(n+3){border-top:var(--stroke)}
+ .faq .f-answer{padding-right:0}
+}
+@container (width <= 42.5rem){
+ .faq .p-lead{display:flex;flex-direction:column;align-items:stretch;margin-block:1.7rem 1.25rem}
+ .faq .p-lead img{width:80%;max-width:16.4rem;margin:.68rem auto 0}
+ .faq .p-lead h1{margin-bottom:.42em}
+ .faq .cue{margin-bottom:.5rem}
+ .faq .f-index ul{column-gap:.85rem}
+ .faq .f-index a{font-size:1rem;gap:.38rem}
+ .faq summary{font-size:1em;padding-block:.98rem;grid-template-columns:1.15rem minmax(0,1fr) 1.15rem}
+ .faq .f-answer{padding-left:calc(1.15rem + var(--q-gap))}
+ .faq dl>div{grid-template-columns:1fr;gap:.22em}
+ .faq .f-more{display:grid;justify-items:start;gap:.1rem}
+ .faq .f-next>div{align-items:start;flex-direction:column;gap:.5rem}
+ .faq .f-next{margin-inline:-2.5vw}
+}
+@container (18.5rem <= width <= 42.5rem){
+ .faq .p-lead{display:grid;grid-template-columns:minmax(0,55%) minmax(0,45%);grid-template-rows:auto auto auto;align-items:center;margin-block:1.4rem 1.2rem}
+ .faq .p-lead>div{display:contents}
+ .faq .p-lead .cue{grid-area:1/1;align-self:end;margin:0 0 .35rem}
+ .faq .p-lead h1{grid-area:2/1;align-self:start;font-size:clamp(1.4rem,7.3cqi,2.25rem);margin:0}
+ .faq .p-lead img{grid-area:1/2/3/3;width:100%;margin:0;justify-self:end;max-width:14rem}
+ .faq .p-lead div>p:last-child{grid-area:3/1/4/3;margin-top:.82rem;max-width:none}
+ .faq .f-index a{min-height:2.98rem}
+ .faq .p-wrap section#start{margin-top:2rem}
+}
+@container(width < 23rem){
+ .faq .f-index a::after{display:none}
+}
+@container(width < 22rem){
+ .faq .f-answer{padding-inline:0}
+ .faq .p-wrap section h2{display:block}
+ .faq .p-wrap section h2::before{display:none}
+ .faq .f-sources h2{word-break:auto-phrase}
+}
+@container(width < 18.5rem){
+ .faq .f-index ul{grid-template-columns:1fr}
+ .faq .f-index li+li{border-top:var(--stroke)}
+}
+@container(width < 16rem){
+ .faq .p-wrap a span[aria-hidden],.faq summary::before{display:none}
+ .faq summary{grid-template-columns:minmax(0,1fr) 1.15rem}
+ .faq .f-next a.p-go{padding:.5rem}
+ .faq .p-lead h1{font-size:14cqi}
+}
+.faq .f-related{display:flex;flex-wrap:wrap;gap:0 1.6rem}

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 620 414" fill="none" stroke="#205443" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round">
+ <title>山並みの見える通りにある小さなお店と、自転車</title>
+ <defs>
+  <clipPath id="sky"><path d="M25 261Q41 140 157 104Q276 66 393 87Q575 80 596 242Q597 306 528 314L89 316Q24 306 25 261"/></clipPath>
+  <g id="fir"><path d="M0 0C-32 0-14-49 0-75C14-49 32 0 0 0Z" fill="#b6d5bd"/><path d="M0-48V9m-9-41 9 12 8-10m-14 16 6 5"/></g>
+  <g id="berry"><path d="M0 0C-25-12-19 15 0 28C19 15 25-12 0 0Z" fill="#e99578"/><path d="M0 0Q-6-14-13-10L-8-4L-16-2L-6 2L-4 7L0 3L7 6L6 2L16-1L7-4L11-11Q6-10 0 0Z" fill="#83b28e"/><path d="M-6 11v1m12-2v1m-6 6v1" stroke-width="2.3"/></g>
+  <g id="pane"><rect width="43" height="41" fill="#fffcf2"/><path d="M5 5h33v31H5z" fill="#c6e1d6"/><path d="M21 5v31M5 21h33"/></g>
+ </defs>
+ <circle cx="140" cy="138" r="79" fill="#fbefcd" stroke="none"/><circle cx="140" cy="138" r="61" fill="#f5bf60" stroke="none"/>
+ <g stroke-width="2.3">
+  <path d="M35 148h108m-91 0q6-17 20-14 12-30 43 0 17-1 19 14M431 109h120m-105 0q1-16 19-13 21-33 44 0 18-2 24 13" stroke="#739984" fill="#fcfcf8"/>
+  <path d="M204 68q10-1 17 8 4-10 15-11m2-20q7 0 12 6 5-8 12-8M445 59q8-1 13 7 7-10 15-8"/>
+ </g>
+ <g clip-path="url(#sky)" stroke-width="2.2" stroke="#49765e">
+  <path d="M-5 240l90-60 15 5 67-55 26 17 19-6 86 78 108-37 43-25 13 5 33-19 22 7 95 70v92H-5Z" fill="#d9eadc"/>
+  <path d="M91 237l76-107-11 43 14-9 15 24m250 4 60-49-13 25 8 3 15 19"/>
+  <path d="M-4 242q100-60 220-8t306-23q58-24 105 2v113H-4Z" fill="#a3cbb2"/>
+  <path d="M10 263q160-31 300 0t312-27v110H10Z" fill="#eaf0ca"/>
+  <path d="M18 279l160-20m334 24 98-13m-59 23 56-5M31 300l195-27" stroke="#9bb78b"/>
+  <use href="#fir" transform="translate(63 267) scale(.87)"/><use href="#fir" transform="translate(101 266) scale(1.3)"/>
+  <use href="#fir" transform="translate(536 263) scale(1.18)"/><use href="#fir" transform="translate(566 268) scale(.8)"/>
+ </g>
+ <path d="M33 313h553m-466 29h88m36 16h128m109-12h60M63 327h37m289 8h67M205 377h34m149-12h45" stroke="#799d82" stroke-width="2.2"/>
+ <path d="M174 309V145h263v164Z" fill="#fff8e8"/>
+ <path d="M155 147l56-66h184l61 66z" fill="#87b8a2"/>
+ <path d="M155 147h301v8H155zm20 156h262v9H175Z" fill="#ffde9a"/>
+ <path d="M189 138l41-48m-5 48 28-48m9 48 15-48m24 48V90m39 48-14-48m52 48-27-48m68 48-43-48" opacity=".65"/>
+ <use href="#pane" x="209" y="167"/><use href="#pane" x="364" y="167"/>
+ <path d="M276 187q0-40 31-40t31 40" fill="#fff8e8"/><use href="#berry" transform="translate(307 168) scale(.97)"/>
+ <path fill="#b9d5c4" d="M193 224h72v60h-72zm152 0h72v60h-72z"/>
+ <path d="M191 287h77m75 0h77m-227-22h72m80 0h72M228 224v40m152-40v40"/>
+ <path d="M279 221h54v91h-54z" fill="#f2bd73"/><path d="M286 235h40v46h-40z" fill="#dcece1"/><path d="M306 235v45m-19-22h39m-37 34v5M185 313h261"/>
+ <path d="M174 201h264l17 24q-17 24-33 0-17 24-33 0-17 24-33 0-17 24-33 0-17 24-33 0-17 24-33 0-17 24-33 0-17 24-33 0-17 24-33 0Z" fill="#fff9e6"/>
+ <path d="M174 201h29l-12 24q-17 24-33 0Zm58 0h30l-5 24q-17 24-33 0Zm59 0h30l2 24q-17 24-33 0Zm59 0h30l9 24q-17 24-33 0Zm59 0h29l17 24q-17 24-33 0Z" fill="#f0a080"/>
+ <path d="M158 225h297" stroke-width="1.9"/>
+ <g stroke-width="2.1"><path d="M365 264h36m-32 0v-11h24q6 0 6 6t-7 3m-22-3h22" fill="#fff5d3"/><path d="M217 265q-5-8 6-11 0-9 10-7 9-2 10 9 7 0 5 9Z" fill="#ffe0a1"/><path d="M224 254l5 4m3-9 5 5"/></g>
+ <g transform="translate(146 310)">
+  <path d="M0-6q-36-38-43-11c-5 14 21 17 43 11q33 0 37-18c-19-11-35 4-37 18q19-51-4-53-21 12 4 53" fill="#99c6a0"/>
+  <path d="M-24-11h48l-5 27h-38Zm-3 0v-7h54v7Z" fill="#efb57e"/>
+ </g>
+ <path d="M194 322l8-51h47l8 51m-63 0h60m-39-50-7 48" fill="#f9d9a4"/>
+ <path d="M210 277h33l-4 33h-34Z" fill="#417965"/><path d="M216 287h19m-21 6h10m-11 6h14" stroke="#fff7d4" stroke-width="2"/>
+ <g transform="translate(431 300)" stroke-width="3.5">
+  <g fill="#fcfcf8"><circle r="29"/><circle cx="90" r="29"/></g>
+  <path d="M0 0l23-43L39 0Zm39 0 39-35M21-35h56M90 0 70-56h-9m15 2h7m-66 2 6 10m-16-10h21" stroke-width="5.2"/>
+  <path d="M0 0l23-43L39 0Zm39 0 39-35M21-35h56M90 0 70-56" stroke="#ffdc85" stroke-width="2.2"/>
+  <circle cx="39" r="7" fill="#ffdf98"/><path d="M40 0l6 12h7m26-59h30l-4 18H84Z" fill="#edc187"/>
+ </g>
+ <path d="M51 315l-9-12m12 9q-3-11 7-22m-4 24 9-8m494 6 7-10m-9 9q0-13-9-18m4 19-8-6"/>
+</svg>

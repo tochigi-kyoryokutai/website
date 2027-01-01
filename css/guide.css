@@ -1,0 +1,125 @@
+/* 共通の仕事紹介と、面談の質問集 */
+.mission{--lift:clamp(3.9rem,7.4vw,6.6rem);--gutter:clamp(1.2rem,4vw,3.4rem)}
+.mission .trail{margin-top:clamp(2rem,3.5vw,3rem)}
+.tochigi .mission .trail small{display:flex;align-items:baseline;gap:.2em .82em;flex-wrap:wrap;font-size:.8rem;letter-spacing:.018em;line-height:1.65;color:var(--muted);text-wrap:balance}
+.mission :is(p,h1,h2,h3,ol,ul,figure,dl,dt,dd){margin:0}
+.mission :is(ol,ul){padding:0;list-style:none}
+.mission .present{display:grid;grid-template-columns:1.2fr 1fr;gap:4%;align-items:center;margin:clamp(3.1rem,6.6vw,5rem) auto 0;padding:0 2% var(--lift);border-bottom:var(--stroke)}
+.mission .present>div{display:flex;flex-direction:column;align-items:flex-start}
+.mission .overline,.mission .place{color:var(--muted);font-size:.91rem;letter-spacing:.045em}
+.mission .place{margin-top:.78rem;font-weight:500;color:var(--jade)}
+.mission .eyebrow{order:-1;display:flex;flex-wrap:wrap;align-items:center;gap:.5rem .75rem;color:var(--jade);font-size:.95rem;font-weight:500;margin-bottom:.65rem}
+.mission .eyebrow~p{width:100%}
+.mission .eyebrow span+span{border-left:1px solid var(--color-border);padding-left:.7em}
+.mission .pick,.mission .ended{display:inline-flex;align-items:center;gap:.5rem;font-size:.84rem;line-height:1.6;padding:.32em 1em;border-radius:2rem;background:#f6e7c5;color:var(--deep);font-weight:500}
+.mission .ended{margin-right:.7em}
+.mission .pick small{border-left:1px solid #b39d64;padding-left:.5rem;font-size:.79rem}
+.mission .present .overline:not(:has(.ended)){display:none}
+.mission .present:has(.eyebrow) .place{margin-top:.15rem}
+.mission h1{font-size:clamp(1.75rem,3.13vw,2.91rem);letter-spacing:.025em;line-height:1.52;margin:.76rem 0 1.28rem}
+.mission h1 span{display:block}
+.mission .lead-guide{max-width:31em;line-height:1.93}
+.mission .due{font-size:1rem;margin-top:1.35rem;color:var(--deep);font-weight:500}
+.mission .limitation,.mission .where{font-size:.92rem;color:var(--muted);margin-top:.17rem}
+.mission .sketch{width:min(100%,25rem);margin:auto;display:block;color:#296251}
+.mission .cover-guide img{display:block;width:100%;height:auto;border-radius:var(--radius)}
+.mission figcaption{font-size:.8rem;line-height:1.72;color:var(--muted);margin-top:.85rem}
+.mission .guide-links,.mission .tail-links{display:flex;flex-wrap:wrap;align-items:center;gap:.55rem 1.65rem;margin-top:1.95rem}
+.mission a{color:var(--deep);text-decoration-thickness:1px;text-underline-offset:.35em}
+.mission .go,.casefile .more-reading a{display:inline-flex;justify-content:center;align-items:center;gap:.85rem;padding:.92rem 1.55rem;min-height:48px;background:var(--deep);color:white;font-size:1rem;line-height:1.5;border-radius:2.6rem;font-weight:500;text-decoration:none}
+.mission .go:hover,.casefile .more-reading a:hover{background:var(--jade);text-decoration:underline;text-underline-offset:.3em}
+.mission .more-jump,.mission .tail-links a{display:inline-flex;align-items:center;min-height:44px;font-size:1rem;font-weight:500}
+.mission :focus-visible{outline:3px solid var(--color-accent-text);outline-offset:4px}
+.mission .inside{max-width:52rem;margin:auto}
+.mission .mission-part{margin:var(--lift) 0}
+.mission .mission-part .cue,.mission .inside>.cue{font-size:.86rem;margin:0 0 1.28rem}
+.mission h2{font-size:clamp(1.52rem,2.8vw,2.25rem);line-height:1.52;margin-bottom:1.28rem}
+.mission .strengths li,.mission .qgroup li{display:grid;grid-template-columns:2.65rem 1fr;align-items:start;gap:1.2rem;padding:1.8rem 0;border-bottom:var(--stroke)}
+.mission li i{display:grid;place-items:center;font-weight:500;font-style:normal;background:#f6e1b2;color:var(--deep);border-radius:50%;aspect-ratio:1}
+.mission li:nth-child(2) i,.mission li:nth-child(4) i{background:#d8eae5}
+.mission li:nth-child(3) i{background:#f5dcd2}
+.mission .strengths h3,.mission .question-line h3{font-size:clamp(1.12rem,1.57vw,1.3rem);margin:.24rem 0 .6rem}
+.mission .colored,.mission .prep,.casefile .more-reading{padding:var(--gutter);margin-inline:calc(-1 * var(--gutter));border-radius:calc(var(--radius) * 1.28);background:var(--pale)}
+.mission .checklist{padding:.72rem 1.65rem;background:white;border:var(--stroke);border-radius:var(--radius)}
+.mission .checklist li{position:relative;padding:1.2rem 0 1.2rem 2.16rem}
+.mission .checklist li+li{border-top:var(--stroke)}
+.mission .checklist li::before{content:"✓";position:absolute;top:1.5rem;left:0;color:var(--jade);font-weight:500;font-size:.86rem;line-height:1.5rem;background:#e1efe4;border-radius:50%;width:1.5rem;text-align:center}
+.mission .question-line{margin-top:1.95rem;border-left:3px solid var(--gold);padding-left:1.45rem}
+.mission .question-line h3{font-size:.98rem;margin:.2rem 0}
+.mission .plain-table,.casefile .plain-table{margin:1.85rem 0 0;padding:.33rem clamp(1.22rem,3vw,2.36rem);background:white;border:var(--stroke);border-radius:var(--radius);color:var(--ink);font-size:1.02rem;line-height:1.85}
+.plain-table>div{display:grid;grid-template-columns:minmax(7.2rem,23%) 1fr;align-items:start;gap:1.25rem;padding:1.2rem 0;break-inside:avoid}
+.plain-table>div+div{border-top:var(--stroke)}
+.plain-table dt,.plain-table dd{margin:0}
+.plain-table dt{color:var(--deep);font-weight:500}
+.plain-table dd{font-weight:400;overflow-wrap:anywhere}
+.plain-table dd small{display:block;margin-top:.17em;font-size:.92rem;color:var(--muted)}
+.mission .source-links{display:grid;grid-template-columns:1fr 1fr;gap:1.15rem;margin:1.8rem 0 1.15rem}
+.mission .source-links a{display:block;border-radius:1.08rem;border:var(--stroke);background:white;padding:1.45rem 1.7rem;text-decoration:none}
+.mission .source-links a:hover{background:var(--pale);border-color:var(--jade)}
+.mission .source-links span{display:block;font-size:.88rem;color:var(--muted);margin-bottom:.42rem}
+.mission .source-links strong{display:block;text-wrap:balance;font-size:1.07rem;font-weight:500;line-height:1.6;text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:.29em}
+.mission .prep,.casefile .more-reading{background:#f9ecca}
+.mission .prep h2,.casefile .more-reading h2{font-size:clamp(1.45rem,2.58vw,2.08rem)}
+.mission .prep p{max-width:35em}
+.mission .tail-links{justify-content:space-between;margin:2.2rem 0 var(--lift)}
+.mission.interview .inside{margin-top:var(--lift)}
+.mission.interview .lead-guide{max-width:100%;margin:1rem 0}
+.mission.interview .more-jump{margin-top:1.25rem}
+.mission .qgroup{margin-top:4rem}
+.mission .qgroup ol{border-top:2px solid var(--deep)}
+.mission .qgroup small{display:block;margin-top:.4rem;color:var(--muted);font-size:.94rem}
+.mission .qgroup li{padding:1.32rem 0}
+@media(max-width:999px){
+ .mission .colored,.mission .prep{margin-inline:-2vw}
+ .mission .present{padding-inline:0}
+ .mission .eyebrow,.mission .place{font-size:.87rem}
+}
+@media(max-width:921px){
+ .tochigi .mission .trail small{width:100%;margin:.55rem 0 0;font-size:.78rem;border-left:2px solid var(--gold);padding-left:.8rem;display:block}
+ .tochigi .mission .trail small span{display:inline;margin-left:.8em}
+ .mission .guide-links{gap:.75rem 1.1rem}
+}
+@media(max-width:780px){
+ .mission .present{position:relative;display:block;padding-bottom:1.7rem}
+ .mission .sketch{width:min(70%,17rem);margin:1.1rem auto 0}
+ .mission .cover-guide{margin-top:2.1rem}
+ .mission .guide-links{margin-top:1.5rem}
+ .mission .source-links a{padding:1.12rem 1.3rem}
+ .mission .lead-guide{max-width:none}
+}
+@media(max-width:620px){
+ .mission .source-links{grid-template-columns:1fr;gap:.88rem}
+ .mission .checklist{padding:.24rem .98rem}
+ .mission .checklist li{padding:1.1rem 0 1.15rem 1.86rem}
+ .mission .checklist li::before{top:1.35rem;font-size:.72rem;line-height:1.25rem;width:1.25rem}
+ .mission .strengths li,.mission .qgroup li{grid-template-columns:1.86rem 1fr;gap:.8rem;padding-block:1.4rem}
+ .mission .strengths h3{margin-top:.1rem}
+ .mission li i{font-size:.86rem}
+ .mission .question-line{padding-left:.92rem}
+ .mission .plain-table,.casefile .plain-table{padding:0 1.27rem;font-size:1rem}
+ .plain-table>div{display:block;padding:1.06rem 0}
+ .plain-table dt{font-size:.94rem;margin-bottom:.32rem}
+ .mission .go,.casefile .more-reading a{padding-inline:1.16rem;font-size:.96rem}
+ .mission .guide-links{gap:.7rem 1rem}
+ .mission .source-links strong{font-size:1rem}
+ .mission .colored,.mission .prep{margin-inline:-3vw}
+ .mission h1{font-size:clamp(1.33rem,6.7vw,1.92rem)}
+}
+@media(max-width:360px){
+ .mission .go,.casefile .more-reading a{font-size:.89rem;padding-inline:1rem;gap:.6em}
+}
+@media print{
+ .mission .trail,.mission .guide-links,.mission .tail-links{display:none}
+ .mission .qgroup li,.mission .strengths li{break-inside:avoid}
+}
+.mission .stamp-info{color:var(--muted);font-size:.83rem;margin-top:1rem;line-height:1.72}
+@media(max-width:480px){
+ .mission .present .eyebrow{font-size:.87rem;gap:.52rem}
+ .mission .present .pick{font-size:.8rem;padding-inline:.72em;gap:.35rem}
+ .mission .present .pick small{font-size:.75rem}
+}
+
+
+.mission .present .eyebrow .pair{margin:0;display:inline-flex;align-items:baseline;gap:.7em;white-space:nowrap}
+
+.mission .source-links strong:has(wbr){word-break:keep-all;overflow-wrap:anywhere}

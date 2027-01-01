@@ -1,0 +1,310 @@
+/* 募集支援。既存の書体・色を共通CSSから継承する */
+.tochigi {
+  --jade: var(--color-primary);
+  --gold: var(--color-accent);
+  --muted: var(--color-text-muted);
+  --pale: var(--color-surface);
+  --white: var(--color-on-primary);
+  --stroke: 1px solid var(--color-border);
+  --radius: clamp(1rem, 2vw, 1.75rem);
+  --gut: clamp(1rem, 2vw, 1.65rem);
+  --inset: clamp(1.3rem, 3vw, 2.65rem);
+  --breath: clamp(4.8rem, 9.5vw, 8.9rem);
+}
+.tochigi .town{width:min(94%,79rem);margin:1.15rem auto 0;border:var(--stroke);border-radius:4rem}
+.tochigi .mast{width:94%;min-height:4.9rem}
+.tochigi .quick-actions :is(.ask-us,#browse){min-height:44px;border-radius:2rem}
+.tochigi .story{width:min(88%,71rem);margin:0 auto;font-size:clamp(1rem,1.34vw,1.125rem);line-height:1.87;letter-spacing:.018em}
+.story :is(p,li,th,td){line-break:strict;text-wrap:pretty;overflow-wrap:anywhere}
+.story :is(h1,h2,h3){margin:0;font:500 1.42rem/1.46 var(--type-head);letter-spacing:.02em;color:var(--deep);word-break:auto-phrase;text-wrap:balance}
+.story :is(h1,h2,h3)>span{display:inline-block;max-width:100%;word-break:keep-all;overflow-wrap:anywhere}
+.story .trail{margin:clamp(2.55rem,6.8vw,6.2rem) 0 0;display:flex;align-items:baseline;gap:.45rem 1.3rem;flex-wrap:wrap;color:var(--muted)}
+.trail nav,.story .trail small{font-size:.83rem}
+.trail nav{display:flex;flex-wrap:wrap;align-items:center}
+.trail nav a{color:inherit;text-decoration:none}
+.trail nav a:hover{text-decoration:underline}
+.trail nav a::after{content:"/";display:inline-block;margin:0 .9em;color:var(--muted)}
+.story .trail small{margin-left:auto;letter-spacing:.06em}
+.story .support-lead{position:relative;isolation:isolate;margin-top:clamp(2rem,3.8vw,3rem)}
+.story .cue, .story .number,.story .letter{font:500 .84rem/1.5 var(--type-label);letter-spacing:.19em;text-transform:uppercase;color:var(--muted);margin:0 0 1.25rem}
+.story .first{position:relative;padding-left:.15em;color:var(--deep)}
+.first:before{content:"";position:absolute;top:50%;left:.5em;transform:translate(-50%,-50%);width:2.4em;aspect-ratio:1;background:var(--gold);opacity:.28;border-radius:50%;z-index:-1}
+.story h1{font-size:clamp(2.1rem,5.25vw,4.45rem);line-height:1.35;letter-spacing:.035em}
+.story h1 span,.story .statement span{display:block}
+.support-lead .leadline{font-weight:500;font-size:clamp(1.125rem,1.72vw,1.42rem);color:var(--deep);margin:clamp(1.45rem,2.8vw,2.25rem) 0 .4rem;line-height:1.75}
+.support-lead .intro{max-width:44ic}
+.landscape{position:absolute;pointer-events:none;z-index:-1;width:min(29%,21rem);right:1%;top:11%}
+.story .tag{display:inline-flex;align-items:center;justify-content:center;gap:1.2rem;line-height:1.5;padding:.77rem 1.5rem;min-height:46px;background:var(--deep);color:var(--white);font-size:1rem;letter-spacing:.045em;text-decoration:none;font-weight:500;border-radius:4rem;transition:background-color .2s}
+.story .tag:hover,.story .tag:focus-visible{background:var(--jade);text-decoration:underline;text-underline-offset:.27em}
+.story .tag span{font-size:1.2em;line-height:1}
+.support-lead .tag{margin-top:clamp(1.65rem,3.5vw,3.15rem)}
+.story section{margin-top:var(--breath)}
+.story :is(section,article)[id]{scroll-margin-top:2.75rem}
+.story .issues{margin-top:clamp(3.4rem,5vw,4.5rem)}
+.story h2{font-size:clamp(1.78rem,3.48vw,3.05rem);line-height:1.43;letter-spacing:.03em}
+.story h2+p{margin-top:1.1rem;max-width:44ic}
+.story ul,.story ol{padding:0;list-style:none}
+.story .issues ul{margin-top:clamp(1.7rem,3vw,2.6rem);padding:clamp(1.8rem,3.55vw,3.25rem) var(--inset);background:var(--pale);border-radius:var(--radius);display:grid;grid-template-columns:repeat(2,1fr);gap:1.32rem 2.15rem}
+.issues li,.pair li,.outlook{position:relative;padding-left:1.68em}
+.issues li::before{position:absolute;content:"";top:.62em;left:.12em;border-style:solid;border-width:.37em 0 .37em .59em;border-color:transparent transparent transparent var(--gold)}
+.story .principle{max-width:44ic}
+.pair,.features{display:grid;gap:var(--gut);margin-top:clamp(1.95rem,3.7vw,3.45rem)}
+.pair{grid-template-columns:repeat(2,minmax(0,1fr))}
+.pair article,.features article{display:flex;flex-direction:column;align-items:start;background:var(--white);border:var(--stroke);border-radius:var(--radius);padding:var(--inset);min-width:0}
+.pair article:first-child{background:var(--pale);border-color:transparent}
+.story .marker{padding:.37em 1em;border-radius:3rem;background:var(--white);font-size:.88rem;line-height:1.55;color:var(--muted);letter-spacing:.055em;align-self:flex-start}
+.story .preferred .marker{background:var(--pale);color:var(--deep);font-weight:500}
+.story .pair h3{font-size:clamp(1.26rem,2vw,1.75rem);margin-top:1.15rem}
+.pair ul{margin:1.4rem 0 1.65rem}
+.pair li{padding-left:1.1em}
+.pair li+li{margin-top:.47em}
+.pair li::before{content:"";position:absolute;left:.08em;top:.8em;width:.31em;aspect-ratio:1;border-radius:50%;background:var(--muted)}
+.pair .preferred li::before{background:var(--gold)}
+.outlook{font-weight:500;color:var(--color-accent-text);margin-top:auto;padding-left:1.62em}
+.outlook::before{content:"→";position:absolute;left:0;top:0}
+.preferred .outlook{color:var(--deep)}
+.features{grid-template-columns:repeat(3,minmax(0,1fr))}
+.features article{padding:clamp(1.4rem,2.18vw,2rem);line-height:1.88;font-size:1rem}
+.story .letter{display:flex;align-items:center;gap:.75rem;font-size:.8rem}
+.story .letter b{display:flex;align-items:center;font-weight:500;font-size:1.04rem;color:var(--deep);gap:.72rem}
+.story .letter b:after{content:"";display:inline-block;height:1px;width:1.85rem;background:var(--gold)}
+.story .features h3{font-size:clamp(1.2rem,1.85vw,1.49rem);margin-bottom:1.1rem}
+.features p+p:not(.includes){margin-top:1em}
+.features p:nth-last-child(2){margin-bottom:1.6rem}
+.features .includes{border-top:var(--stroke);padding-top:1.1rem;color:var(--muted);margin-top:auto}
+.story .invitation{background:var(--pale);text-align:center;border-radius:var(--radius);padding:clamp(3.4rem,7vw,6rem) var(--inset);margin-bottom:var(--breath)}
+.invitation p{margin-inline:auto}
+.invitation .tag{margin-top:2rem}
+@media(max-width:1120px){
+ .features{grid-template-columns:1fr 1fr}
+ .features article:last-child{grid-column:1/-1}
+ .features article:last-child p{max-width:46ic}
+}
+@media(max-width:1000px){
+ .story .issues ul{grid-template-columns:1fr}
+ .story .leadline{max-width:32ic}
+ .landscape{top:2.6%}
+ .pair article{padding:1.65rem}
+ .tochigi .town{border-radius:2.5rem}
+}
+@media(max-width:820px){
+ .pair,.features{grid-template-columns:1fr}
+ .pair article,.features article{padding:var(--inset)}
+ .story .features h3{font-size:1.38rem}
+}
+@media(max-width:760px){
+ .tochigi .town{margin:.7rem auto 0;border-radius:3.4rem;width:94%}
+ .tochigi .mast{min-height:4.7rem;width:90%}
+ .tochigi .quick-actions{gap:.35rem}
+ .tochigi .quick-actions :is(.ask-us,#browse){padding:5px 9px;min-height:41px}
+ .story .trail{margin-top:2.1rem}
+ .tochigi .story{width:89%}
+ .story .support-lead{margin-top:2.35rem}
+ .story .leadline{max-width:none}
+ .widebreak{display:none}
+ .story .issues{margin-top:3.45rem}
+ .story .cue:not(.first){margin-bottom:.87rem}
+ .story .issues ul{padding:1.8rem 1.4rem;gap:1.05rem}
+ .story .issues li{padding-left:1.34em}
+ .story .pair ul{margin:1.1rem 0 1.22rem}
+ .story h1{font-size:clamp(1.97rem,8.07vw,2.72rem)}
+ .story h2{font-size:clamp(1.58rem,5.92vw,2.28rem)}
+ .story .statement{font-size:clamp(1.35rem,6.32vw,2.13rem)}
+ .landscape{width:27%;right:0;top:0}
+}
+@media(max-width:570px){
+ .tochigi .quick-actions>.ask-us{display:none}
+ .tochigi .quick-actions #browse{padding-inline:.85rem}
+ .story .trail small,.story .trail nav{font-size:.76rem}
+ .story .invitation h2{font-size:clamp(1.36rem,5.7vw,1.85rem)}
+ .invitation p:not(.cue){text-align:left}
+ .story .features h3{font-size:clamp(1.16rem,5.36vw,1.42rem)}
+ .story .letter{margin-bottom:1rem}
+ .landscape{width:6rem;top:-.9rem}
+ .story .tag{padding-inline:1.15rem;gap:1rem}
+ .story .trail nav a:after{margin:0 .56em}
+}
+@media(max-width:359px){
+ .tochigi .quick-actions #browse{padding-inline:9px}
+ .tochigi .mast{min-height:4.2rem}
+ .story .pair h3{font-size:1.18rem}
+ .story .trail small,.story .trail nav{font-size:.72rem;letter-spacing:0}
+ .story .invitation{padding-inline:1.1rem}
+ .story .invitation h2{font-size:1.3rem}
+ .story .features h3{font-size:1.18rem}
+ .story .statement{font-size:1.323rem}
+}
+.story .leadline span{display:inline-block;max-width:100%;word-break:keep-all;overflow-wrap:anywhere}
+@media(max-width:359px){
+ .story .pair h3{font-size:1.1rem}
+ .story .leadline{font-size:1.065rem}
+}
+@media(max-width:820px){
+ .tochigi .mast .quick-actions :is(.ask-us,#browse){border-radius:1.15rem;min-width:4.4rem;min-height:3.1rem;padding-inline:.45rem}
+}
+@media(max-width:420px){
+ .tochigi .mast .quick-actions #browse{min-width:4rem}
+ .story .tag{padding-inline:1em;gap:.7em}
+}
+@media(max-width:359px),(max-width:480px) and (max-height:590px){
+ .story .trail{margin-top:1.35rem}
+ .story .support-lead{margin-top:1.62rem}
+ .support-lead .leadline{margin-top:.95rem}
+ .support-lead .tag{margin-top:1.12rem}
+}
+@media(min-width:720px){
+ .support-lead .intro{text-wrap:balance}
+}
+.features .includes{width:100%}
+.story .invitation .tag{max-width:100%;text-wrap:balance}
+@media(max-width:623px){.story .intro{text-wrap:pretty}}
+.story .features article:target{border-color:var(--jade);box-shadow:inset 0 0 0 1px var(--jade)}
+
+/* 導入と相談 */
+.story .intro span{display:inline-block;max-width:100%}
+.story .intro wbr{display:none}
+.story .intro{line-height:1.78}
+.story .invitation>p:not(.cue){max-width:48ic}
+.story .invitation h2 span,.story .features h3 span,.story .service-stages h3 span{font-feature-settings:"palt";letter-spacing:.035em}
+@media(max-width:670px){
+  .story .leadline span{display:block}
+  .story .intro span:first-child{display:inline}
+  .story .intro{max-width:35ic}
+}
+@media(max-width:420px){
+  .story .intro span{display:inline}
+  .story .leadline{font-size:clamp(1.045rem,4.97vw,1.17rem)}
+  .story .leadline span{letter-spacing:.005em}
+}
+@media(min-width:821px){
+  .story .pair .outlook{line-height:1.75}
+  .story .pair ul{margin-top:1.25rem}
+  .story .pair li+li{margin-top:.6rem}
+}
+
+@supports (container-type:inline-size){.story #flow{container:flow / inline-size}}
+/* 5つの工程。見出しと本文の位置を全列で揃える */
+.story .service-stages{
+  display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:0 clamp(.72rem,1.07vw,.94rem);
+  margin:clamp(2rem,3.5vw,3.3rem) 0 0;line-height:1.8;font-size:1rem;
+}
+.service-stages li,.story .service-stages a{
+  display:grid;grid-row:span 4;grid-template-rows:subgrid;min-width:0;align-items:start;
+}
+.story .service-stages a {
+  color:inherit;text-decoration:none;border:var(--stroke);background:var(--white);
+  border-radius:clamp(1rem,1.6vw,1.45rem);padding:clamp(1.34rem,2vw,1.75rem) clamp(.92rem,1.45vw,1.27rem);
+  transition:border-color .18s,background-color .18s;
+}
+.service-stages svg{width:2rem;stroke:var(--jade);stroke-width:1.85;stroke-linejoin:round;stroke-linecap:round;fill:none}
+.service-stages li:nth-child(odd) svg{stroke:var(--color-accent-text)}
+.story .service-stages a:is(:hover,:focus-visible){border-color:var(--jade)}
+.story .service-stages a:is(:hover,:focus-visible) h3{text-decoration:underline;text-underline-offset:.26em}
+.story .service-stages a:focus-visible{outline:2px solid var(--jade);outline-offset:3px}
+.story .service-stages .number{color:var(--muted);font-size:.8rem;margin:1.18rem 0 .65rem;letter-spacing:.15em}
+.story .service-stages h3{font-size:clamp(1.0625rem,1.38vw,1.13rem);line-height:1.43;text-wrap:wrap}
+.story .service-stages h3+p{margin-top:.7rem}
+.story .service-stages h3 span{letter-spacing:.005em}
+.story .service-stages li:nth-child(3) h3 span:first-child{display:block}
+.story .features h3{text-wrap:wrap}
+.story .features #visit h3 span:first-child{display:block}
+.story .features #visit h3 span{letter-spacing:.015em}
+@media(min-width:1121px){
+  .story .features{grid-template-columns:repeat(3,minmax(0,1fr));row-gap:0}
+  .story .features article{display:grid;align-content:start;grid-template-rows:subgrid;grid-row:span 5;align-items:start}
+  .story .features .includes{margin-top:0}
+}
+@container flow (56.3rem <= width <= 67.7rem){
+  .story .service-stages{gap:0 .62rem}
+  .story .service-stages a{padding-inline:clamp(.72rem,1.08vw,.93rem)}
+  .story .service-stages h3{font-size:1.025rem}
+}
+/* 狭い画面では同じ見出しと本文を、アイコンをつないだ縦の流れにする */
+@container flow (width < 56.3rem) {
+  .story .service-stages{display:block;margin-top:2.2rem;--rail:3.75rem;--sp:1.5rem}
+  .story .service-stages li{display:block;position:relative}
+  .story .service-stages a{display:grid;grid-template-columns:var(--rail) minmax(0,1fr);grid-template-rows:auto auto auto;column-gap:var(--sp);position:relative;align-items:start;background:none;border:none;border-radius:.6rem;padding:0}
+  .story .service-stages li+li{padding-top:2.1rem}
+  .story .service-stages li:not(:last-child)::before{content:"";position:absolute;left:calc(var(--rail)/2);bottom:-2.1rem;top:var(--rail);border-left:var(--stroke)}
+  .story .service-stages li:not(:first-child)::before{top:calc(var(--rail) + 2.1rem)}
+  .story .service-stages svg{width:var(--rail);grid-area:1/1/4/2;border-radius:50%;padding:calc(var(--rail)*.246);background:var(--pale);stroke:var(--jade);box-sizing:border-box}
+  .story .service-stages .number{margin:0 0 .3rem;grid-area:1/2;font-size:.78rem;color:var(--color-accent-text)}
+  .story .service-stages h3{grid-area:2/2;font-size:1.32rem;text-wrap:wrap}
+  .story .service-stages h3+p{grid-area:3/2;margin-top:.52rem;max-width:38ic}
+  .story .service-stages li:nth-child(3) h3 span:first-child,.story .features #visit h3 span:first-child{display:inline-block}
+}
+@media(max-width:540px){
+  .story .service-stages{--rail:2.65rem;--sp:.95rem}
+  .story .service-stages h3{font-size:clamp(1.06rem,4.98vw,1.26rem)}
+  .story .service-stages li:nth-child(3) h3 span:first-child{display:block}
+  .story .service-stages svg{padding:.57rem}
+  .story .features #visit h3 span:first-child{display:block}
+}
+@media(max-width:359px){
+  .story .service-stages{--rail:2.3rem;--sp:.78rem}
+  .story .service-stages svg{padding:.45rem}
+}
+/* ツアー名は「おためし」と事業名の二行で収める */
+@container flow (width >= 56.3rem){
+  .story .service-stages{grid-template-columns:1fr 1fr 1.15fr 1fr 1fr}
+  .story .service-stages li:nth-child(3) a{padding-inline:clamp(.85rem,1.15vw,1.1rem)}
+  .story .service-stages li:nth-child(3) h3 span{letter-spacing:-.012em}
+}
+@container flow (56.3rem <= width <= 63.8rem){
+  .story .service-stages{grid-template-columns:1fr 1fr 1.23fr 1fr 1fr}
+  .story .service-stages li:nth-child(3) a{padding-inline:.68rem}
+}
+@media(max-width:359px){
+  .story .invitation h2{font-size:1.205rem}
+  .story .invitation h2 span{letter-spacing:.006em}
+}
+@media(min-width:821px) and (max-width:1120px) {
+  .story .features{grid-template-columns:1fr}
+  .story .features article{display:grid;grid-template-columns:minmax(14.75rem,34%) 1fr;grid-template-rows:auto auto auto;column-gap:1.65rem}
+  .story .features article h3{grid-area:2/1/4/2}
+  .story .features .letter{grid-area:1/1}
+  .story .features article p:nth-child(3){grid-area:1/2/3/3}
+  .story .features article p:nth-child(4){grid-area:3/2/4/3}
+  .story .features article .includes{grid-column:2}
+  .story .features #visit h3 span:first-child{display:block}
+}
+.story .term{white-space:nowrap}
+.story .service-stages h3+p{text-wrap:pretty;letter-spacing:0}
+@media(max-width:420px){
+  .story .intro .term{white-space:normal}
+  .story .intro .term:nth-of-type(2){white-space:nowrap}
+}
+@media(min-width:1121px){
+  .story .features article p:nth-child(4){margin-top:.85rem}
+}
+
+/* 拡大時はまとまりを保ち、余白から縮める */
+.story .invitation h2{text-wrap:balance}
+@media(max-width:420px){
+  .story h1{font-size:min(10.6vw,clamp(1.97rem,8.07vw,2.72rem))}
+  .story .statement{font-size:min(7.7vw,clamp(1.35rem,6.32vw,2.13rem))}
+  .story .leadline{font-size:min(5.8vw,clamp(1.045rem,4.97vw,1.17rem))}
+  .story .invitation h2{font-size:min(7.2vw,clamp(1.20rem,5.7vw,1.85rem))}
+}
+@container flow (width < 56.3rem){
+  .story .service-stages a{padding-inline:0}
+}
+@supports not (container-type:inline-size) {
+  .story .service-stages{display:flex;flex-wrap:wrap;gap:1rem}
+  .story .service-stages li{display:flex;flex:1 1 15rem}
+  .story .service-stages a{display:block;width:100%}
+}
+/* 受け入れ方の左右で、同じテーマを同じ行に並べる */
+.story .pair :is(li,.outlook){text-wrap:balance}
+@media(min-width:821px){
+  @supports (grid-template-rows:subgrid){
+    .story .pair{row-gap:0}
+    .story .pair article,.story .pair article ul{display:grid;grid-template-rows:subgrid;align-items:start}
+    .story .pair article{grid-row:span 6}
+    .story .pair article ul{grid-row:span 3}
+    .story .pair .marker{justify-self:start}
+    .story .pair .outlook{margin:0}
+  }
+}
+
+.story .pair .phrase{display:inline-block;max-width:100%;text-wrap:pretty}

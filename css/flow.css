@@ -1,0 +1,109 @@
+/* 「協力隊とは」と同じ書体と章の色。緑は行動、黄は確認。 */
+.flow{
+ --flow-width:55rem;
+ --flow-gap:clamp(3.25rem,6.8vw,5.9rem);
+ --card-pad:clamp(1rem,2.8vw,1.65rem);
+ --step-gold:#f1bd64;
+ --step-green:#87bba0;
+ --step-peach:#df9e7c;
+}
+.flow .trail,.flow .p-lead,.flow .f-layout{width:min(100%,var(--flow-width));margin-inline:auto}
+.flow .trail{margin-top:clamp(2.4rem,4vw,3.5rem)}
+.flow .p-lead{grid-template-columns:46% 49%;margin-block:clamp(2.4rem,5.5vw,4.5rem) var(--flow-gap)}
+.flow .p-lead h1{font-size:clamp(1.55rem,9.3cqi,2.48rem);line-height:1.43;margin:.34em 0 .7em}
+.flow .p-lead h1>span{display:block}
+.flow .p-lead img{display:block;width:100%;height:auto}
+.flow .p-lead div>p:not(.cue),.flow .f-body :is(p:not(.cue),li,td){word-break:normal;line-break:strict;overflow-wrap:anywhere;text-wrap:pretty;text-align:justify;line-height:1.87}
+.flow .p-lead div>p+p{margin-top:1.12em}
+.flow .p-lead div>p:last-child{max-width:none}
+.flow :is(.f-nav,.f-body section){scroll-margin-top:2rem}
+.flow .f-nav h2,.flow .f-step h3{font:500 clamp(1.06rem,1.42vw,1.16rem)/1.55 var(--type-head);color:var(--deep);letter-spacing:.03em;margin:0}
+.flow .f-nav ol{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));grid-template-rows:repeat(4,auto);grid-auto-flow:column;column-gap:2rem;margin-top:.85em;padding:.6rem 0;border-block:var(--stroke)}
+.flow .f-nav li{line-height:1.55}
+.flow .f-nav a{position:relative;display:flex;align-items:center;width:fit-content;max-width:100%;min-height:2.95rem;padding:.42em 0 .42em 2.65rem;word-break:keep-all;overflow-wrap:anywhere}
+.flow .f-nav a::before{
+ content:counter(list-item);
+ content:counter(list-item) / "";
+ position:absolute;left:0;top:50%;transform:translateY(-50%);
+ display:grid;place-items:center;width:1.8rem;height:1.8rem;
+ font:500 .92rem/1 var(--type-label);border-radius:50%;background:var(--step-color);
+}
+.flow :is([href="#find"],[href="#selection"],#find,#selection){--step-color:var(--step-gold)}
+.flow :is([href="#visit"],[href="#offer"],#visit,#offer){--step-color:var(--step-green)}
+.flow :is([href="#apply"],[href="#start"],#apply,#start){--step-color:var(--step-peach)}
+.flow :is([href="#example"],#example){--step-color:#b7cfd6}
+.flow .f-nav a:is(:hover,:focus-visible)::before{background:var(--deep);color:var(--white)}
+.flow .f-layout a:not(.p-go){color:var(--deep);text-decoration-color:#91ac96;text-underline-offset:.28em;text-decoration-thickness:1px}
+.flow .f-layout a:not(.p-go):hover{color:var(--jade);text-decoration-color:currentColor;text-decoration-thickness:2px}
+.flow .f-body section{margin:var(--flow-gap) 0 0}
+.flow .f-body .cue{margin:0 0 .8rem;font-size:.86rem;letter-spacing:.16em}
+.flow .f-body .cue::before{background:var(--step-color)}
+.flow .f-body h2{font-size:clamp(1.46rem,2.64vw,2.15rem);margin:0 0 .85em}
+.flow .f-body h2+p{max-width:41ic}
+.flow #start h2+p{word-break:auto-phrase;text-align:start}
+.flow .f-step h3{margin:clamp(1.65rem,3vw,2rem) 0 .6rem}
+.flow .f-step ul{padding:.32rem var(--card-pad);margin:0;border-radius:var(--radius)}
+.flow .f-do{background:var(--pale);--bullet:#c7e3d2;--divider:#bacfc3}
+.flow .f-check{background:#fff4dc;--bullet:#f9d586;--divider:#dccfae}
+.flow .f-step li{position:relative;padding:.8rem 0 .8rem 2.1rem}
+.flow .f-step li+li{border-top:1px dashed var(--divider)}
+.flow .f-step li::before,.flow .f-step li::after{content:"";position:absolute;top:calc(.8rem + .935em);left:.72rem}
+.flow .f-step li::before{width:1.44rem;height:1.44rem;transform:translate(-50%,-50%);border-radius:50%;background:var(--bullet)}
+.flow .f-step li::after{border:solid var(--deep)}
+.flow .f-do li::after{width:.48rem;height:.48rem;border-width:1.7px 1.7px 0 0;transform:translate(-66%,-50%) rotate(45deg)}
+.flow .f-check li::after{width:.36rem;height:.68rem;border-width:0 1.8px 1.8px 0;transform:translate(-50%,-62%) rotate(43deg)}
+@container (width <= 48rem) {
+ .flow .f-nav ol{display:block}
+}
+@container (width <= 42.5rem) {
+ .flow .p-lead{display:flex;flex-direction:column;align-items:stretch;margin-block:2.35rem 2.9rem}
+ .flow .p-lead img{width:94%;max-width:22rem;margin:1.5rem auto 0}
+ .flow .f-step li{padding-left:2rem}
+ .flow .f-body h2{font-size:clamp(1.43rem,6.85vw,1.9rem)}
+}
+@media (max-width:42.5rem){
+ .flow .p-lead h1{font-size:clamp(1.5rem,8.6cqi,2.38rem)}
+ .flow .p-lead h1>span{display:inline-block}
+}
+.flow .f-body .f-step li{text-align:start;text-wrap:pretty;word-break:auto-phrase}
+.flow .f-step li a{word-break:keep-all;overflow-wrap:anywhere}
+.flow .f-body .f-example tbody td{text-wrap:balance;text-align:start;word-break:auto-phrase}
+.flow .f-dates{background:var(--white);border:var(--stroke);border-radius:var(--radius)}
+.flow .f-example table{table-layout:fixed;width:100%;border-collapse:separate;border-spacing:0;margin:1.65rem 0 1.2rem;color:var(--deep);text-align:left;overflow:hidden;font-size:inherit;line-height:1.72}
+.flow .f-example caption{font-size:1em;text-align:left;font-weight:500;margin:0 0 .6em;line-height:1.65;word-break:keep-all;overflow-wrap:anywhere}
+.flow .f-example :is(th,td){padding:1rem 1.45rem;font-weight:400;text-align:left;vertical-align:top;word-break:normal;line-break:strict;overflow-wrap:anywhere}
+.flow .f-example thead th{font-weight:500;background:var(--pale)}
+.flow .f-example thead th:first-child{border-top-left-radius:var(--radius)}
+.flow .f-example thead th:last-child{border-top-right-radius:var(--radius)}
+.flow .f-example tr>*:first-child{width:39%;font-weight:500}
+.flow .f-example tbody tr+tr>*{border-top:var(--stroke)}
+.flow .f-body .f-source{color:var(--muted);font-size:.92rem;display:flex;flex-wrap:wrap;gap:.4em 1.35em;align-items:center}
+.flow .f-source>span{margin-left:auto}
+.flow .f-end{display:flex;gap:1.3rem 2rem;flex-wrap:wrap;margin:clamp(2.5rem,5vw,4.5rem) 0 var(--section);border-top:var(--stroke);padding-top:2.35rem;align-items:center;justify-content:flex-start}
+.flow .f-end a{display:inline-flex;gap:.68rem;align-items:center;min-height:44px;max-width:100%;margin:0}
+.flow .f-end a:last-child{margin-left:auto}
+@container (width <= 48rem) {
+ .flow .f-example :is(th,td){padding:.92rem 1rem}
+}
+@container (width <= 42.5rem) {
+ .flow .f-example :is(tbody,tr,th,td){display:block}
+ .flow .f-example table{display:block}
+ .flow .f-example caption{display:block;padding:1.05rem var(--card-pad);margin:0;background:var(--pale);text-wrap:balance}
+ /* 縦積みでも、スクリーンリーダーには列見出しを残す。 */
+ .flow .f-example thead{position:absolute;clip-path:inset(50%);width:max-content;pointer-events:none;white-space:nowrap}
+ .flow .f-example thead tr,.flow .f-example thead tr>th{width:auto;padding:0}
+ .flow .f-example tr{padding:.92rem var(--card-pad)}
+ .flow .f-example tr>*:first-child{width:auto;color:var(--jade)}
+ .flow .f-example tbody tr+tr>*{border:0}
+ .flow .f-example tbody tr+tr{border-top:var(--stroke)}
+ .flow .f-example tbody :is(th,td){padding:0}
+ .flow .f-example td{margin-top:.15rem}
+ .flow .f-example .f-source>span{margin-left:0}
+ .flow .f-end{flex-direction:column;align-items:center;gap:.68rem}
+ .flow .f-end a:last-child{margin-left:0}
+}
+@media print{
+ .flow .f-end{display:none}
+ .flow .f-step :is(li,h3),.flow .f-dates tr{break-inside:avoid}
+ .flow :is(.cue,h2,h3){break-after:avoid}
+}

@@ -1,0 +1,181 @@
+/* 12/26の緑案（団体のテーマ）。色、書体、相談・メニューの操作は募集一覧と共通。 */
+:root {
+  --section: clamp(2.75rem, 5.2vw, 5rem);
+}
+.frame {width:min(90%,77rem); margin-inline:auto}
+main {line-break:strict}
+main a {text-decoration:none; color:var(--color-primary)}
+main a:focus-visible {outline:3px solid var(--color-primary); outline-offset:4px}
+main a:focus-visible, .network-name:focus-visible {scroll-margin-block:1.5rem}
+main p {font-size:clamp(1rem,1.24vw,1.1rem); letter-spacing:.022em; text-wrap:pretty; line-height:1.86; text-align:justify}
+main img {display:block; width:100%; height:auto; object-fit:cover}
+html[lang="ja"] main :is(h1,h2,h3) {color:var(--deep); font-weight:var(--headweight); letter-spacing:.015em; word-break:keep-all; overflow-wrap:anywhere; text-wrap:balance; line-height:1.46}
+main h2 {font-size:clamp(1.55rem,2.25vw,2.15rem)}
+/* 見出しと研修記録 */
+.welcome {display:grid; grid-template-columns:55% minmax(0,1fr); background:var(--color-surface); max-width:106rem; margin:auto}
+.visit {position:relative; display:flex; align-items:end; isolation:isolate; min-height:clamp(21rem,37vw,39rem)}
+.visit img {position:absolute; inset:0; height:100%; z-index:-1; object-position:50% 43%}
+.visit .photo-link {width:100%; color:white; font-weight:500; font-size:clamp(.9rem,1.18vw,1.05rem); line-height:1.55; letter-spacing:.035em; text-shadow:0 1px 4px #0a261d; padding:5em 5% 1.55em; background:linear-gradient(transparent,#062218c9); display:flex; gap:.9em; align-items:center}
+.visit:focus-visible {outline-color:white; outline-offset:-6px}
+.mission {align-self:center; padding:clamp(2rem,4.8vw,5.8rem) 3vw clamp(2rem,4.8vw,5.8rem) min(4vw,4.5rem)}
+html[lang="ja"] .mission h1 {font-size:clamp(1.6rem,3.04vw,3.23rem); line-height:1.48; letter-spacing:.012em}
+.mission h1 span {display:block}
+.mission p {max-width:20.46em; font-size:clamp(1rem,1.36vw,1.22rem); margin-top:clamp(.95rem,1.5vw,1.55rem); line-height:1.92}
+/* 3者の入口。枠内の全体が一つのリンク。 */
+.audiences {display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); padding-block:clamp(1.2rem,2.15vw,2.4rem); border-bottom:1px solid var(--line)}
+.audiences a {display:flex; position:relative; flex-direction:column; justify-content:center; min-width:0; padding:.65rem clamp(1.15rem,2.3vw,2.25rem)}
+.audiences a+a {border-left:1px solid var(--line)}
+.audiences a:first-child {padding-left:0}
+.audiences a:last-child {padding-right:0}
+html[lang="ja"] .audiences h2 {display:flex; align-items:center; justify-content:space-between; gap:.4em; font-size:clamp(1.2rem,1.72vw,1.6rem); color:var(--color-primary)}
+.audiences p {font-size:clamp(.875rem,1.09vw,.985rem); letter-spacing:.012em; line-height:1.65; color:#41594f; margin-top:.38rem; text-align:left}
+.audiences h2::after, .photo-link::after, .activity-links a::after, .all-news::after {
+  content:""; flex:none; display:inline-block; width:1.28em; height:1.06em; background:currentColor;
+  clip-path:polygon(0 46%,86% 46%,55% 9%,61% 3%,100% 50%,61% 97%,55% 91%,86% 54%,0 54%)
+}
+.audiences h2::after {width:1.1em;height:.95em}
+:is(.visit:hover .photo-link,.audiences a:hover h2,.reports-grid a:hover h3,.activity-links a:hover,.all-news:hover) {text-decoration:underline; text-underline-offset:.25em; text-decoration-thickness:1px}
+/* 活動と実績 */
+.activities {display:grid; grid-template-columns:1.1fr 1fr; align-items:center; gap:6%; padding-block:var(--section)}
+.activities h2 {margin-bottom:1.15rem}
+.activities p {max-width:38ic}
+.activities p+p {margin-top:.8em}
+.activities figure img {aspect-ratio:1.94; object-position:50% 47%}
+.activities figcaption {margin-top:.5em; font-size:.875rem; color:var(--color-text-muted)}
+.activity-links {display:flex; gap:.15rem clamp(1.5rem,3vw,3rem); flex-wrap:wrap; margin-top:1.1rem}
+.activity-links a, .all-news {display:inline-flex; align-items:center; gap:.75em; min-height:2.8rem; line-height:1.6; word-break:keep-all; overflow-wrap:anywhere}
+.dispatches {background:var(--color-surface); padding-block:var(--section)}
+.reports-grid {list-style:none; padding:0; margin-top:clamp(1.35rem,2.5vw,2.35rem); display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:clamp(1.55rem,3vw,3.2rem)}
+.reports-grid a {display:block; height:100%; color:var(--color-text)}
+.reports-grid img {aspect-ratio:1.57; object-position:50% 43%}
+.reports-grid time {display:block; margin:1rem 0 .36rem; font-size:.89rem; color:#41594f; line-height:1.6}
+.reports-grid h3 {font-size:clamp(1.2rem,1.56vw,1.48rem); font-feature-settings:"palt"}
+.reports-grid p {font-size:1rem; margin-top:.6rem; line-height:1.8}
+.all-news {display:flex; justify-content:space-between; gap:2rem; width:fit-content; margin:clamp(1.7rem,3vw,2.8rem) auto 0; border-bottom:1px solid; padding:.65em .1em}
+.all-news:hover {text-decoration:none; border-bottom-width:2px; padding-bottom:calc(.65em - 1px)}
+@media (prefers-reduced-motion:no-preference) {
+  .audiences h2::after, .photo-link::after, .activity-links a::after, .all-news::after {transition:transform .19s ease}
+  .audiences a:hover h2::after, .visit:hover .photo-link::after, .activity-links a:hover::after, .all-news:hover::after {transform:translateX(.22em)}
+}
+@media(max-width:68rem){
+  .welcome {grid-template-columns:50% 50%}
+  .mission {padding-inline:3.1vw}
+  html[lang="ja"] .mission h1 {font-size:3.48vw}
+  .audiences a {padding-inline:1.5vw}
+  .audiences div {height:100%}
+  .activities {gap:4%; grid-template-columns:1.2fr 1fr}
+  .activities figure img {aspect-ratio:1.85}
+  .activity-links {column-gap:1.2rem}
+  .reports-grid {column-gap:2.1vw}
+}
+@media(max-width:56rem){
+  .welcome {grid-template-columns:49% 51%}
+  .visit {min-height:19rem}
+  .visit .photo-link {font-size:.86rem;letter-spacing:0;gap:.55em}
+  .activities {grid-template-columns:1fr; gap:1.6rem}
+  .activities p {max-width:none}
+  .activities figure img {aspect-ratio:1.95}
+  .audiences a {padding-block:.35rem}
+  .audiences p {text-wrap:balance}
+  .reports-grid h3 {font-size:1.075rem}
+  .reports-grid p {line-height:1.75}
+}
+@media(max-width:46rem) {
+  .welcome {display:block}
+  .visit {min-height:0; height:clamp(10rem, min(54vw,32svh),20rem)}
+  .visit img {object-position:50% 36%}
+  .visit .photo-link {padding:3.5em 5% .8em; font-size:clamp(.8rem,3.6vw,1rem); gap:.8em; line-height:1.6}
+  .mission {width:90%; margin:auto; padding:1.25rem 0 1.45rem}
+  html[lang="ja"] .mission h1 {font-size:clamp(1.46rem,7.05vw,2.55rem);line-height:1.36}
+  .mission p {margin-top:.7rem; max-width:20.46em; line-height:1.7}
+  .audiences {grid-template-columns:1fr;padding-block:0}
+  .audiences a {padding:.85rem 1.7rem .85rem 0; position:relative}
+  .audiences a+a {border-left:0; border-top:1px solid var(--line)}
+  .audiences a:last-child {padding-right:1.7rem}
+  html[lang="ja"] .audiences h2 {font-size:clamp(1.125rem,4.8vw,1.3rem)}
+  .audiences h2::after {position:absolute; top:calc(50% - .475em);right:.15rem}
+  .audiences p {font-size:clamp(.875rem,3.8vw,1rem);max-width:none; margin-top:.12rem; line-height:1.58; letter-spacing:0; text-wrap:pretty}
+  .activities {gap:1.1rem}
+  .activities h2 {margin-bottom:.8rem}
+  .activities figure img {aspect-ratio:1.93}
+  .activity-links {margin-top:.85rem}
+  .reports-grid {grid-template-columns:1fr; gap:1.9rem}
+  .reports-grid img {aspect-ratio:1.78}
+  .reports-grid time {margin-top:.85rem}
+  .reports-grid h3 {font-size:1.27rem}
+  .reports-grid p {margin-top:.38rem}
+}
+@media(max-width:46rem) and (max-height:43rem){
+  .visit {height:clamp(9.9rem,30svh,13rem)}
+  .mission {padding-block:.88rem .98rem}
+  .mission p {margin-top:.5rem}
+  .audiences a {padding-block:.56rem}
+}
+@media(max-width:46rem) and (max-height:39rem) {
+  .visit {height:clamp(9.3rem,27.5svh,11rem)}
+  .mission {padding-block:.66rem .76rem}
+  .mission p {line-height:1.62}
+  .audiences a {padding-block:.42rem}
+}
+@media(max-width:25rem) {
+  .activity-links {display:grid;gap:0}
+  .activity-links a {justify-content:space-between}
+}
+@media(max-width:22.75rem) {
+  .audiences p {font-size:.805rem}
+  .audiences a,.audiences a:last-child {padding-right:1.25rem}
+  .audiences h2::after {font-size:.93em; right:0}
+  .mission p {letter-spacing:0}
+}
+.audiences h2 span {min-width:0; word-break:keep-all; text-wrap:balance}
+@media (min-width:28rem) and (max-width:46rem) {
+  .mission {padding-block:1rem}
+  html[lang="ja"] .mission h1 {font-size:min(6.5vw,2.22rem)}
+  .mission p {margin-top:.55rem; max-width:20.46em}
+  .audiences a {padding-block:.6rem}
+}
+@media(max-width:22.75rem) and (max-height:37rem){
+  .audiences a {padding-block:.37rem}
+}
+@container (width <= 46rem) {
+  .audiences {grid-template-columns:1fr; padding:0}
+  .audiences a,.audiences a:last-child {padding-inline:0 1.4rem}
+  .audiences a+a {border-left:none;border-top:1px solid var(--line)}
+  .audiences h2::after {position:absolute; top:calc(50% - .475em); right:0}
+  .reports-grid {grid-template-columns:1fr}
+  .reports-grid li {min-width:0}
+  .reports-grid img {aspect-ratio:1.78}
+  .activities {grid-template-columns:1fr;gap:1rem}
+  .activities figure img {aspect-ratio:1.95}
+}
+@container (width < 30rem) {
+  .visit .photo-link {font-size:clamp(.75rem,3.55vw,1rem);gap:.65em;line-height:1.45}
+  .activity-links {display:grid}
+  .activity-links a {justify-content:space-between}
+}
+@container (width < 20rem) {
+  html[lang="ja"] .mission h1 {font-size:min(1.39rem,9vw)}
+  .mission h1 span {text-wrap:balance}
+  .activity-links a {word-break:normal}
+  .all-news {gap:.7em}
+}
+
+.audiences p {word-break:keep-all;overflow-wrap:anywhere}
+@container (46.01rem <= width < 71rem) {
+  .audiences p {max-width:13.65em; text-wrap:balance}
+}
+@container (width < 12rem) {
+  html[lang="ja"] .activities h2 {font-size:1.36rem}
+  html[lang="ja"] .reports-grid h3 {font-size:1.075rem}
+}
+.audiences .event-label {display:inline-block;max-width:100%}
+/* 横に広く高さの限られるエディター・小型タブレットでも、写真の人物と３つの入口を残す。 */
+@media (min-width:28rem) and (max-width:46rem) and (max-height:47rem) {
+  .mission {padding-block:.75rem}
+  html[lang="ja"] .mission h1 {font-size:min(6.4vw,2rem)}
+  .audiences a {padding-block:.48rem}
+  .visit img {object-position:50% 30%}
+}
+@media (min-width:41rem) and (max-width:46rem) and (max-height:47rem) {
+  .mission p {max-width:38em}
+}
